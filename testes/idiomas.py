@@ -21,6 +21,7 @@ Sai com código 1 se algo falhar.
 import ast
 import functools
 import io
+import html.parser
 import http.server
 import json
 import os
@@ -38,6 +39,34 @@ import traducoes as T  # noqa: E402
 from traduzir_projetos import origem_dos_dados  # noqa: E402
 
 falhas = []
+
+
+class _TextoVisivel(html.parser.HTMLParser):
+    """Texto que o leitor vê numa página: deixa de fora <script>, <style> e o parágrafo da ementa oficial (<p class="oficial">),
+    que fica em português de propósito. Usa o analisador de HTML (e não expressão regular) para não errar com tags aninhadas."""
+
+    def __init__(self):
+        super().__init__()
+        self.partes, self._pulando = [], None
+
+    def handle_starttag(self, tag, attrs):
+        if self._pulando is None and (tag in ("script", "style") or (tag == "p" and dict(attrs).get("class") == "oficial")):
+            self._pulando = tag
+
+    def handle_endtag(self, tag):
+        if tag == self._pulando:
+            self._pulando = None
+
+    def handle_data(self, data):
+        if self._pulando is None:
+            self.partes.append(data)
+
+
+def texto_visivel(pagina):
+    analisador = _TextoVisivel()
+    analisador.feed(pagina)
+    analisador.close()
+    return " ".join(analisador.partes)
 
 
 def confere(ok, msg):
@@ -187,9 +216,7 @@ def paginas(saida):
     confere("llms.txt" in ler("en", "llms.txt") and "# Voto de Verdade" in ler("en", "llms.txt"), "en/llms.txt existe")
     confere("Voto de Verdade open data" in ler("en", "dados", "LEIA-ME.md"), "dados abertos têm LEIA-ME em inglês")
     confere(os.path.exists(os.path.join(saida, "en", "openapi.json")), "en/openapi.json existe")
-    texto_en = re.sub(r"<script.*?</script>|<style.*?</style>", "", en, flags=re.S)
-    texto_en = re.sub(r"<p class=\"oficial\".*?</p>", "", texto_en, flags=re.S)
-    texto_en = re.sub(r"<[^>]+>", " ", texto_en)
+    texto_en = texto_visivel(en)
     sobra = [w for w in (" votação ", " deputado ", " projeto ", " resumo ", " Assuntos ", " não ") if w in " " + texto_en + " "]
     confere(not sobra, f"página de projeto em inglês sem português solto{' ' + str(sobra) if sobra else ''}")
 
