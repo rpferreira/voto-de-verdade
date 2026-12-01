@@ -381,7 +381,7 @@ def atualizar_alerta(rel, hoje, titulo, args):
     try:
         abertos = gh(f"repos/{repo}/issues?state=open&labels=monitoramento&per_page=50") or []
         meu = next((i for i in abertos if i["title"] == titulo and "pull_request" not in i), None)
-        assinatura = hashlib.sha1("\n".join(sorted(rel.erros)).encode("utf-8")).hexdigest()[:12]
+        assinatura = hashlib.sha256("\n".join(sorted(rel.erros)).encode("utf-8")).hexdigest()[:12]  # só identifica a lista de erros; não é segredo
         corpo = (f"O monitoramento achou problemas em {hoje.strftime('%d/%m/%Y')}.\n\n" + rel.texto() +
                  (f"\nLog da execução: {args.execucao_url}\n" if args.execucao_url else "") +
                  "\nEste alerta fecha sozinho quando tudo voltar ao normal.\n"

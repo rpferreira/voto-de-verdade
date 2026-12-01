@@ -2,6 +2,13 @@
 
 Como a versão é escolhida: [docs/versionamento.md](docs/versionamento.md). Dados atualizados todos os dias não entram aqui.
 
+## 0.11.5 (2026-12-01)
+
+### Ajustes
+- **Segurança do endereço-base das páginas:** cada página traz num bloco de dados a "raiz" dos endereços do site. O aplicativo usava esse valor sem conferir; se alguém alterasse o bloco com um endereço como `javascript:…` ou `https://outro-site/`, os botões da página poderiam apontar para fora. Agora só valem os formatos que o próprio gerador escreve (vazio, `../` repetido ou um caminho como `/`); qualquer outro vira vazio. Alterar o bloco exige controlar o HTML da página, então o risco era pequeno, mas o teste de segurança passou a tentar justamente isso (5 endereços maliciosos) e falha no código antigo.
+- **Assinatura do alerta do monitor:** o código que identifica a lista de erros no alerta passou de SHA-1 para SHA-256. Não é segredo, serve só para saber se a lista mudou; a troca apenas evita o aviso do verificador de código.
+- **Teste de idiomas:** o texto visível da página passa a ser extraído com um analisador de HTML, em vez de expressões regulares.
+
 ## 0.11.4 (2026-11-28)
 
 ### Ajustes

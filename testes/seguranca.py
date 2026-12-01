@@ -19,6 +19,7 @@ Sai com código 1 se algo falhar.
 import functools
 import http.server
 import json
+import re
 import os
 import shutil
 import socketserver
@@ -211,6 +212,39 @@ def ataque(p, base, projetos, deputados, assuntos):
     b.close()
 
 
+def config_adulterada(p, base):
+    """O bloco de dados da página (id="config") traz a raiz dos endereços. Se alguém trocar a raiz por "javascript:…",
+    "//outro-site/" ou "https://…", o aplicativo precisa ignorar o valor: nenhum código roda, nenhum link sai do site."""
+    b = p.chromium.launch()
+    for raiz in ["javascript:window.__pwn=3//", "//evil.example/", "https://evil.example/", "data:text/html,x", "/../..//evil.example/x"]:
+        ctx = b.new_context()
+        pg = ctx.new_page()
+        hosts = set()
+        pg.on("request", lambda r: hosts.add(r.url.split("/")[2]))
+
+        def fazer(raiz):
+            def trocar(route, *_):  # o Playwright também passa o pedido como segundo argumento
+                if route.request.resource_type != "document":
+                    return route.continue_()
+                resp = route.fetch()
+                corpo = re.sub(r'(<script type="application/json" id="config">\{"raiz": )"[^"]*"', lambda m: m.group(1) + json.dumps(raiz), resp.text())
+                cabecalhos = {k: val for k, val in resp.headers.items() if k.lower() != "content-length"}  # o corpo mudou de tamanho
+                return route.fulfill(status=resp.status, headers=cabecalhos, body=corpo)
+            return trocar
+
+        pg.route("**/*", fazer(raiz))
+        pg.goto(base + "/404.html")
+        pg.wait_for_selector("a.botao")
+        pg.wait_for_timeout(300)
+        r = achados_na_pagina(pg)
+        destinos = pg.evaluate("() => [...document.querySelectorAll('a[href]')].map(a => a.href)")
+        fora = [h for h in destinos if "evil.example" in h or h.lower().startswith(("javascript:", "data:", "//"))]  # o rodapé tem links legítimos para o GitHub
+        confere(not r["pwn"] and r["jsurl"] == 0, f"raiz adulterada {raiz!r}: nenhum código executou nem link javascript:")
+        confere(not fora and hosts == {base.split("/")[2]}, f"raiz adulterada {raiz!r}: nenhum link nem pedido sai do site {fora[:1] + sorted(hosts - {base.split('/')[2]})[:1]}")
+        ctx.close()
+    b.close()
+
+
 def normal(p, base):
     b = p.chromium.launch()
     ctx = b.new_context()
@@ -260,6 +294,8 @@ def main():
             ataque(p, base1, projetos, deputados, assuntos)
             print("Site normal")
             normal(p, base2)
+            print("Bloco de configuração adulterado")
+            config_adulterada(p, base2)
         s1.shutdown()
         s2.shutdown()
     finally:

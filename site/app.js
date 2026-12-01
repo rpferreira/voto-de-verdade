@@ -30,7 +30,10 @@ import { h, svg, semAcento, termos, casa, decodificar, soHttps, somaDe, pctNum }
   const POR_PAGINA = 30;
   // Configuração da página (raiz relativa, rota inicial e doação): vem num bloco de dados, não em script embutido.
   const CONFIG = (() => { try { return JSON.parse(document.getElementById("config").textContent) || {}; } catch (e) { return {}; } })();
-  const RAIZ = CONFIG.raiz || "";
+  // A raiz vem do bloco de dados da página e vira prefixo de endereços (links, redirecionamento, dicionário). Só aceitamos o que o
+  // gerador escreve: "" ou "../" repetido (páginas estáticas) ou um caminho absoluto como "/" (página 404). Qualquer outra coisa
+  // ("javascript:…", "//outro-site/", "https://…") vira "".
+  const RAIZ = /^(?:(?:\.\.\/)*|\/(?:[\w.~-]+\/)*)$/.test(CONFIG.raiz || "") ? CONFIG.raiz || "" : "";
   // Página de erro (404): o GitHub Pages usa a mesma 404.html para qualquer endereço quebrado. Se o endereço era do site em
   // inglês (/en/...), vamos para en/404.html, guardando o endereço que deu erro em ?de=.
   const EM_404 = CONFIG.rota === "nao-encontrada" && !location.hash;
