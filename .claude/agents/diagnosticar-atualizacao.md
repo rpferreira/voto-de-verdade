@@ -18,10 +18,10 @@ Você investiga a atualização diária do Voto de Verdade (repositório `rpferr
 
 ## Como investigar
 
-1. Versão no ar: `gerado_em` e `ate` de `site/dados/meta.json` em `origin/main` (`git fetch` e `git show origin/main:site/dados/meta.json`). O `curl` direto ao domínio costuma levar 403 no ambiente de Claude.
+1. Versão no ar: `gerado_em` (quando a rotina rodou) e `ate` (data da última votação coletada; pode ficar um ou dois dias atrás de `gerado_em`, por fim de semana ou falta de votação) de `site/dados/meta.json` em `origin/main` (`git fetch` e `git show origin/main:site/dados/meta.json`). O `curl` direto ao domínio costuma levar 403 no ambiente de Claude.
 2. Execuções recentes, sem GraphQL: `gh api repos/rpferreira/voto-de-verdade/actions/workflows/ID/runs --jq '.workflow_runs[:8][]|"\(.created_at) \(.event) \(.status) \(.conclusion) \(.html_url)"'`. Não use `gh run list`.
-3. Se houve falha: `gh run view RUN_ID --log-failed` e identifique o job e a mensagem.
-4. Classifique a causa: agendador atrasado, API da Câmara fora (503 ou timeout na coleta), integridade bloqueou, `deploy-pages` falhou (todas as tentativas), alerta falso de fuso, ou navegador com cache antigo (até 10 minutos após a publicação; Ctrl+Shift+R).
+3. Se houve falha: veja os jobs e a etapa que falhou com `gh api repos/rpferreira/voto-de-verdade/actions/runs/RUN_ID/jobs --jq '.jobs[]|{id,name,conclusion,falhou:[.steps[]|select(.conclusion=="failure")|.name]}'` e leia o fim do log com `gh api repos/rpferreira/voto-de-verdade/actions/jobs/JOB_ID/logs | tail -60` (procure `Traceback` e `Process completed with exit code`). `gh run view --log-failed` também serve quando não estiver bloqueado.
+4. Classifique a causa: agendador atrasado, API da Câmara fora (503 ou timeout na coleta), resposta da API cortada no meio (`IncompleteRead`, caiu assim em 28/11/2026; corrigido nas versões 0.11.3 e 0.11.4, então se voltar o erro é outro tipo de exceção fora da lista de falhas passageiras em `coleta/`), integridade bloqueou, `deploy-pages` falhou (todas as tentativas), alerta falso de fuso, ou navegador com cache antigo (até 10 minutos após a publicação; Ctrl+Shift+R).
 5. Se a dúvida for uma votação específica, confira `site/dados/votacoes.json` (campos `d` = data, `t` = tipo) e `site/dados/projetos.json`. As listas "Últimas votações" e "Decididas por pouco" da tela inicial mostram só votações nominais.
 
 ## O que devolver
