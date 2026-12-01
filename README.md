@@ -225,6 +225,8 @@ Para ver no seu computador: `python3 site/exportar_dados.py` e depois `python3 -
 | `testes/idiomas.py` | Confere a versão em inglês: dicionário, dados, páginas e telas |
 | `testes/guardar.py` | Testa o `guardar_no_repositorio.sh` num repositório de mentira (arquivos pendentes e alguém mexendo no remoto) |
 | `testes/coleta_repeticao.py` e `testes/erros_de_rede.py` | Testam, sem rede, como a coleta, o monitor e o resumidor repetem a consulta quando a API cai, demora ou corta a resposta no meio |
+| `testes/capturar_telas.py` | Ferramenta de quem refatora: captura 32 telas (PT/EN, claro/escuro) e compara duas capturas ponto a ponto. Não roda no GitHub |
+| `CLAUDE.md` e `.claude/` | Como trabalhar aqui com o Claude Code: regras fixas, regras por pasta (`rules/`) e agentes (`agents/`) |
 | `testes/seguranca.py` | Ataca o site com dados maliciosos e confere a política de segurança (CSP), sem rastreio e sem cookies |
 | `testes/requirements.txt` | Versão fixa do programa de teste (o Dependabot avisa quando sai nova) |
 | `SECURITY.md` | Como avisar de uma falha e o que o site garante |
