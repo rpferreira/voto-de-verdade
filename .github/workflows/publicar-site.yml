@@ -49,7 +49,7 @@ jobs:
 
       # Imagens de prévia (WhatsApp, X…) de cada deputado, assunto e página fixa. Sem o Pillow, o site usa a imagem geral.
       - name: Instalar o Pillow
-        run: pip install pillow==12.3.0
+        run: pip install pillow==13.0.0
 
       # Copia o site e cria uma página para cada projeto, deputado e assunto (título e prévia próprios).
       - name: Montar as páginas
