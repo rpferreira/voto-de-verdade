@@ -6379,6 +6379,33 @@
    "gestão educacional"
   ]
  },
+ "2336566": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "como a política funcionaria na prática"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "01b76d8041febbc2",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS)",
+   "A ementa não explica as medidas nem quem seria atendido"
+  ],
+  "resumo": "Cria a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS). A ementa não detalha as medidas, o público atendido nem como a política funcionaria na prática.",
+  "tags": [
+   "economia solidária",
+   "convivência sociocultural",
+   "política nacional",
+   "PNCS"
+  ]
+ },
  "2337246": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": "Administração Pública e Congresso",
@@ -6538,6 +6565,36 @@
    "Anatel",
    "localização em tempo real",
    "agressão"
+  ]
+ },
+ "2341099": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Meio Ambiente",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "muda quatro leis e leis complementares já existentes - o texto original menciona alterações em cinco atos legais (Lei nº 10.177, Lei Complementar nº 124, Lei Complementar nº 125, Lei Complementar nº 129 e Lei nº 12.187), não quatro"
+  ],
+  "confianca_assunto": "baixa",
+  "confianca_resumo": "media",
+  "entrada": "9e79b242a819936e",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": "A ementa fala em política de bioeconomia e planejamento do desenvolvimento, sem detalhar se o foco é economia ou meio ambiente; duas leituras automáticas escolheram assuntos diferentes (Impostos e Economia e Agropecuária e Campo)",
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional de Bioeconomia",
+   "Articula a política com o planejamento do desenvolvimento nacional equilibrado",
+   "Altera as Leis 10.177/2001 e 12.187/2009",
+   "Altera as Leis Complementares 124/2007, 125/2007 e 129/2009"
+  ],
+  "resumo": "Cria a Política Nacional de Bioeconomia, ligada às diretrizes de planejamento do desenvolvimento nacional equilibrado. Também muda quatro leis e leis complementares já existentes, entre elas a Lei nº 12.187/2009. A ementa não detalha o conteúdo das medidas.",
+  "tags": [
+   "bioeconomia",
+   "desenvolvimento sustentável",
+   "desenvolvimento regional",
+   "política nacional",
+   "clima"
   ]
  },
  "2341444": {
@@ -11745,6 +11802,34 @@
    "trabalho",
    "tratamento",
    "remissão"
+  ]
+ },
+ "2405324": {
+  "assunto": "Infraestrutura e Transporte",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "8945d9ed7649dab0",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata do acesso ao Programa Minha Casa, Minha Vida",
+   "Cria prioridade para algumas categorias de famílias",
+   "Cita famílias com crianças e adolescentes",
+   "Cita famílias com pessoas com câncer"
+  ],
+  "resumo": "Define prioridade no acesso ao programa de moradia Minha Casa, Minha Vida para algumas categorias de famílias. A ementa dá destaque às famílias com crianças e adolescentes e às com pessoas com câncer. A ementa não detalha as demais categorias.",
+  "tags": [
+   "Minha Casa Minha Vida",
+   "moradia",
+   "habitação",
+   "câncer",
+   "crianças"
   ]
  },
  "2405607": {
@@ -23690,6 +23775,33 @@
    "Integração e Desenvolvimento Regional"
   ]
  },
+ "2628054": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "f6e2b3531bc0e965",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional Integrada \"Mulheres em Movimento\"",
+   "Foco em autonomia econômica, empreendedorismo e inserção produtiva de mulheres",
+   "Altera as Leis 8.742/1993, 13.999/2020, 14.133/2021, 14.995/2024 e 8.029/1990"
+  ],
+  "resumo": "Cria a política nacional \"Mulheres em Movimento\", voltada à autonomia econômica, ao empreendedorismo e à inserção produtiva de mulheres. A proposta também muda cinco leis já existentes, de 1990, 1993, 2020, 2021 e 2024. A ementa não detalha o que cada mudança altera.",
+  "tags": [
+   "mulheres",
+   "empreendedorismo feminino",
+   "autonomia econômica",
+   "Mulheres em Movimento",
+   "inserção produtiva"
+  ]
+ },
  "2629310": {
   "assunto": "Relações Internacionais e Defesa",
   "assunto_secundario": "Meio Ambiente",
@@ -24016,6 +24128,31 @@
    "Simples Nacional"
   ]
  },
+ "2636164": {
+  "assunto": "Outros",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "baixa",
+  "confianca_resumo": "alta",
+  "entrada": "f56b465b382c613f",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": "A ementa só cita o número de uma lei e não diz o tema; o texto das votações também não detalha o conteúdo; duas leituras automáticas escolheram assuntos diferentes (Outros e Tecnologia e Comunicação); o projeto não coube bem em nenhum dos assuntos",
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 13.483, de 21 de setembro de 2017",
+   "A ementa não informa o conteúdo das mudanças",
+   "Foi analisado pela Comissão de Ciência, Tecnologia e Inovação"
+  ],
+  "resumo": "Muda a Lei nº 13.483, de 21 de setembro de 2017. A ementa não detalha o que será alterado nem qual é o tema da lei, então não é possível saber pelo texto oficial o conteúdo da mudança.",
+  "tags": [
+   "Lei 13.483",
+   "alteração de lei",
+   "2017"
+  ]
+ },
  "2637101": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": "Trabalho e Direitos",
@@ -24239,6 +24376,34 @@
    "financiamento"
   ]
  },
+ "2642095": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Segurança Pública",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "850f5ab4f075fd30",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Trata do fim do vínculo de filiação entre ascendentes e descendentes",
+   "Prevê perda do direito a alimentos nesses casos",
+   "Cita abandono afetivo grave, violência familiar e abuso sexual como causas",
+   "Altera o Código Civil e a Lei de Registros Públicos"
+  ],
+  "resumo": "Prevê o fim do vínculo de filiação e a perda do direito a alimentos (pensão) entre pais e filhos quando houver abandono afetivo grave, violência doméstica ou familiar, abuso ou exploração sexual, ou tratamento cruel ou degradante. Muda o Código Civil e a Lei de Registros Públicos.",
+  "tags": [
+   "filiação",
+   "pensão alimentícia",
+   "abandono afetivo",
+   "Código Civil",
+   "violência familiar"
+  ]
+ },
  "2642167": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": null,
@@ -24370,6 +24535,33 @@
    "orçamento",
    "agricultura familiar",
    "assistência social"
+  ]
+ },
+ "2643736": {
+  "assunto": "Infraestrutura e Transporte",
+  "assunto_secundario": "Educação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "4329b8ddb043b0ae",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria o Passe Enem, benefício de tarifa para participantes do Enem",
+   "Gratuidade no transporte público coletivo nos dias de aplicação das provas",
+   "A União fica responsável pelo custeio do benefício"
+  ],
+  "resumo": "Cria o Passe Enem, um benefício que dá gratuidade no transporte público coletivo a quem participa do Exame Nacional do Ensino Médio (Enem) nos dias de prova. Também define que a União paga o custo desse benefício.",
+  "tags": [
+   "Enem",
+   "passe livre",
+   "transporte gratuito",
+   "ônibus",
+   "vestibular"
   ]
  },
  "2644208": {
