@@ -893,6 +893,33 @@
    "emblema"
   ]
  },
+ "2155928": {
+  "assunto": "Infraestrutura e Transporte",
+  "assunto_secundario": "Agropecuária e Campo",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "118b66af5f650cbe",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código de Trânsito Brasileiro, Lei nº 9.503, de 1997",
+   "Trata da circulação de tratores e máquinas agrícolas",
+   "A circulação seria permitida sob condições específicas, não detalhadas na ementa"
+  ],
+  "resumo": "Muda o Código de Trânsito Brasileiro (Lei nº 9.503, de 1997) para permitir que tratores e máquinas agrícolas circulem, desde que cumpridas condições específicas. A ementa não detalha quais são essas condições.",
+  "tags": [
+   "trator",
+   "máquinas agrícolas",
+   "Código de Trânsito",
+   "circulação em vias",
+   "CTB"
+  ]
+ },
  "2157806": {
   "assunto": "Tecnologia e Comunicação",
   "assunto_secundario": "Cultura, Esporte e Turismo",
@@ -15319,6 +15346,33 @@
    "Fundo Nacional do Meio Ambiente"
   ]
  },
+ "2448532": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": "Infraestrutura e Transporte",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "5b76db086421c185",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o artigo 261 do Código Penal sobre embarcação ou aeronave usada em ato de violência",
+   "Cria o artigo 261-A: dirigir aeronave sem licenciamento passa a ser crime",
+   "Revoga os artigos 33 e 35 da Lei nº 3.688, de 1941"
+  ],
+  "resumo": "Muda o artigo 261 do Código Penal para tratar de quem adquire, prepara ou usa embarcação ou aeronave para ato de violência. Cria o artigo 261-A, que define como crime dirigir aeronave sem o devido licenciamento. Também revoga os artigos 33 e 35 da Lei nº 3.688, de 1941.",
+  "tags": [
+   "Código Penal",
+   "aeronave",
+   "embarcação",
+   "licenciamento",
+   "crime"
+  ]
+ },
  "2448730": {
   "assunto": "Educação",
   "assunto_secundario": null,
@@ -16893,6 +16947,32 @@
    "resíduos sólidos",
    "política nacional de resíduos",
    "lixo estrangeiro"
+  ]
+ },
+ "2462635": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": "Educação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "3abfa5b0e4642d53",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria o feriado escolar",
+   "Cria o dia nacional dos professores, professoras e profissionais de educação",
+   "A ementa não informa a data nem as regras do feriado"
+  ],
+  "resumo": "Institui um feriado escolar e o dia nacional dos professores, professoras e profissionais de educação. A ementa não detalha a data escolhida nem como o feriado funcionará nas escolas.",
+  "tags": [
+   "feriado escolar",
+   "dia do professor",
+   "profissionais da educação",
+   "data comemorativa"
   ]
  },
  "2462730": {
@@ -21335,6 +21415,34 @@
    "servidores"
   ]
  },
+ "2562481": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Tecnologia e Comunicação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "32589bf043247b74",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 12.529, de 2011, que trata da defesa econômica",
+   "Prevê processo de designação de agentes de relevância sistêmica em mercados digitais",
+   "Prevê processo para determinar obrigações especiais a esses agentes",
+   "Cria a Superintendência de Mercados Digitais no Cade"
+  ],
+  "resumo": "Muda a lei que organiza a defesa da concorrência (Lei nº 12.529/2011). Define como o Cade designa agentes econômicos de \"relevância sistêmica\" em mercados digitais e como impõe a eles obrigações especiais. Cria a Superintendência de Mercados Digitais dentro do Cade.",
+  "tags": [
+   "Cade",
+   "mercados digitais",
+   "concorrência",
+   "big techs",
+   "plataformas digitais"
+  ]
+ },
  "2562764": {
   "assunto": "Cultura, Esporte e Turismo",
   "assunto_secundario": null,
@@ -23800,6 +23908,32 @@
    "autonomia econômica",
    "Mulheres em Movimento",
    "inserção produtiva"
+  ]
+ },
+ "2629121": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "6155cdc150b41269",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Prevê um prêmio para as jogadoras da Seleção Brasileira na Copa do Mundo Feminina FIFA 1995",
+   "A ementa não informa o valor nem as regras de pagamento do prêmio"
+  ],
+  "resumo": "Trata da concessão de um prêmio às jogadoras da Seleção Brasileira que disputaram a Copa do Mundo Feminina da FIFA de 1995. A ementa não detalha o valor, a forma de pagamento nem quem arcará com o custo.",
+  "tags": [
+   "prêmio",
+   "seleção feminina",
+   "futebol feminino",
+   "Copa do Mundo 1995",
+   "homenagem"
   ]
  },
  "2629310": {
