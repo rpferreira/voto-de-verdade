@@ -1263,6 +1263,22 @@
 ],
 "aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The bill deals with humanitarian emblems linked to international law, but the official summary (ementa) does not say whether the focus is domestic rules or an international commitment."
 },
+"2155928":{
+"h":"5f876645039d0b28",
+"resumo":"Changes the Brazilian Traffic Code (Law No. 9.503 of 1997) to allow tractors and agricultural machinery to circulate, as long as specific conditions are met. The official summary (ementa) does not give these conditions.",
+"pontos":[
+"Amends the Brazilian Traffic Code, Law No. 9.503 of 1997",
+"Deals with the circulation of tractors and agricultural machinery",
+"Circulation would be allowed under specific conditions, not detailed in the official summary (ementa)"
+],
+"tags":[
+"tractor",
+"agricultural machinery",
+"traffic code",
+"road circulation",
+"CTB"
+]
+},
 "2157806":{
 "h":"509bd64cf9c2be50",
 "resumo":"The bill deals with the provision of on-demand audiovisual content, that is, content that the viewer chooses when to watch. The official summary (ementa) also indicates changes to Provisional Measure 2.228-1 of 2001. It does not detail which rules are created.",
@@ -9843,6 +9859,22 @@
 "National Environment Fund"
 ]
 },
+"2448532":{
+"h":"065827a1bb81116d",
+"resumo":"Changes article 261 of the Penal Code to deal with anyone who acquires, prepares or uses a vessel or aircraft for an act of violence. Creates article 261-A, which defines as a crime flying an aircraft without proper licensing. It also repeals articles 33 and 35 of Law No. 3.688 of 1941.",
+"pontos":[
+"Amends article 261 of the Penal Code on a vessel or aircraft used in an act of violence",
+"Creates article 261-A: flying an aircraft without licensing becomes a crime",
+"Repeals articles 33 and 35 of Law No. 3.688 of 1941"
+],
+"tags":[
+"Penal Code",
+"aircraft",
+"vessel",
+"licensing",
+"crime"
+]
+},
 "2448730":{
 "h":"4a85d4f1626ccc56",
 "resumo":"The bill creates the National Program to Foster Resilient Schools. The official summary (ementa) does not detail how the program will work, who may take part or what \"resilient\" means in this context.",
@@ -10775,6 +10807,21 @@
 "solid waste",
 "national waste policy",
 "foreign garbage"
+]
+},
+"2462635":{
+"h":"7cb25c93a6053302",
+"resumo":"Establishes a school holiday and the national day of teachers and education professionals. The official summary (ementa) does not give the chosen date or how the holiday will work in schools.",
+"pontos":[
+"Creates the school holiday",
+"Creates the national day of teachers and education professionals",
+"The official summary (ementa) does not state the date or the rules of the holiday"
+],
+"tags":[
+"school holiday",
+"teachers' day",
+"education professionals",
+"commemorative date"
 ]
 },
 "2462730":{
@@ -13383,6 +13430,23 @@
 "civil servants"
 ]
 },
+"2562481":{
+"h":"0735f8eac5e723d0",
+"resumo":"Changes the law that organizes the defense of competition (Law No. 12.529/2011). Defines how Cade designates economic agents of \"systemic relevance\" in digital markets and how it imposes special obligations on them. Creates the Superintendence of Digital Markets within Cade.",
+"pontos":[
+"Amends Law No. 12.529 of 2011, which deals with economic defense",
+"Provides for a process to designate agents of systemic relevance in digital markets",
+"Provides for a process to determine special obligations for these agents",
+"Creates the Superintendence of Digital Markets in Cade"
+],
+"tags":[
+"Cade",
+"digital markets",
+"competition",
+"big tech",
+"digital platforms"
+]
+},
 "2562764":{
 "h":"71740e7c0764fe3a",
 "resumo":"The bill recognizes the city of Jaguariúna, in the State of São Paulo, as the \"Country Capital of Brazil\". It is an honorary title for the city.",
@@ -14827,6 +14891,21 @@
 "productive inclusion"
 ]
 },
+"2629121":{
+"h":"01fdd4277f55fe0e",
+"resumo":"Deals with granting a prize to the players of the Brazilian national team who played in the FIFA Women's World Cup of 1995. The official summary (ementa) does not give the amount, the form of payment or who will bear the cost.",
+"pontos":[
+"Provides for a prize for the players of the Brazilian national team in the 1995 FIFA Women's World Cup",
+"The official summary (ementa) does not state the amount or the rules for paying the prize"
+],
+"tags":[
+"prize",
+"women's national team",
+"women's soccer",
+"1995 World Cup",
+"tribute"
+]
+},
 "2629310":{
 "h":"0ff019c0226e23ca",
 "resumo":"Approves the text of the 2009 Hong Kong International Convention on the safe and environmentally sound recycling of ships. Approving the text allows Brazil to join this international agreement.",
@@ -15573,6 +15652,10 @@
 "106701-223":{
 "h":"88de915c9c62f9af",
 "descricao":"The global substitute sub-amendment to Bill No. 347 of 2003, adopted by the rapporteur of the Environment and Sustainable Development Committee, was approved, except for the separate vote. Yes: 427; No: 1; Total: 428."
+},
+"110593-119":{
+"h":"994854ce46d0e388",
+"descricao":"Approved the Substitute Sub-amendment to Bill No. 8.841, of 2017, adopted by the rapporteur of the Constitution and Justice and Citizenship Committee."
 },
 "1194323-97":{
 "h":"f0dbda84152b44db",
@@ -17692,6 +17775,10 @@
 "h":"f5aceca165b8cf50",
 "descricao":"The Substitute Text to Bill No. 2.809 of 2024, adopted by the rapporteur of the Committee on National Integration and Regional Development, was approved, except for the separate vote."
 },
+"2448532-39":{
+"h":"177b9cc4601dace9",
+"descricao":"Approved the Substitute Text to Bill No. 2.826, of 2024, from the Constitution and Justice and Citizenship Committee."
+},
 "2448730-62":{
 "h":"7d979a47c4351d4b",
 "descricao":"The Substitute Text to Bill No. 2.841 of 2024, adopted by the rapporteur of the Committee on Education, was approved."
@@ -17915,6 +18002,10 @@
 "2462452-36":{
 "h":"b9ae1d0cc26e0813",
 "descricao":"The Global Substitute Sub-amendment to Bill No. 3.944 of 2024, adopted by the rapporteur of the Committee on Economic Development, was approved."
+},
+"2462635-67":{
+"h":"ef112acba419a9f2",
+"descricao":"Approved the Substitute Text to Bill No. 3.965, of 2024, from the Education Committee."
 },
 "2462730-34":{
 "h":"27a38c3ff3b29492",
@@ -18573,6 +18664,10 @@
 "h":"f5d0f071721fb7c9",
 "descricao":"Approved: Provisional Measure No. 1.317 of 2025, in the form of the conversion bill. Yes: 271; No: 127; Total: 398."
 },
+"2562481-46":{
+"h":"3ef4e113f5c2c266",
+"descricao":"Approved the Substitute Sub-amendment to Bill No. 4.675, of 2025, adopted by the rapporteur of the Economic Development Committee, except for the separate votes. Yes: 311; No: 160; Abstention: 2; Total: 473."
+},
 "2562764-38":{
 "h":"5d24f4911b08fb01",
 "descricao":"Approved: the substitute text to Bill No. 4.689 of 2025, as adopted by the rapporteur of the Committee on Culture."
@@ -18942,6 +19037,10 @@
 "2628054-44":{
 "h":"311d8c00810d53ef",
 "descricao":"Approved the Substitute Text to Bill No. 2.632, of 2026, adopted by the rapporteur of the Committee on the Defense of Women's Rights."
+},
+"2629121-27":{
+"h":"118715914073029d",
+"descricao":"Approved Bill No. 2.653, of 2026."
 },
 "2629310-42":{
 "h":"0c4634b355925411",
