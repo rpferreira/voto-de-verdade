@@ -16513,6 +16513,33 @@
    "verba"
   ]
  },
+ "2458742": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "17e1854e83f8cca4",
+  "gerado_em": "2026-12-05",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Proposta de Emenda à Constituição, ou seja, muda o texto da Constituição",
+   "Cita a primeira infância como beneficiária de direitos e garantias",
+   "A ementa não detalha quais direitos ou garantias seriam incluídos"
+  ],
+  "resumo": "Inclui a primeira infância entre os beneficiários de direitos e garantias previstos na Constituição. A ementa não detalha quais direitos ou garantias seriam acrescentados nem como seriam aplicados.",
+  "tags": [
+   "primeira infância",
+   "crianças",
+   "Constituição",
+   "PEC",
+   "direitos da criança"
+  ]
+ },
  "2459456": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": null,
