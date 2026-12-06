@@ -142,7 +142,7 @@ O site inteiro existe também em inglês, em `/en/` (mesmas telas e endereços: 
 
 | Tela | Filtros | Ordem (a primeira é a padrão) |
 | --- | --- | --- |
-| Início por assunto | busca por tema ou palavra | assuntos em ordem alfabética; resultado da busca com voto individual primeiro e depois os mais recentes; «Últimas votações» (as 5 mais recentes **nominais**) e «Votações apertadas» (5) vêm escolhidas |
+| Início por assunto | busca por tema ou palavra | assuntos em ordem alfabética; resultado da busca com voto individual primeiro e depois os mais recentes; «Últimas votações» (as 5 mais recentes **nominais**) vêm escolhidas; atalho «Encontre seu deputado» (nome e estado) leva à tela de deputados já filtrada |
 | Página do assunto | busca; abas «com o voto de cada deputado» e «todos»; em *Mais filtros*: resultado (aprovados ou rejeitados), ano da última votação e «Esconder projetos com aviso de possível erro» | mais recentes primeiro; mais antigos primeiro |
 | Página do projeto | nome do deputado, partido, estado e voto; quando há mais de uma votação com voto individual, dá para escolher qual ver | nome A–Z (fixa) |
 | Busca de deputados | nome, partido, estado e «Só quem está em exercício agora» | nome A–Z (fixa) |
@@ -205,7 +205,7 @@ Para ver no seu computador: `python3 site/exportar_dados.py` e depois `python3 -
 | `site/` | O site (`index.html`, `estilos.css`, `app.js`, `js/` (módulos), `tema.js`, fontes, `og.png`) |
 | `site/exportar_dados.py` | Passa o banco para os JSON que o site lê (`site/dados/`) |
 | `site/painel.py` | Faz `site/dados/painel.json`, os números da tela **Em números** (simbólicas × nominais ao longo do tempo, por assunto e resultado, participação, placar e transparência da IA). Roda junto com o `exportar_dados.py` |
-| `site/destaques.py` | Faz `site/dados/destaques.json` (e `en/destaques.json`): as 10 votações em destaque da tela inicial, já escolhidas. Assim a primeira visita não baixa `projetos.json` e `votacoes.json` (cerca de 156 KB comprimidos); eles só são baixados quando alguém busca. Roda junto com `exportar_dados.py` |
+| `site/destaques.py` | Faz `site/dados/destaques.json` (e `en/destaques.json`): as 5 votações em destaque da tela inicial, já escolhidas. Assim a primeira visita não baixa `projetos.json` e `votacoes.json` (cerca de 156 KB comprimidos); eles só são baixados quando alguém busca. Roda junto com `exportar_dados.py` |
 | `site/novos.py` | Guarda em `dados/primeira_vez.json` a data em que cada projeto entrou no site, para a etiqueta **Novo** de «Últimas votações» na tela inicial (só projetos que chegam depois de 10/10/2026; a etiqueta some depois de 7 dias, `DIAS_COMO_NOVO`, conferido por teste). A rotina diária atualiza e guarda o arquivo |
 | `testes/captura_painel.py` | Tira a foto (PNG) da tela Em números; a atualização diária guarda a mais recente em `painel/ultima-geracao.png` |
 | `site/gerar_paginas.py` | Cria as páginas de cada projeto, deputado e assunto, o sitemap e o 404, em português e em inglês (`--idiomas`) |

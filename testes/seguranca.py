@@ -114,13 +114,12 @@ def envenenar(site):
     mexer("painel.json", painel)
 
     def destaques(d):
-        """A tela inicial lê as 10 votações em destaque deste arquivo (título e código de cada projeto)."""
-        for lista in (d["recentes"], d["apertadas"]):
-            for x in lista:
-                x["p"]["titulo"] += HTML + SCRIPT
-                x["p"]["ca"] = "<img src=x onerror=window.__pwn=6>"
-                x["p"]["inc"] = "<img src=x onerror=window.__pwn=8>"  # a data da etiqueta «Novo» também vem dos dados
-                x["v"]["id"] += HTML
+        """A tela inicial lê as votações em destaque deste arquivo (título e código de cada projeto)."""
+        for x in d["recentes"]:
+            x["p"]["titulo"] += HTML + SCRIPT
+            x["p"]["ca"] = "<img src=x onerror=window.__pwn=6>"
+            x["p"]["inc"] = "<img src=x onerror=window.__pwn=8>"  # a data da etiqueta «Novo» também vem dos dados
+            x["v"]["id"] += HTML
 
     mexer("destaques.json", destaques)
     if os.path.isdir(os.path.join(site, "dados", "en")):

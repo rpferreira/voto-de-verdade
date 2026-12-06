@@ -97,7 +97,7 @@ import { h, svg, semAcento, termos, casa, decodificar, soHttps, somaDe, pctNum }
     else if (nome === "projetos") for (const p of dado) sobrepor(p, en[p.id], ["titulo", "resumo", "tags", "aa", "ar"]);
     else if (nome === "votacoes") for (const v of dado) sobrepor(v, en[v.id], ["desc", "av"]);
     else if (nome.startsWith("projetos/")) sobrepor(dado, en, ["pontos"]);
-    else if (nome === "destaques") { for (const lista of [dado.recentes, dado.apertadas]) for (const it of lista) sobrepor(it.p, en[it.p.id], ["titulo"]); }
+    else if (nome === "destaques") { for (const it of dado.recentes) sobrepor(it.p, en[it.p.id], ["titulo"]); }
     else if (nome === "painel") {
       const trocar = (lista) => { for (const a of lista || []) if (en.assuntos && en.assuntos[a.slug]) a.nome = en.assuntos[a.slug]; };
       trocar(dado.assuntos);
@@ -513,24 +513,35 @@ import { h, svg, semAcento, termos, casa, decodificar, soHttps, somaDe, pctNum }
     await atualizar(true);
     if (p.get("ir") === "1" && estado.q) irAoResultado(estadoTxt);  // veio da busca da página de erro (404): já leva ao resultado
 
-    // Últimas votações e votações apertadas: chegam depois, sem atrasar o resto. Vêm já escolhidas (dados/destaques.json,
+    // Atalho para a tela de deputados: nome e/ou estado viram os filtros ?q= e ?uf= (a lista de estados é fixa: não baixa deputados.json).
+    const UFS = ["AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "MG", "PA", "PB", "PR", "PE", "PI", "RJ", "RN", "RS", "RO", "RR", "SC", "SP", "SE", "TO"];
+    function encontreDeputado() {
+      const nome = h("input", { id: "home-dep-q", type: "search", name: "q", autocomplete: "off", spellcheck: "false", placeholder: tx("Ex.: Maria"), enterkeyhint: "search" });
+      const uf = h("select", { id: "home-dep-uf", name: "uf" }, h("option", { value: "" }, tx("Todos os estados")), UFS.map((u) => h("option", { value: u }, u)));
+      return h("section", { class: "secao encontre", "aria-labelledby": "t-deputado" },
+        h("div", { class: "filtros encontre__caixa" },
+          h("div", { class: "encontre__texto" },
+            h("h2", { id: "t-deputado" }, tx("Encontre seu deputado")),
+            h("p", { class: "secao__intro" }, tx("Veja como cada deputado federal votou. Procure pelo nome ou escolha o estado."))),
+          h("form", { class: "encontre__form", role: "search", "aria-label": tx("Procurar deputado"),
+            onsubmit: (e) => { e.preventDefault(); location.hash = "#/deputados" + (nome.value.trim() || uf.value ? "?" + new URLSearchParams({ ...(nome.value.trim() && { q: nome.value.trim() }), ...(uf.value && { uf: uf.value }) }) : ""); } },
+            h("div", { class: "campo" }, h("label", { for: "home-dep-q" }, tx("Nome")), nome),
+            h("div", { class: "campo" }, h("label", { for: "home-dep-uf" }, tx("Estado")), uf),
+            h("button", { type: "submit", class: "botao" }, tx("Ver deputados")))));
+    }
+
+    // Últimas votações: chegam depois, sem atrasar o resto. Vêm já escolhidas (dados/destaques.json,
     // feito por site/destaques.py), então a tela inicial não baixa projetos.json nem votacoes.json antes de alguém buscar.
     (async () => {
+      // O atalho não depende da rede: aparece já, e as últimas votações entram embaixo dele quando chegam.
+      destaques.replaceChildren(encontreDeputado());
       try {
-        const { recentes, apertadas } = await dados("destaques");
+        const { recentes } = await dados("destaques");
         if (!recentes.length) return;
-        const lista = (itens, comNovo) => h("ul", { class: "projetos lista-home" }, itens.map((x) => linhaProjeto(x.p, null, { votacao: x.v, novo: comNovo && ehNovo(x.p.inc) })));
-        destaques.replaceChildren(h("div", { class: "duas-colunas" },
-          h("section", { class: "secao", "aria-labelledby": "t-recentes" },
-            h("h2", { id: "t-recentes" }, tx("Últimas votações")),
-            h("p", { class: "secao__intro" }, tx("As mais recentes em que cada deputado votou.")),
-            lista(recentes, true)),
-          apertadas.length
-            ? h("section", { class: "secao", "aria-labelledby": "t-apertadas" },
-                h("h2", { id: "t-apertadas" }, tx("Decididas por pouco")),
-                h("p", { class: "secao__intro" }, tx("Votações em que sim e não ficaram a menos de 15% de diferença.")),
-                lista(apertadas))
-            : null));
+        destaques.append(h("section", { class: "secao", "aria-labelledby": "t-recentes" },
+          h("h2", { id: "t-recentes" }, tx("Últimas votações")),
+          h("p", { class: "secao__intro" }, tx("As mais recentes em que cada deputado votou.")),
+          h("ul", { class: "projetos lista-home" }, recentes.map((x) => linhaProjeto(x.p, null, { votacao: x.v, novo: ehNovo(x.p.inc) })))));
       } catch (e) { console.error(e); }
     })();
     return document.getElementById("titulo-inicio");
@@ -580,7 +591,7 @@ import { h, svg, semAcento, termos, casa, decodificar, soHttps, somaDe, pctNum }
   const NOME_MODELO = { "claude-sonnet-5-5": "Claude Sonnet 5.5", "claude-haiku-4-5-20251001": "Claude Haiku 4.5" };
   const nomeModelo = (id) => NOME_MODELO[id] || id || "";
   const VOTOS_PLACAR = [["S", "sim", tx("Sim")], ["N", "nao", tx("Não")], ["A", "abstencao", tx("Abstenção")], ["O", "obstrucao", tx("Obstrução")]];
-  // Diferença entre sim e não, dividida pelo total de sim e não (o mesmo corte de 15% da home, em «Decididas por pouco»).
+  // Diferença entre sim e não, dividida pelo total de sim e não (o corte de 15%).
   const FAIXAS_PLACAR = [
     ["sem_contra", tx("Sem voto contrário"), tx("só houve votos de um lado")],
     ["ampla", tx("Ampla"), tx("diferença de 50% ou mais")],
@@ -978,8 +989,8 @@ import { h, svg, semAcento, termos, casa, decodificar, soHttps, somaDe, pctNum }
       paragrafo(tx("[Veja como a inteligência artificial é usada, com os números](#/inteligencia-artificial)")),
       h("h2", {}, tx("Por que nem todo projeto mostra o voto de cada deputado")),
       paragrafo(tx("**{0} das {1} votações ({2}%) foram simbólicas**: os partidos chegam a um acordo e o resultado é anunciado sem registrar o voto de cada deputado. Nesses casos **não há como saber como cada um votou**. Só as {3} votações nominais têm o voto de cada deputado.", num(meta.simbolicas), num(meta.votacoes), pct, num(meta.nominais))),
-      h("h2", {}, tx("Últimas votações e decididas por pouco: só as nominais")),
-      paragrafo(tx("As listas «Últimas votações» e «Decididas por pouco», na tela inicial, mostram **só votações nominais**, porque são as únicas em que dá para ver o voto de cada deputado. Por isso uma votação simbólica recente não aparece ali: ela está na página do projeto, na do assunto e nos números de [Em números](#/em-numeros). Os projetos que entraram no site há menos de 7 dias levam a etiqueta **Novo**.")),
+      h("h2", {}, tx("Últimas votações: só as nominais")),
+      paragrafo(tx("A lista «Últimas votações», na tela inicial, mostra **só votações nominais**, porque são as únicas em que dá para ver o voto de cada deputado. Por isso uma votação simbólica recente não aparece ali: ela está na página do projeto, na do assunto e nos números de [Em números](#/em-numeros). Os projetos que entraram no site há menos de 7 dias levam a etiqueta **Novo**.")),
       h("h2", {}, tx("O que significa “presidia a sessão”")),
       paragrafo(tx("Quem conduz a sessão **só vota em situações previstas** no Regimento Interno da Câmara ([artigo 17](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html)). Nos dados da Câmara, o voto de quem presidia aparece com esse registro, e não como sim ou não.")),
       h("h2", {}, tx("Licença e uso do conteúdo")),

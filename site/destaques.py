@@ -1,23 +1,24 @@
 #!/usr/bin/env python3
-"""Monta dados/destaques.json: as duas listas curtas da tela inicial («Últimas votações» e «Decididas por pouco»).
+"""Monta dados/destaques.json: a lista curta da tela inicial («Últimas votações»).
 
-Por que existe: a tela inicial só precisa de 10 votações, mas para escolhê-las no navegador era preciso baixar
+Por que existe: a tela inicial só precisa de 5 votações, mas para escolhê-las no navegador era preciso baixar
 projetos.json e votacoes.json inteiros (cerca de 156 KB comprimidos, dois terços do que a primeira visita baixava).
 Agora a escolha é feita aqui, junto com os outros dados, e o navegador só baixa o resultado (poucos KB). Os dois
 arquivos grandes só são baixados quando a pessoa busca alguma coisa.
 
+(Até a 0.11.5 havia uma segunda lista, «Decididas por pouco». Saiu na 0.12.0: em quase 4 anos só 6 votações nominais ficaram a menos
+de 15% de diferença, e a mais recente tinha mais de um ano. O corte de 15% continua em «Em números».)
+
 Regras (as mesmas que a tela inicial sempre usou):
   - só votações nominais com placar, de projetos que existem na base;
   - uma votação por projeto (a mais recente dele);
-  - «Últimas votações»: as 5 mais recentes;
-  - «Decididas por pouco»: as 5 de menor diferença entre sim e não, entre as que tiveram 100 votos de sim e não ou mais
-    e diferença menor que 15%; mostradas da mais recente para a mais antiga.
+  - «Últimas votações»: as 5 mais recentes.
 
 Cada projeto leva "inc" (a data em que entrou no site, de dados/primeira_vez.json, veja site/novos.py) quando entrou depois de o
 registro começar; a tela inicial usa isso para a etiqueta «Novo» em «Últimas votações».
 
 Arquivos gerados:
-    destaques.json      {"recentes": [{"v": votação, "p": projeto}], "apertadas": [...]}
+    destaques.json      {"recentes": [{"v": votação, "p": projeto}]}
     en/destaques.json   {id do projeto: {"titulo": título em inglês}}, só dos projetos que aparecem e já têm tradução
 
 Uso (na raiz do repositório):
@@ -29,8 +30,6 @@ import os
 import sys
 
 QUANTOS = 5
-MINIMO_DE_VOTOS = 100   # sim + não
-LIMITE_DA_DIFERENCA = 0.15  # o mesmo limite do painel (faixa «decididas por pouco»)
 
 
 def _mais_recente(v):
@@ -56,12 +55,7 @@ def montar_destaques(votacoes, projetos, incluidos=None):
     por_id = {p["id"]: p for p in projetos}
     nominais = [v for v in votacoes if v["t"] == "nominal" and v.get("s") and v["p"] in por_id]
 
-    def margem(v):
-        return abs(v["s"][0] - v["s"][1]) / (v["s"][0] + v["s"][1])
-
     recentes = _unicas(sorted(nominais, key=_mais_recente, reverse=True))
-    apertadas = _unicas(sorted((v for v in nominais if v["s"][0] + v["s"][1] >= MINIMO_DE_VOTOS and margem(v) < LIMITE_DA_DIFERENCA), key=margem))
-    apertadas.sort(key=_mais_recente, reverse=True)
 
     def item(v):
         p = por_id[v["p"]]
@@ -70,18 +64,17 @@ def montar_destaques(votacoes, projetos, incluidos=None):
             proj["inc"] = incluidos[str(p["id"])]
         return {"v": {"id": v["id"], "p": v["p"], "d": v["d"], "ap": v["ap"], "s": v["s"]}, "p": proj}
 
-    return {"recentes": [item(v) for v in recentes], "apertadas": [item(v) for v in apertadas]}
+    return {"recentes": [item(v) for v in recentes]}
 
 
 def traduzir_titulos(destaques, projetos_en):
-    """Só o título em inglês dos projetos que aparecem nas duas listas (o resto da linha não tem texto)."""
+    """Só o título em inglês dos projetos que aparecem na lista (o resto da linha não tem texto)."""
     saida = {}
-    for lista in (destaques["recentes"], destaques["apertadas"]):
-        for it in lista:
-            pid = str(it["p"]["id"])
-            titulo = (projetos_en.get(pid) or {}).get("titulo")
-            if titulo:
-                saida[pid] = {"titulo": titulo}
+    for it in destaques["recentes"]:
+        pid = str(it["p"]["id"])
+        titulo = (projetos_en.get(pid) or {}).get("titulo")
+        if titulo:
+            saida[pid] = {"titulo": titulo}
     return saida
 
 
