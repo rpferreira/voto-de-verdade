@@ -205,9 +205,16 @@ h3, .projeto__corpo h3, .numeros__bloco h3 { font-size: 1.0625rem; line-height: 
 .secao > h2 { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--perto); }
 .secao > h2:has(+ .secao__intro) { margin-bottom: var(--perto); }
 .secao__intro { margin: 0 0 var(--item); max-width: 56ch; color: var(--tinta-suave); }
-.duas-colunas { display: grid; gap: var(--calha); margin-top: var(--respiro); }
-@media (min-width: 56rem) { .duas-colunas { grid-template-columns: 1fr 1fr; } }
-.duas-colunas .secao { margin-top: 0; }
+/* «Encontre seu deputado» (tela inicial): uma faixa larga, com o texto à esquerda e nome, estado e botão na mesma linha. */
+.encontre__caixa { display: grid; gap: var(--item); margin-bottom: 0; }
+.encontre__texto .secao__intro { margin-bottom: 0; }
+.encontre__form { display: grid; gap: var(--item); }
+@media (min-width: 38rem) { .encontre__form { grid-template-columns: 1fr 1fr; } .encontre__form .botao { grid-column: 1 / -1; justify-self: start; } }
+@media (min-width: 72rem) {  /* abaixo disso "Todos os estados" não cabe no campo com tudo numa linha */
+  .encontre__caixa { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: center; column-gap: var(--calha); }
+  .encontre__form { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto; align-items: end; }
+  .encontre__form .botao { grid-column: auto; }
+}
 .principios { list-style: none; margin: var(--item) 0 0; padding: var(--item); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--item); background: var(--cobalto-claro); border-radius: var(--raio-grande); }
 .principios li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); column-gap: var(--perto); row-gap: 0; align-content: start; }
 .principios__icone { grid-row: span 2; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--cobalto); color: var(--sobre-cobalto); }

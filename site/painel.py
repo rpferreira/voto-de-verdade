@@ -31,7 +31,7 @@ import sys
 
 TIPOS = ("nominal", "simbolica", "secreta")
 CADEIRAS = 513
-# Faixas da diferença entre sim e não, em relação a sim + não. O limite de 15% é o mesmo da home («Decididas por pouco»).
+# Faixas da diferença entre sim e não, em relação a sim + não. Até a 0.11.5 a tela inicial usava o mesmo corte de 15% em «Decididas por pouco».
 LIMITE_APERTADA = 0.15
 LIMITE_AMPLA = 0.5
 CHAVE = {"nominal": "n", "simbolica": "s", "secreta": "x"}

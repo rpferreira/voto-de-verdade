@@ -2,6 +2,16 @@
 
 Como a versão é escolhida: [docs/versionamento.md](docs/versionamento.md). Dados atualizados todos os dias não entram aqui.
 
+## 0.12.0 (2026-12-06)
+
+### Novidades
+- **«Encontre seu deputado» na tela inicial:** uma faixa em largura total, logo acima de «Últimas votações», com campo de nome, lista de estados e o botão «Ver deputados». Ela leva direto à tela de deputados, já com o nome e o estado escolhidos. No computador, nome, estado e botão ficam na mesma linha; no celular empilham, com a faixa primeiro. A lista de estados é fixa: o cartão não baixa nenhum arquivo a mais e aparece sem esperar os dados.
+
+### Mudanças
+- **Saiu «Decididas por pouco» da tela inicial.** Em quase 4 anos só 6 votações nominais ficaram a menos de 15% de diferença entre sim e não, e a mais recente tinha mais de um ano; a lista mostrava votações antigas ao lado das desta semana. O corte de 15% continua em «Em números» («Votações decididas por pouco ou por muito»). A página «Como o site funciona» e o README foram ajustados.
+- **Quebra:** `dados/destaques.json` (e `dados/en/destaques.json`) deixam de ter a lista `apertadas`; ficam só as `recentes`. O arquivo só é lido pela própria tela inicial.
+- **Testes:** o teste de fumaça confere que a faixa vem antes das últimas votações (no código e na tela), que nome, estado e botão ficam na mesma linha no computador e que nome e estado chegam à tela de deputados. A verificação da barra de sim/não na página do projeto deixa de exigir dois trechos quando a votação não teve nenhum «não» (como a de 4/12, 465 a 0).
+
 ## 0.11.5 (2026-12-01)
 
 ### Ajustes

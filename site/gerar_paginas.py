@@ -759,8 +759,8 @@ def gerar_idioma(site, g, D, L, URL, doacao):
         (L("Por que nem todo projeto mostra o voto de cada deputado"), [
             L("**{0} das {1} votações ({2}%) foram simbólicas**: os partidos chegam a um acordo e o resultado é anunciado sem registrar o voto de cada deputado. Nesses casos **não há como saber como cada um votou**. Só as {3} votações nominais têm o voto de cada deputado.", meta["simbolicas"], meta["votacoes"], pct_simbolicas_int, meta["nominais"]),
         ]),
-        (L("Últimas votações e decididas por pouco: só as nominais"), [
-            L("As listas «Últimas votações» e «Decididas por pouco», na tela inicial, mostram **só votações nominais**, porque são as únicas em que dá para ver o voto de cada deputado. Por isso uma votação simbólica recente não aparece ali: ela está na página do projeto, na do assunto e nos números de [Em números](#/em-numeros). Os projetos que entraram no site há menos de 7 dias levam a etiqueta **Novo**."),
+        (L("Últimas votações: só as nominais"), [
+            L("A lista «Últimas votações», na tela inicial, mostra **só votações nominais**, porque são as únicas em que dá para ver o voto de cada deputado. Por isso uma votação simbólica recente não aparece ali: ela está na página do projeto, na do assunto e nos números de [Em números](#/em-numeros). Os projetos que entraram no site há menos de 7 dias levam a etiqueta **Novo**."),
         ]),
         (L("O que significa “presidia a sessão”"), [
             L("Quem conduz a sessão **só vota em situações previstas** no Regimento Interno da Câmara ([artigo 17](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html)). Nos dados da Câmara, o voto de quem presidia aparece com esse registro, e não como sim ou não."),
