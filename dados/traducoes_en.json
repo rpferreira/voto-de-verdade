@@ -543,6 +543,21 @@
 "lawsuit"
 ]
 },
+"582806":{
+"h":"0a90e7480cdd22d3",
+"resumo":"Adds an article to Law No. 8.080 of 1990 to require the creation of an identification card for users of the Sistema Único de Saúde (SUS). The official summary (ementa) does not detail what the card will look like, who will issue it or what data it will contain.",
+"pontos":[
+"Adds art. 47-A to Law No. 8.080/1990",
+"Requires the creation of an identification card for SUS users",
+"The official summary (ementa) does not explain how the card would work"
+],
+"tags":[
+"SUS card",
+"user identification",
+"Law 8.080",
+"Sistema Único de Saúde"
+]
+},
 "589982":{
 "h":"0959245c6097b925",
 "resumo":"The bill adds the crime of forced disappearance of a person to the Penal Code. It also changes the Heinous Crimes Law (Law No. 8.072/1990) so that this crime is considered heinous, a category of crimes treated more strictly by the law.",
@@ -1890,17 +1905,18 @@
 ]
 },
 "2215994":{
-"h":"e1a69f73a9848f64",
-"resumo":"The bill deals with the care and rights of people who are victims of burns. The original official summary (ementa) spoke of the rights of people with serious sequelae caused by burns. The official summary does not detail which rights or forms of care are provided for.",
+"h":"1ae23a060f32d1a2",
+"resumo":"Defines rights and the form of care for people who are burn victims, including those left with severe after-effects. The official summary (ementa) does not detail what these rights are or how care will be organized.",
 "pontos":[
-"Deals with the care and rights of people who are victims of burns",
-"The original official summary (ementa) mentioned people with serious sequelae from burns",
-"The official summary (ementa) does not detail which rights are provided for"
+"Deals with the rights of people who are burn victims",
+"The original official summary (ementa) mentions people with severe after-effects of burns",
+"The new official summary (ementa) also speaks of care for victims",
+"The official summary (ementa) does not detail the planned measures"
 ],
 "tags":[
 "burns",
 "burn victims",
-"sequelae",
+"after-effects",
 "victims of burns",
 "health care"
 ]
@@ -3510,6 +3526,23 @@
 "military cooperation",
 "international treaty"
 ]
+},
+"2310535":{
+"h":"6ada87d3e85051e6",
+"resumo":"Creates the National Urban Tree Planting Policy, which deals with planting and caring for trees in cities. It also creates the National Information System on Urban Tree Planting. The official summary (ementa) does not detail the rules or who is responsible for each action.",
+"pontos":[
+"Establishes the National Urban Tree Planting Policy",
+"Creates the National Information System on Urban Tree Planting",
+"The official summary (ementa) mentions \"other measures\" without detailing them"
+],
+"tags":[
+"urban forestry",
+"trees",
+"cities",
+"green areas",
+"national policy"
+],
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: The official summary (ementa) does not say what the policy does; \"planting and caring for trees\" is an interpretation of the name."
 },
 "2311727":{
 "h":"f580f5901d4d89eb",
@@ -6136,6 +6169,23 @@
 "public employees",
 "MPU"
 ]
+},
+"2361928":{
+"h":"089007393b1038b5",
+"resumo":"Creates the Policy for Coexistence with the Northeastern Drought. The official summary (ementa) does not detail which measures, actions or agencies will be part of this policy.",
+"pontos":[
+"Establishes a national policy aimed at coexistence with drought",
+"The focus is the Northeast region",
+"The official summary (ementa) does not state the planned measures"
+],
+"tags":[
+"drought",
+"Northeast",
+"semiarid region",
+"dry spell",
+"coexistence with drought"
+],
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary with no support in the original text."
 },
 "2362296":{
 "h":"7a8a94229a5626d7",
@@ -11344,6 +11394,22 @@
 "article 299"
 ]
 },
+"2476625":{
+"h":"370af6ad63758211",
+"resumo":"Changes the Consumer Protection Code to address the option of immediate cancellation in adhesion contracts with automatic renewal. The official summary (ementa) does not detail how cancellation would work, or which contracts would be covered.",
+"pontos":[
+"Amends Law 8.078/1990, the Consumer Protection Code",
+"Deals with adhesion contracts with automatic renewal",
+"Provides for an immediate cancellation option"
+],
+"tags":[
+"contract cancellation",
+"automatic renewal",
+"subscription",
+"consumer",
+"adhesion contract"
+]
+},
 "2477340":{
 "h":"c8acdb934355027a",
 "resumo":"The bill deals with the protection of children and adolescents in digital environments. The official summary (ementa) does not say what rules, obligations or penalties will be established.",
@@ -15881,6 +15947,10 @@
 "h":"e0adadcc758c707e",
 "descricao":"The substitute text to Bill No. 4.558 of 2019, adopted by the rapporteur of the Health Committee, was approved."
 },
+"2215994-91":{
+"h":"45fcd03815bf1a65",
+"descricao":"The Federal Senate's Substitute Text to Bill No. 4.558, of 2019, was rejected."
+},
 "2217388-52":{
 "h":"ed7cf6c996a4398f",
 "descricao":"The substitute text to Bill No. 4.712 of 2019, adopted by the rapporteur of the Health Committee, was approved."
@@ -16871,6 +16941,10 @@
 "2360675-26":{
 "h":"f04a3c65a29ba10f",
 "descricao":"Approved Bill No. 2.402 of 2023."
+},
+"2361928-81":{
+"h":"99f1c369e84a0d29",
+"descricao":"The Substitute Text to Bill No. 2.525, of 2023, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship, was approved."
 },
 "2362125-72":{
 "h":"9609205475513b49",
@@ -18151,6 +18225,10 @@
 "h":"de37ecf41089a323",
 "descricao":"Approved the Substitute Text to Bill No. 4.724, of 2024, from the Committee on Constitution, Justice and Citizenship."
 },
+"2476625-58":{
+"h":"bdfabc0316ba5f79",
+"descricao":"The Substitute Sub-amendment to Bill No. 4.734, of 2024, adopted by the rapporteur of the Consumer Protection Committee, was approved."
+},
 "2477340-69":{
 "h":"ce0c106400f521fc",
 "descricao":"Approved: the global substitute sub-amendment to Bill No. 2.628 of 2022, as adopted by the rapporteur of the Committee on Communication."
@@ -19274,6 +19352,10 @@
 "h":"bbc030c86498e00e",
 "descricao":"Approved the Federal Senate Substitute Text to Bill No. 5.827 of 2013."
 },
+"582806-147":{
+"h":"129286c0570ca91c",
+"descricao":"The Substitute Text to Bill No. 5.875, of 2013, from the Health Committee, was approved."
+},
 "589982-119":{
 "h":"d19e8c074519aaf2",
 "descricao":"Approved the Substitute Text to Bill No. 6.240 of 2013, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship, except for the separate votes."
@@ -19476,6 +19558,10 @@
 "2284555-287":{
 "h":"35888faeb8d1109e",
 "descricao":"Approved, in second round, Constitutional Amendment Proposal No. 14 of 2021. Yes: 426; No: 10; Total: 436."
+},
+"2310535-104":{
+"h":"cd15a3b016b7f9ac",
+"descricao":"The Substitute Sub-amendment to Bill No. 4.309, of 2021, from the Committee on Constitution, Justice and Citizenship, was approved."
 },
 "2318547-106":{
 "h":"3a517468e43b47be",
