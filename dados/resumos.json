@@ -1958,18 +1958,19 @@
   "conferencia_obs": [],
   "confianca_assunto": "alta",
   "confianca_resumo": "alta",
-  "entrada": "7d17e086845d9abb",
-  "gerado_em": "2026-10-07",
+  "entrada": "d1aa27790001ea2c",
+  "gerado_em": "2026-12-09",
   "modelo": "claude-sonnet-5-5",
   "motivo_assunto": null,
   "motivo_resumo": null,
   "pode_diferir": true,
   "pontos_chave": [
-   "Trata da atenção e dos direitos de pessoas vítimas de queimaduras",
-   "A ementa original citava pessoas com sequelas graves de queimaduras",
-   "A ementa não detalha quais direitos são previstos"
+   "Trata de direitos de pessoas vítimas de queimaduras",
+   "A ementa original menciona pessoas com sequelas graves de queimaduras",
+   "A nova ementa fala também em atenção às vítimas",
+   "A ementa não detalha as medidas previstas"
   ],
-  "resumo": "O projeto trata da atenção e dos direitos das pessoas vítimas de queimaduras. A ementa original falava em direitos de pessoas com sequelas graves causadas por queimaduras. A ementa não detalha quais direitos ou formas de atenção são previstos.",
+  "resumo": "Define direitos e a forma de atenção às pessoas vítimas de queimaduras, incluindo as que ficaram com sequelas graves. A ementa não detalha quais são esses direitos nem como o atendimento será organizado.",
   "tags": [
    "queimaduras",
    "queimados",
@@ -4685,6 +4686,35 @@
    "acordo de defesa",
    "cooperação militar",
    "tratado internacional"
+  ]
+ },
+ "2310535": {
+  "assunto": "Meio Ambiente",
+  "assunto_secundario": "Infraestrutura e Transporte",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "A ementa não detalha as regras nem quem fica responsável por cada ação"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "cefe9e33841e0c5e",
+  "gerado_em": "2026-12-09",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "A ementa não diz o que a política faz; \"plantio e cuidado de árvores\" é interpretação do nome",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional de Arborização Urbana",
+   "Cria o Sistema Nacional de Informações sobre Arborização Urbana",
+   "A ementa menciona \"outras providências\" sem detalhá-las"
+  ],
+  "resumo": "Cria a Política Nacional de Arborização Urbana, que trata do plantio e cuidado de árvores nas cidades. Também cria o Sistema Nacional de Informações sobre Arborização Urbana. A ementa não detalha as regras nem quem fica responsável por cada ação.",
+  "tags": [
+   "arborização",
+   "árvores",
+   "cidades",
+   "áreas verdes",
+   "política nacional"
   ]
  },
  "2311727": {
@@ -9103,6 +9133,35 @@
    "funções de confiança",
    "servidores",
    "MPU"
+  ]
+ },
+ "2361928": {
+  "assunto": "Meio Ambiente",
+  "assunto_secundario": "Agropecuária e Campo",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "Institui uma política nacional voltada à convivência com a seca - o texto especifica que é a Política de Convivência com a Seca Nordestina, não uma política nacional genérica"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "79cf18142cf8f757",
+  "gerado_em": "2026-12-09",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui uma política nacional voltada à convivência com a seca",
+   "O foco é a região Nordeste",
+   "A ementa não informa as medidas previstas"
+  ],
+  "resumo": "Cria a Política de Convivência com a Seca Nordestina. A ementa não detalha quais medidas, ações ou órgãos farão parte dessa política.",
+  "tags": [
+   "seca",
+   "Nordeste",
+   "semiárido",
+   "estiagem",
+   "convivência com a seca"
   ]
  },
  "2362296": {
@@ -17850,6 +17909,33 @@
    "artigo 299"
   ]
  },
+ "2476625": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "11a109ce54a982bd",
+  "gerado_em": "2026-12-09",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei 8.078/1990, o Código de Defesa do Consumidor",
+   "Trata de contratos de adesão com renovação automática",
+   "Prevê opção de cancelamento imediato"
+  ],
+  "resumo": "Muda o Código de Defesa do Consumidor para tratar da opção de cancelamento imediato em contratos de adesão com renovação automática. A ementa não detalha como o cancelamento funcionaria, nem quais contratos seriam atingidos.",
+  "tags": [
+   "cancelamento de contrato",
+   "renovação automática",
+   "assinatura",
+   "consumidor",
+   "contrato de adesão"
+  ]
+ },
  "2477340": {
   "assunto": "Tecnologia e Comunicação",
   "assunto_secundario": "Trabalho e Direitos",
@@ -25759,6 +25845,32 @@
    "Fejufe",
    "taxas judiciais",
    "processo judicial"
+  ]
+ },
+ "582806": {
+  "assunto": "Saúde",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "7b234e618413ef23",
+  "gerado_em": "2026-12-09",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Inclui o art. 47-A na Lei nº 8.080/1990",
+   "Determina a criação de um cartão de identificação do usuário do SUS",
+   "A ementa não explica o funcionamento do cartão"
+  ],
+  "resumo": "Acrescenta um artigo à Lei nº 8.080, de 1990, para determinar a criação de um cartão de identificação do usuário do Sistema Único de Saúde (SUS). A ementa não detalha como será o cartão, quem o emitirá nem quais dados ele terá.",
+  "tags": [
+   "cartão SUS",
+   "identificação do usuário",
+   "Lei 8.080",
+   "Sistema Único de Saúde"
   ]
  },
  "589982": {
