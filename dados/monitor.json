@@ -1164,6 +1164,25 @@
    "avisos": [
     "Coleta: 1 projetos sem busca única (veja o relatório)."
    ]
+  },
+  {
+   "data": "2026-12-10",
+   "contagens": {
+    "votacoes": 1016,
+    "projetos": 973,
+    "deputados": 644,
+    "nominais": 226,
+    "votos": 94670
+   },
+   "pendentes": 1,
+   "pendentes_en": 0,
+   "pct_incertos": 11.9,
+   "gerado_em": "2026-12-10",
+   "custo_mes_usd": 0.58,
+   "erros": [],
+   "avisos": [
+    "Coleta: 1 projetos sem busca única (veja o relatório)."
+   ]
   }
  ]
 }
