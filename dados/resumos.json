@@ -1082,6 +1082,33 @@
    "agricultura familiar"
   ]
  },
+ "2164910": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "e9fb358d82c87c78",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos",
+   "Foi concluída no âmbito da Organização dos Estados Americanos (OEA)",
+   "Foi celebrada em Washington, em 15 de junho de 2015"
+  ],
+  "resumo": "Aprova o texto de uma convenção internacional sobre a proteção dos direitos humanos dos idosos. A convenção foi concluída no âmbito da Organização dos Estados Americanos (OEA) e celebrada em Washington, em 15 de junho de 2015. A ementa não detalha as regras da convenção.",
+  "tags": [
+   "idosos",
+   "pessoa idosa",
+   "convenção",
+   "OEA",
+   "direitos humanos"
+  ]
+ },
  "2166236": {
   "assunto": "Trabalho e Direitos",
   "assunto_secundario": "Tecnologia e Comunicação",
@@ -17936,6 +17963,33 @@
    "contrato de adesão"
   ]
  },
+ "2476909": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": "Administração Pública e Congresso",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "da14e3f95ccb531f",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código Penal (Decreto-Lei nº 2.848/1940)",
+   "Prevê perda automática de cargo, função pública ou mandato eletivo",
+   "Vale em caso de condenação por estupro de vulnerável"
+  ],
+  "resumo": "Muda o Código Penal para prever que quem for condenado por estupro de vulnerável perde automaticamente o cargo, a função pública ou o mandato eletivo que ocupa.",
+  "tags": [
+   "estupro de vulnerável",
+   "perda de mandato",
+   "perda de cargo público",
+   "Código Penal",
+   "condenação"
+  ]
+ },
  "2477340": {
   "assunto": "Tecnologia e Comunicação",
   "assunto_secundario": "Trabalho e Direitos",
@@ -21967,6 +22021,33 @@
    "resolução"
   ]
  },
+ "2578689": {
+  "assunto": "Saúde",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "1329dcd13890f91e",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL)",
+   "Estabelece diretrizes para implementação da política no SUS",
+   "A ementa não detalha o conteúdo das diretrizes"
+  ],
+  "resumo": "Cria a Política Nacional de Diagnóstico Laboratorial (PNDL) e define diretrizes para sua aplicação no Sistema Único de Saúde (SUS). A ementa não detalha quais são essas diretrizes nem outras medidas previstas.",
+  "tags": [
+   "exames laboratoriais",
+   "diagnóstico",
+   "laboratório",
+   "SUS",
+   "política nacional"
+  ]
+ },
  "2578879": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": null,
@@ -25085,6 +25166,33 @@
    "financiamento"
   ]
  },
+ "2650051": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Cultura, Esporte e Turismo",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "c8de011b569dc8d8",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Tema: regras de tributos e de aduana para a Copa do Mundo Feminina da FIFA 2027",
+   "O evento será realizado no Brasil",
+   "A ementa não especifica quais tributos ou procedimentos são afetados"
+  ],
+  "resumo": "Trata de medidas ligadas a tributos e à fiscalização aduaneira (entrada e saída de mercadorias do país) para a realização da Copa do Mundo Feminina da FIFA de 2027 no Brasil. A ementa não detalha quais medidas são previstas.",
+  "tags": [
+   "Copa do Mundo Feminina",
+   "FIFA 2027",
+   "futebol feminino",
+   "alfândega",
+   "isenção de impostos"
+  ]
+ },
  "2652524": {
   "assunto": "Cultura, Esporte e Turismo",
   "assunto_secundario": "Educação",
@@ -25137,6 +25245,64 @@
    "Poder Executivo",
    "lei complementar",
    "gestão federal"
+  ]
+ },
+ "2655695": {
+  "assunto": "Educação",
+  "assunto_secundario": "Tecnologia e Comunicação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "e0973911d1466c0a",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Altera a Lei nº 14.172, de 10 de junho de 2021",
+   "Amplia o prazo para aplicar os recursos repassados pela União",
+   "Amplia também o prazo para eventual devolução do dinheiro",
+   "Beneficia escolas, alunos e professores da rede pública estadual, distrital e municipal"
+  ],
+  "resumo": "Muda a Lei nº 14.172/2021 para ampliar o prazo de uso e de eventual devolução do dinheiro que a União repassou aos Estados e ao Distrito Federal. Os recursos são para garantir internet, com fins educacionais, a escolas, alunos e professores da rede pública. A ementa não informa o novo prazo.",
+  "tags": [
+   "internet nas escolas",
+   "conectividade",
+   "covid-19",
+   "repasse da União",
+   "ensino público"
+  ]
+ },
+ "2662639": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Tecnologia e Comunicação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "O resumo omite que a exploração de atenção digital, intermediação digital e exploração de dados devem ocorrer através de 'serviços digitais', conforme especificado no texto original que diz 'realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados'"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "bf7bdc8d909d5f73",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria a CIDE-Digital, contribuição de intervenção no domínio econômico",
+   "Atinge agentes econômicos de grande porte da economia digital",
+   "Abrange atenção digital, intermediação digital e exploração econômica de dados",
+   "Trata das perdas com créditos inadimplidos (art. 6º da Lei 14.467/2022) e altera a legislação tributária"
+  ],
+  "resumo": "Cria a CIDE-Digital, uma contribuição cobrada de grandes empresas da economia digital que exploram a atenção digital, intermediam bens, serviços ou conteúdos, ou exploram dados. Também trata de diferenças temporárias ligadas a perdas com créditos inadimplidos e muda a legislação tributária.",
+  "tags": [
+   "CIDE-Digital",
+   "big techs",
+   "tributação digital",
+   "plataformas digitais",
+   "contribuição"
   ]
  },
  "285284": {
