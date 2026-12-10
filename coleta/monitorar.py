@@ -37,6 +37,7 @@ import subprocess
 import sys
 import time
 from datetime import date, datetime
+from http.client import HTTPException
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
@@ -256,8 +257,9 @@ def buscar(url, tentativas=3):
                 return r.status, r.read().decode("utf-8", "replace")
         except HTTPError as e:
             return e.code, ""
-        except (URLError, TimeoutError, OSError) as e:
-            ultimo = str(e)
+        except (URLError, TimeoutError, OSError, HTTPException) as e:
+            # HTTPException cobre a resposta cortada no meio (IncompleteRead), que antes derrubava o monitor
+            ultimo = f"{type(e).__name__}: {e}"[:300]
             time.sleep(3 * (i + 1))
     return 0, ultimo or ""
 
@@ -379,7 +381,7 @@ def atualizar_alerta(rel, hoje, titulo, args):
     try:
         abertos = gh(f"repos/{repo}/issues?state=open&labels=monitoramento&per_page=50") or []
         meu = next((i for i in abertos if i["title"] == titulo and "pull_request" not in i), None)
-        assinatura = hashlib.sha1("\n".join(sorted(rel.erros)).encode("utf-8")).hexdigest()[:12]
+        assinatura = hashlib.sha256("\n".join(sorted(rel.erros)).encode("utf-8")).hexdigest()[:12]  # só identifica a lista de erros; não é segredo
         corpo = (f"O monitoramento achou problemas em {hoje.strftime('%d/%m/%Y')}.\n\n" + rel.texto() +
                  (f"\nLog da execução: {args.execucao_url}\n" if args.execucao_url else "") +
                  "\nEste alerta fecha sozinho quando tudo voltar ao normal.\n"

@@ -21,6 +21,7 @@ Sai com código 1 se algo falhar.
 import ast
 import functools
 import io
+import html.parser
 import http.server
 import json
 import os
@@ -40,6 +41,34 @@ from traduzir_projetos import origem_dos_dados  # noqa: E402
 falhas = []
 
 
+class _TextoVisivel(html.parser.HTMLParser):
+    """Texto que o leitor vê numa página: deixa de fora <script>, <style> e o parágrafo da ementa oficial (<p class="oficial">),
+    que fica em português de propósito. Usa o analisador de HTML (e não expressão regular) para não errar com tags aninhadas."""
+
+    def __init__(self):
+        super().__init__()
+        self.partes, self._pulando = [], None
+
+    def handle_starttag(self, tag, attrs):
+        if self._pulando is None and (tag in ("script", "style") or (tag == "p" and dict(attrs).get("class") == "oficial")):
+            self._pulando = tag
+
+    def handle_endtag(self, tag):
+        if tag == self._pulando:
+            self._pulando = None
+
+    def handle_data(self, data):
+        if self._pulando is None:
+            self.partes.append(data)
+
+
+def texto_visivel(pagina):
+    analisador = _TextoVisivel()
+    analisador.feed(pagina)
+    analisador.close()
+    return " ".join(analisador.partes)
+
+
 def confere(ok, msg):
     print(("  ok  " if ok else "FALHOU ") + msg)
     if not ok:
@@ -47,8 +76,12 @@ def confere(ok, msg):
 
 
 def chaves_do_app():
-    with open(os.path.join(SITE, "app.js"), encoding="utf-8") as f:
-        js = f.read()
+    js = ""
+    arquivos = [os.path.join(SITE, "app.js")] + sorted(
+        os.path.join(raiz, nome) for raiz, _, nomes in os.walk(os.path.join(SITE, "js")) for nome in nomes if nome.endswith(".js"))
+    for arquivo in arquivos:  # o app.js e os módulos de site/js/
+        with open(arquivo, encoding="utf-8") as f:
+            js += f.read() + "\n"
     achadas = set()
     for m in re.finditer(r"\btx\(\s*\"((?:[^\"\\]|\\.)*)\"", js):
         achadas.add(json.loads('"' + m.group(1) + '"'))
@@ -183,9 +216,7 @@ def paginas(saida):
     confere("llms.txt" in ler("en", "llms.txt") and "# Voto de Verdade" in ler("en", "llms.txt"), "en/llms.txt existe")
     confere("Voto de Verdade open data" in ler("en", "dados", "LEIA-ME.md"), "dados abertos têm LEIA-ME em inglês")
     confere(os.path.exists(os.path.join(saida, "en", "openapi.json")), "en/openapi.json existe")
-    texto_en = re.sub(r"<script.*?</script>|<style.*?</style>", "", en, flags=re.S)
-    texto_en = re.sub(r"<p class=\"oficial\".*?</p>", "", texto_en, flags=re.S)
-    texto_en = re.sub(r"<[^>]+>", " ", texto_en)
+    texto_en = texto_visivel(en)
     sobra = [w for w in (" votação ", " deputado ", " projeto ", " resumo ", " Assuntos ", " não ") if w in " " + texto_en + " "]
     confere(not sobra, f"página de projeto em inglês sem português solto{' ' + str(sobra) if sobra else ''}")
 
@@ -230,7 +261,7 @@ def navegador(saida):
     avisor = next(p for p in projetos if p["ar"])
     subst = next(p for p in projetos if p["subst"])
     sem_resumo = next((p for p in projetos if not p["resumo"]), None)
-    rotas = ["/", "/?q=vacina", "/?q=zzzzqq", "/#/deputados", "/#/deputados?q=zzzzqq", "/#/deputados?uf=SP", f"/#/deputado/{dep['id']}",
+    rotas = ["/", "/#/catalogo", "/?q=vacina", "/?q=zzzzqq", "/#/deputados", "/#/deputados?q=zzzzqq", "/#/deputados?uf=SP", f"/#/deputado/{dep['id']}",
              f"/#/deputado/{dep['id']}?v=S", "/#/deputado/1", "/#/sobre", "/#/apoie", "/#/em-numeros", "/#/em-numeros/por-mes", "/#/em-numeros/por-assunto",
              "/#/em-numeros/resultado", "/#/em-numeros/participacao", "/#/em-numeros/placar-votos", "/#/em-numeros/placar-margem", "/#/em-numeros?ano=2025",
              "/#/inteligencia-artificial", "/#/inteligencia-artificial/confianca", "/#/assunto/inexistente", "/#/projeto/999", "/#/foo/bar",
@@ -248,6 +279,9 @@ def navegador(saida):
                attrs: [...document.querySelectorAll('[aria-label],[title],[placeholder],[alt]')].map(e => [e.getAttribute('aria-label'), e.getAttribute('title'), e.getAttribute('placeholder'), e.getAttribute('alt')].filter(Boolean).join(' | ')).join('\\n') };
     }"""
     palavras_pt = re.compile(r"\b(não|votação|votações|deputado|deputados|projeto|projetos|assunto|resumo|inteligência|câmara|sem nota|ranking de)\b", re.I)
+    # Nome oficial entre aspas fica em português de propósito, com a tradução ao lado (ex.: "Selo Câmara de Respeito à Voz do Cidadão"
+    # (Chamber Seal of Respect for the Citizen's Voice)); não conta como português solto. Frase solta sem aspas continua contando.
+    entre_aspas = re.compile(r'"[^"\n]{1,160}"|\u201c[^\u201d\n]{1,160}\u201d')
     with sync_playwright() as p:
         nav = p.chromium.launch()
 
@@ -276,7 +310,7 @@ def navegador(saida):
             d = pg.evaluate(js)
             if d["falta"]:
                 faltas[r] = d["falta"]
-            ach = sorted(set(m.group(0).lower() for m in palavras_pt.finditer(d["texto"] + "\n" + d["attrs"])))
+            ach = sorted(set(m.group(0).lower() for m in palavras_pt.finditer(entre_aspas.sub(" ", d["texto"]) + "\n" + d["attrs"])))
             if ach:
                 solto[r] = ach
             if d["lang"] != "en":

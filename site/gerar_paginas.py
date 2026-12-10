@@ -193,10 +193,39 @@ TEXTOS_DO_MODELO = [
 ]
 
 
+IMPORT_RELATIVO = re.compile(r"""(\b(?:from|import)\s*\(?\s*)(["'])(\.{1,2}/[^"']+?\.js)\2""")
+
+
+def fixar_modulos(site, saida):
+    """O app.js é um módulo e importa os de site/js/. O navegador guarda cópia de cada arquivo por alguns minutos, então um app.js novo
+    não pode abrir um módulo velho. Um único código (impressão de app.js + js/**/*.js juntos) vai no ?v= do app.js e de todo import,
+    nas cópias de `saida`; o código-fonte em site/ continua sem ?v=. Devolve (código, lista dos módulos em js/)."""
+    modulos = sorted(
+        os.path.relpath(os.path.join(raiz, nome), site).replace(os.sep, "/")
+        for raiz, _, nomes in os.walk(os.path.join(site, "js")) for nome in nomes if nome.endswith(".js")
+    )
+    arquivos = ["app.js"] + modulos
+    impressao = hashlib.sha256()
+    for rel in arquivos:
+        with open(os.path.join(site, rel), "rb") as f:
+            impressao.update(rel.encode() + b"\0" + f.read() + b"\0")
+    codigo = impressao.hexdigest()[:10]
+    for rel in arquivos:
+        destino = os.path.join(saida, rel)
+        with open(destino, encoding="utf-8") as f:
+            texto = f.read()
+        novo = IMPORT_RELATIVO.sub(lambda m: f"{m.group(1)}{m.group(2)}{m.group(3)}?v={codigo}{m.group(2)}", texto)
+        if novo != texto:
+            with open(destino, "w", encoding="utf-8") as f:
+                f.write(novo)
+    return codigo, modulos
+
+
 class Gerador:
     """As páginas de um idioma. caminho e rota são sempre os do idioma (en/ é só a pasta onde o inglês é gravado)."""
 
-    def __init__(self, modelo, url, saida, L, doacao="", servico="", idiomas=("pt",), versoes=None):
+    def __init__(self, modelo, url, saida, L, doacao="", servico="", idiomas=("pt",), versoes=None, modulos=()):
+        self.modulos = tuple(modulos)  # arquivos de site/js/ (viram <link rel="modulepreload">)
         self.versoes = versoes or {}  # arquivo do site -> impressão do conteúdo (vira ?v=... no endereço, para o navegador não usar cópia velha)
         self.doacao = doacao
         self.servico = servico
@@ -348,6 +377,8 @@ class Gerador:
         trocas = [
             ('href="fontes/', f'href="{ativos}fontes/'),
             ('href="estilos.css"', f'href="{ativos}estilos.css{self.versao("estilos.css")}"'),
+            ('<script type="module" src="app.js">',
+             "".join(f'<link rel="modulepreload" href="{ativos}{m}{self.versao("app.js")}">\n  ' for m in self.modulos) + '<script type="module" src="app.js">'),
             ('src="app.js"', f'src="{ativos}app.js{self.versao("app.js")}"'),
             ('src="tema.js"', f'src="{ativos}tema.js{self.versao("tema.js")}"'),
             ('class="marca" href="#/"', f'class="marca" href="{raiz or "./"}"'),
@@ -728,6 +759,9 @@ def gerar_idioma(site, g, D, L, URL, doacao):
         (L("Por que nem todo projeto mostra o voto de cada deputado"), [
             L("**{0} das {1} votações ({2}%) foram simbólicas**: os partidos chegam a um acordo e o resultado é anunciado sem registrar o voto de cada deputado. Nesses casos **não há como saber como cada um votou**. Só as {3} votações nominais têm o voto de cada deputado.", meta["simbolicas"], meta["votacoes"], pct_simbolicas_int, meta["nominais"]),
         ]),
+        (L("Últimas votações: só as nominais"), [
+            L("A lista «Últimas votações», na tela inicial, mostra **só votações nominais**, porque são as únicas em que dá para ver o voto de cada deputado. Por isso uma votação simbólica recente não aparece ali: ela está na página do projeto, na do assunto e nos números de [Em números](#/em-numeros). Os projetos que entraram no site há menos de 7 dias levam a etiqueta **Novo**."),
+        ]),
         (L("O que significa “presidia a sessão”"), [
             L("Quem conduz a sessão **só vota em situações previstas** no Regimento Interno da Câmara ([artigo 17](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html)). Nos dados da Câmara, o voto de quem presidia aparece com esse registro, e não como sim ou não."),
         ]),
@@ -737,7 +771,7 @@ def gerar_idioma(site, g, D, L, URL, doacao):
             L("[Ler a licença completa](#/licenca)"),
         ]),
         (L("Quem faz e privacidade"), [
-            L("O Voto de Verdade é um **site independente, sem ligação com a Câmara dos Deputados**, com partidos ou com candidatos. **Não usa cookies** nem ferramentas que rastreiam quem visita. Se você escolher o modo escuro, só o seu navegador guarda essa escolha."),
+            L("O Voto de Verdade é um **site independente, sem ligação com a Câmara dos Deputados**, com partidos ou com candidatos. **Não usa cookies** nem ferramentas que rastreiam quem visita. Só o seu navegador guarda as suas preferências (o modo escuro, o idioma e o fechamento da faixa «Read in English»), e elas nunca são enviadas a ninguém."),
         ]),
     ]
 
@@ -804,6 +838,28 @@ def gerar_idioma(site, g, D, L, URL, doacao):
              og=("texto", titulo_lic, None, None),
              estruturados={"@context": "https://schema.org", "@type": "WebPage", "name": titulo_lic, "url": f"{URL}/{L.prefixo}licenca/", "inLanguage": lang_ld,
                            "license": LICENCA_CONTEUDO, "isPartOf": {"@id": URL + "/" + L.prefixo + "#site"}})
+
+    # ---- Catálogo de componentes (os exemplos aparecem quando o aplicativo abre; aqui ficam os textos, para buscadores e leitores sem JavaScript)
+    titulo_cat = L("Catálogo de componentes")
+    secoes_cat = [
+        (L("Cores"), L("Cada cor tem um papel, e o valor muda no modo escuro. Nenhuma cor lembra partido.")),
+        (L("Tipos de letra"), L("Uma fonte só, a Atkinson Hyperlegible Next, feita para ler bem mesmo com baixa visão. Títulos de página: 32 a 48 px; seções: 24 a 30 px; títulos de cartão: 20 px; títulos pequenos: 17 px; texto de apoio: 18 px; notas e contagens: 15 px.")),
+        (L("Espaços"), L("Os componentes só usam estes papéis, nunca números soltos. Quanto mais distante a relação entre dois elementos, maior o espaço. Quando há dois números, o segundo vale em telas largas.")),
+        (L("Formas e sombras"), L("Cantos arredondados de 16 e 24 px e duas sombras: a comum e a alta (a do cartão sob o cursor).")),
+        (L("Votos"), L("Cada voto se distingue também pela forma, não só pela cor: sim é cheio em azul, não é cheio em tinta, abstenção é vazada, obstrução tem borda tracejada e presidia tem borda pontilhada.")),
+        (L("Em construção"), L("O topo, o rodapé, os filtros, os gráficos de Em números e as telas inteiras entram nas próximas versões do catálogo.")),
+    ]
+    intro_cat = L("As cores, os tipos de letra, os espaços e as peças com que as telas do Voto de Verdade são montadas, como aparecem no site. Tudo aqui é exemplo: nomes, números e votações são inventados. Use o botão de modo escuro para ver os dois temas.")
+    g.montar("catalogo", "catalogo", L("Catálogo de componentes: {0}", NOME),
+             L("Cores, tipos de letra, espaços e peças com que as telas do Voto de Verdade são montadas, com exemplos inventados, nos temas claro e escuro."),
+             f'<div class="miolo texto-longo"><nav class="migalhas" aria-label="{migalha_voce}"><ol><li><a href="../">{L("Início")}</a></li><li aria-current="page">{esc(titulo_cat)}</li></ol></nav>'
+             f'<h1>{esc(titulo_cat)}</h1><p>{esc(intro_cat)}</p>'
+             + "".join(f"<h2>{esc(t)}</h2><p>{esc(x)}</p>" for t, x in secoes_cat)
+             + f'<p class="nota">{esc(L("Os exemplos aparecem quando a página abre com JavaScript."))}</p></div>',
+             markdown=f"# {titulo_cat}\n\n{intro_cat}\n\n" + "\n\n".join(f"## {t}\n\n{x}" for t, x in secoes_cat) + "\n",
+             og=("texto", titulo_cat, None, None),
+             estruturados={"@context": "https://schema.org", "@type": "WebPage", "name": titulo_cat, "url": f"{URL}/{L.prefixo}catalogo/", "inLanguage": lang_ld,
+                           "isPartOf": {"@id": URL + "/" + L.prefixo + "#site"}})
 
     # ---- Em números (as colunas e barras aparecem quando o aplicativo abre; aqui ficam os textos e, em páginas próprias, as tabelas)
     pn = D.painel
@@ -1198,13 +1254,15 @@ def main():
         if os.path.exists(caminho_arq):
             with open(caminho_arq, "rb") as f:
                 versoes[arq] = hashlib.sha256(f.read()).hexdigest()[:10]
+    # o app.js é módulo: o código dele cobre também os arquivos de site/js/ (veja fixar_modulos)
+    versoes["app.js"], modulos = fixar_modulos(args.site, args.saida)
     paginas = {}
     faltam = {}
     n_dep = 0
     geradores = {}
     for cod in idiomas:
         L = Idioma(cod, args.site)
-        g = Gerador(modelo, URL, args.saida, L, so_https(doacao.get("url")), (doacao.get("servico") or "").strip(), idiomas, versoes)
+        g = Gerador(modelo, URL, args.saida, L, so_https(doacao.get("url")), (doacao.get("servico") or "").strip(), idiomas, versoes, modulos)
         Dl = traduzir_dados(args.site, D, L)
         n_dep = gerar_idioma(args.site, g, Dl, L, URL, doacao)
         arquivos_dados, llms = arquivos_de_dados(g, L, URL, meta, args.site, bool(D.painel))
@@ -1247,7 +1305,7 @@ def main():
     versao_data = re.search(r"^## [\d.]+ \((\d{4}-\d{2}-\d{2})\)", open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "CHANGELOG.md"), encoding="utf-8").read(), re.M)
     data_textos = versao_data.group(1) if versao_data else meta["gerado_em"]
     datas_g = geradores["pt"].datas
-    TEXTOS_FIXOS = {"sobre", "licenca", "apoie", "inteligencia-artificial"}
+    TEXTOS_FIXOS = {"sobre", "licenca", "apoie", "inteligencia-artificial", "catalogo"}
 
     def data_de(caminho):
         if caminho in datas_g:

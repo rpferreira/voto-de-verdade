@@ -49,6 +49,8 @@ base = f"http://127.0.0.1:{porta}"
 with open(os.path.join(pasta, "dados", "projetos.json"), encoding="utf-8") as f:
     projetos = json.load(f)
 com_voto = next(p for p in projetos if p["ind"])
+with open(os.path.join(pasta, "dados", "votacoes.json"), encoding="utf-8") as f:
+    votos_da_votacao = max((v for v in json.load(f) if v["p"] == com_voto["id"] and v["t"] == "nominal" and v.get("s")), key=lambda v: (v["d"], v["id"]))  # a mais recente, a que a página do projeto mostra
 with open(os.path.join(pasta, "dados", "deputados.json"), encoding="utf-8") as f:
     deputados = json.load(f)
 with open(os.path.join(pasta, "dados", "assuntos.json"), encoding="utf-8") as f:
@@ -599,9 +601,25 @@ with sync_playwright() as p:
         pg.on("request", lambda r: baixados.append(r.url.split("?")[0].split("/dados/")[-1]) if "/dados/" in r.url else None)
         pg.goto(base + caminho)
         pg.wait_for_selector("#t-recentes", timeout=15000)
-        pg.wait_for_selector("#t-apertadas", timeout=15000)
+        pg.wait_for_selector("#t-deputado", timeout=15000)
         pg.wait_for_timeout(500)
-        confere(pg.locator("#t-recentes ~ ul > li").count() == 5 and pg.locator("#t-apertadas ~ ul > li").count() == 5, f"{nome}: tela inicial mostra 5 últimas votações e 5 decididas por pouco")
+        confere(pg.locator("#t-recentes ~ ul > li").count() == 5 and pg.locator("#t-apertadas").count() == 0, f"{nome}: tela inicial mostra 5 últimas votações e já não tem «Decididas por pouco»")
+        # «Encontre seu deputado»: vem antes das últimas votações, no código e na tela; no computador nome, estado e botão ficam na mesma linha;
+        # nome e estado levam à tela de deputados já filtrada
+        ordem = pg.evaluate("() => { const a = document.getElementById('t-deputado'), b = document.getElementById('t-recentes'); return { antes: !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING), acima: a.getBoundingClientRect().top < b.getBoundingClientRect().top }; }")
+        confere(ordem["antes"] and ordem["acima"], f"{nome}: «Encontre seu deputado» vem antes de «Últimas votações», no código e na tela {ordem}")
+        pg.set_viewport_size({"width": 1280, "height": 900})
+        linha = pg.evaluate("""() => { const c = (e) => { const r = e.getBoundingClientRect(); return r.top + r.height / 2; }, q = document.getElementById('home-dep-q'), u = document.getElementById('home-dep-uf'), b = document.querySelector('.encontre__form .botao');
+          return { alinhados: Math.abs(c(q) - c(u)) < 4 && Math.abs(c(q) - c(b)) < 4, estoura: document.documentElement.scrollWidth > window.innerWidth + 1 }; }""")
+        confere(linha["alinhados"] and not linha["estoura"], f"{nome} 1280px: nome, estado e botão na mesma linha, sem rolagem para o lado {linha}")
+        pg.set_viewport_size({"width": 390, "height": 900})
+        pg.fill("#home-dep-q", "maria")
+        pg.select_option("#home-dep-uf", "GO")
+        pg.click("form[role=search] >> text=/Ver deputados|See deputies/")
+        pg.wait_for_selector("#titulo-deputados", timeout=15000)
+        confere("q=maria" in pg.url and "uf=GO" in pg.url, f"{nome}: «Encontre seu deputado» abre a tela de deputados com nome e estado ({pg.url.split('#')[-1]})")
+        pg.go_back()
+        pg.wait_for_selector("#t-recentes", timeout=15000)
         confere("projetos.json" not in baixados and "votacoes.json" not in baixados, f"{nome}: tela inicial sem baixar projetos.json nem votacoes.json {baixados}")
         confere("destaques.json" in baixados, f"{nome}: destaques vêm de dados/destaques.json")
         if nome == "EN":
@@ -705,12 +723,11 @@ with sync_playwright() as p:
             def adulterar(rota):
                 resp = rota.fetch()
                 d = json.loads(resp.text())
-                for lista, datas_ in ((d["recentes"], [dias_atras(0), dias_atras(6), dias_atras(8), None, dias_atras(1)]), (d["apertadas"], [dias_atras(0)] * 5)):
-                    for it, quando in zip(lista, datas_):
-                        if quando:
-                            it["p"]["inc"] = quando
-                        else:
-                            it["p"].pop("inc", None)
+                for it, quando in zip(d["recentes"], [dias_atras(0), dias_atras(6), dias_atras(8), None, dias_atras(1)]):
+                    if quando:
+                        it["p"]["inc"] = quando
+                    else:
+                        it["p"].pop("inc", None)
                 rota.fulfill(response=resp, body=json.dumps(d))
             pg.route("**/dados/destaques.json", adulterar)
             pg.goto(base + caminho)
@@ -721,7 +738,6 @@ with sync_playwright() as p:
               return /\\d{4}/.test(ant.textContent) && r2.left >= r1.right && Math.abs((r1.top + r1.height / 2) - (r2.top + r2.height / 2)) < 4; }""")
             confere(depois_da_data, f"{nome} {tema}: «Novo» fica logo depois da data, na mesma linha")
             confere(etiquetas.count() == 3 and etiquetas.first.inner_text().lower() == esperado, f"{nome} {tema}: 3 de 5 últimas votações com «Novo» (hoje, 6 dias e 1 dia); 8 dias e sem data ficam sem")
-            confere(pg.locator("#t-apertadas ~ ul .selo-novo").count() == 0, f"{nome} {tema}: «Decididas por pouco» nunca mostra «Novo»")
             contraste = pg.evaluate("""() => { const e = document.querySelector('.selo-novo'), cs = getComputedStyle(e);
               const rgb = (c) => c.match(/[\\d.]+/g).slice(0, 3).map(Number); const lum = ([r, g, b]) => { const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
               const a = lum(rgb(cs.color)), b = lum(rgb(cs.backgroundColor)); return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05); }""")
@@ -730,7 +746,10 @@ with sync_playwright() as p:
     pg = nova(390)
     pg.goto(base + "/")
     pg.wait_for_selector("#t-recentes ~ ul > li", timeout=15000)
-    confere(pg.locator(".selo-novo").count() == 0, "com os dados de hoje (nenhum projeto entrou depois do registro começar) não há «Novo»")
+    # Com os dados do dia, «Novo» aparece só nas últimas votações cujo projeto entrou há menos de 7 dias (depende do dia: não vale fixar um número)
+    esperado_novos = pg.evaluate("""async () => { const d = await (await fetch('dados/destaques.json')).json();
+      return d.recentes.filter((x) => { const dias = x.p.inc ? (Date.now() - Date.parse(x.p.inc + 'T00:00:00Z')) / 864e5 : NaN; return dias > -1 && dias < 7; }).length; }""")
+    confere(pg.locator(".selo-novo").count() == esperado_novos, f"com os dados de hoje, «Novo» só nas últimas votações de projetos com menos de 7 dias no site (esperado {esperado_novos}, na tela {pg.locator('.selo-novo').count()})")
     pg.goto(base + "/#/assunto/saude?todos=1")
     pg.wait_for_selector("ul.projetos .proj", timeout=15000)
     pg.context.close()
@@ -775,7 +794,9 @@ with sync_playwright() as p:
                     linha = pg.evaluate("""() => ({ selos: [...document.querySelectorAll('.selo-resultado')].map((e) => e.innerText),
                       barra: document.querySelectorAll('.resultado-barra .barra-voto > i').length, larg: document.querySelector('.resultado-barra').getBoundingClientRect().width })""")
                     repetida = len(linha["selos"]) > 1 and len(set(linha["selos"])) == 1
-                    confere(not repetida and all(x in pilulas for x in linha["selos"]) and linha["barra"] >= 2 and linha["larg"] > 150, f"{nome} {largura}px: etiqueta de resultado não se repete na página (só aparece de novo se a votação tiver outro resultado) e há barra de sim/não")
+                    # a barra tem um trecho para o sim e outro para o não; numa votação sem nenhum não (ex.: 465 a 0) só há o do sim
+                    segmentos = 2 if votos_da_votacao["s"][1] > 0 else 1
+                    confere(not repetida and all(x in pilulas for x in linha["selos"]) and linha["barra"] >= segmentos and linha["larg"] > 150, f"{nome} {largura}px: etiqueta de resultado não se repete na página (só aparece de novo se a votação tiver outro resultado) e há barra de sim/não")
                 pg.context.close()
 
     print("Home: temas de exemplo e atalho para as últimas votações; Deputados: nome antes dos estados")
@@ -793,10 +814,7 @@ with sync_playwright() as p:
                 pg.fill("#busca", "")
                 pg.wait_for_selector("#t-recentes", state="attached", timeout=15000)
             pg.wait_for_selector("#t-recentes", timeout=15000)
-            pg.locator('.heroi__link a[href="#/"]').click()
-            pg.wait_for_timeout(1200)
-            topo = pg.evaluate("document.getElementById('t-recentes').getBoundingClientRect().top")
-            confere(-5 <= topo <= 200 and pg.evaluate("document.activeElement.id") == "t-recentes", f"{nome} {largura}px: «últimas votações» leva até a lista (topo em {topo:.0f}px, foco no título)")
+            confere(pg.locator(".heroi__link").count() == 0, f"{nome} {largura}px: sem a linha «Já sabe quem?» sob a busca (os atalhos ficam no menu e na tela)")
             pg.context.close()
         pg = nova(390)
         pg.goto(base + caminho + "#/deputados")
@@ -1015,6 +1033,33 @@ with sync_playwright() as p:
         pg.wait_for_selector("#titulo-sobre", timeout=15000)
         confere(pg.locator('main a[href="#/licenca"]').count() == 1, f"{nome}: «Como o site funciona» leva à licença completa")
         pg.context.close()
+
+    print("Catálogo de componentes: as peças de verdade, nos dois temas, em português e em inglês")
+    for caminho, nome, titulo in (("/", "PT", "Catálogo de componentes"), ("/en/", "EN", "Component catalog")):
+        for largura, tema, papel in ((1280, "light", "#f5f6fa"), (390, "dark", "#0b1018")):
+            rot = f"{nome} {largura}px {tema}"
+            pg = com_tema(nova(largura, tema), tema)
+            pg.goto(base + caminho + "catalogo/")
+            pg.wait_for_selector("#titulo-catalogo", timeout=15000)
+            confere(pg.locator("h1").inner_text() == titulo, f"{rot}: título do catálogo")
+            confere(pg.locator(".catalogo__secao").count() == 11, f"{rot}: 11 seções")
+            confere(pg.locator(".catalogo__cor").count() == 11, f"{rot}: 11 cores")
+            confere(pg.locator(".catalogo__valor").first.inner_text() == papel, f"{rot}: o valor de --papel é o do tema na tela ({papel})")
+            confere(pg.locator(".catalogo .proj").count() == 5, f"{rot}: 5 cartões de projeto de exemplo")
+            confere(pg.locator(".catalogo .tiles > li").count() == len(assuntos), f"{rot}: um cartão para cada um dos {len(assuntos)} assuntos")
+            confere(pg.locator(".catalogo .voto").count() == 10, f"{rot}: 10 fichas de voto (5 soltas e 5 nos cartões de deputado)")
+            confere(pg.locator(".catalogo .catalogo__icone").count() >= 13, f"{rot}: ícones listados")
+            confere(sem_rolagem_lateral(pg), f"{rot}: o catálogo não rola para o lado")
+            endereco = pg.url
+            pg.locator(".catalogo .proj").first.click()
+            pg.locator(".catalogo .linha-dep").first.click()
+            confere(pg.url == endereco and pg.locator("#titulo-catalogo").count() == 1, f"{rot}: clicar nos exemplos não sai do catálogo")
+            confere(not pg.erros, f"{rot}: catálogo sem erros no console " + str(pg.erros))
+            pg.context.close()
+        sem = navegador.new_context(java_script_enabled=False).new_page()
+        sem.goto(base + caminho + "catalogo/")
+        confere(sem.locator("h1").inner_text() == titulo and sem.locator("main h2").count() == 6, f"{nome}: catalogo/ tem o texto sem JavaScript")
+        sem.context.close()
 
     print("Como o site funciona: destaques em semibold e links para as fontes")
     EXTERNOS = ["https://dadosabertos.camara.leg.br", "https://www.camara.leg.br", "resolucaodacamaradosdeputados-17-21-setembro-1989", "opensource.org/license/mit", "creativecommons.org/licenses/by/4.0/deed"]

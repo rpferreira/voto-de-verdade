@@ -60,5 +60,563 @@
   "erros": 0,
   "sem_saldo": false,
   "tarefa": "traducao"
+ },
+ {
+  "data": "2026-10-16T13:38:38",
+  "usd": 0.0526,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    10979,
+    1606
+   ],
+   "claude-haiku-4-5-20251001": [
+    9194,
+    1086
+   ]
+  },
+  "feitos": 3,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-10-16T13:38:48",
+  "usd": 0.0258,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7426,
+    1093
+   ]
+  },
+  "feitos": 6,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-10-28T15:38:15",
+  "usd": 0.0568,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    10996,
+    1643
+   ],
+   "claude-haiku-4-5-20251001": [
+    9289,
+    1827
+   ]
+  },
+  "feitos": 3,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-10-28T15:38:25",
+  "usd": 0.0257,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7490,
+    1069
+   ]
+  },
+  "feitos": 6,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-10-29T15:44:31",
+  "usd": 0.0165,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    3638,
+    539
+   ],
+   "claude-haiku-4-5-20251001": [
+    3016,
+    165
+   ]
+  },
+  "feitos": 1,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-10-29T15:44:39",
+  "usd": 0.0168,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    6211,
+    438
+   ]
+  },
+  "feitos": 2,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-04T16:41:30",
+  "usd": 0.0151,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    3554,
+    438
+   ],
+   "claude-haiku-4-5-20251001": [
+    2845,
+    158
+   ]
+  },
+  "feitos": 1,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-04T16:41:38",
+  "usd": 0.0158,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    6041,
+    369
+   ]
+  },
+  "feitos": 2,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-05T16:57:34",
+  "usd": 0.0697,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    14612,
+    2080
+   ],
+   "claude-haiku-4-5-20251001": [
+    12092,
+    1517
+   ]
+  },
+  "feitos": 4,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-05T16:57:45",
+  "usd": 0.0283,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7720,
+    1289
+   ]
+  },
+  "feitos": 8,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-06T16:29:21",
+  "usd": 0.0637,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    14129,
+    1897
+   ],
+   "claude-haiku-4-5-20251001": [
+    11206,
+    1046
+   ]
+  },
+  "feitos": 4,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-06T16:29:30",
+  "usd": 0.0256,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7239,
+    1116
+   ]
+  },
+  "feitos": 8,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-11T16:46:49",
+  "usd": 0.1228,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    25096,
+    3621
+   ],
+   "claude-haiku-4-5-20251001": [
+    20462,
+    3178
+   ]
+  },
+  "feitos": 7,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-11T16:47:04",
+  "usd": 0.0405,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    9183,
+    2213
+   ]
+  },
+  "feitos": 14,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-12T17:14:56",
+  "usd": 0.0674,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    14309,
+    1922
+   ],
+   "claude-haiku-4-5-20251001": [
+    11503,
+    1610
+   ]
+  },
+  "feitos": 4,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-12T17:15:08",
+  "usd": 0.0273,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7537,
+    1222
+   ]
+  },
+  "feitos": 8,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-18T14:46:39",
+  "usd": 0.1137,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    24783,
+    3494
+   ],
+   "claude-haiku-4-5-20251001": [
+    19904,
+    1853
+   ]
+  },
+  "feitos": 7,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-18T14:46:53",
+  "usd": 0.038,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    8784,
+    2039
+   ]
+  },
+  "feitos": 14,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-19T17:23:34",
+  "usd": 0.0345,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7123,
+    1013
+   ],
+   "claude-haiku-4-5-20251001": [
+    5764,
+    865
+   ]
+  },
+  "feitos": 2,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-19T17:23:44",
+  "usd": 0.0214,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    6628,
+    813
+   ]
+  },
+  "feitos": 4,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-25T15:39:46",
+  "usd": 0.0717,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    14527,
+    2181
+   ],
+   "claude-haiku-4-5-20251001": [
+    12066,
+    1758
+   ]
+  },
+  "feitos": 4,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-25T15:39:58",
+  "usd": 0.0296,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7973,
+    1363
+   ]
+  },
+  "feitos": 8,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-26T15:26:09",
+  "usd": 0.0694,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    14513,
+    2022
+   ],
+   "claude-haiku-4-5-20251001": [
+    11971,
+    1638
+   ]
+  },
+  "feitos": 4,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-26T15:26:19",
+  "usd": 0.0296,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7828,
+    1396
+   ]
+  },
+  "feitos": 8,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-11-27T15:11:53",
+  "usd": 0.0341,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7185,
+    961
+   ],
+   "claude-haiku-4-5-20251001": [
+    5808,
+    856
+   ]
+  },
+  "feitos": 2,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-11-27T15:12:02",
+  "usd": 0.0201,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    6600,
+    689
+   ]
+  },
+  "feitos": 4,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-12-03T07:15:26",
+  "usd": 0.1247,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    25327,
+    3700
+   ],
+   "claude-haiku-4-5-20251001": [
+    20790,
+    3259
+   ]
+  },
+  "feitos": 7,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-12-03T07:15:42",
+  "usd": 0.0454,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    9742,
+    2594
+   ]
+  },
+  "feitos": 14,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-12-04T13:59:43",
+  "usd": 0.0842,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    18011,
+    2545
+   ],
+   "claude-haiku-4-5-20251001": [
+    14753,
+    1605
+   ]
+  },
+  "feitos": 5,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-12-04T13:59:56",
+  "usd": 0.0324,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    8218,
+    1598
+   ]
+  },
+  "feitos": 10,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-12-05T14:12:24",
+  "usd": 0.017,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    3583,
+    458
+   ],
+   "claude-haiku-4-5-20251001": [
+    2895,
+    472
+   ]
+  },
+  "feitos": 1,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-12-05T14:12:32",
+  "usd": 0.017,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    6148,
+    474
+   ]
+  },
+  "feitos": 3,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-12-09T20:27:56",
+  "usd": 0.0839,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    17906,
+    2425
+   ],
+   "claude-haiku-4-5-20251001": [
+    14457,
+    1868
+   ]
+  },
+  "feitos": 5,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-12-09T20:28:09",
+  "usd": 0.0318,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    7993,
+    1581
+   ]
+  },
+  "feitos": 10,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
+ },
+ {
+  "data": "2026-12-10T01:43:56",
+  "usd": 0.1034,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    21807,
+    3016
+   ],
+   "claude-haiku-4-5-20251001": [
+    17954,
+    2329
+   ]
+  },
+  "feitos": 6,
+  "erros": 0,
+  "sem_saldo": false
+ },
+ {
+  "data": "2026-12-10T01:44:09",
+  "usd": 0.039,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    9123,
+    2080
+   ]
+  },
+  "feitos": 13,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
  }
 ]
