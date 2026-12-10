@@ -1390,6 +1390,22 @@
 "family farming"
 ]
 },
+"2164910":{
+"h":"dfcbb2f0c50c0e6a",
+"resumo":"Approves the text of an international convention on the protection of the human rights of older persons. The convention was concluded within the Organization of American States (OAS) and signed in Washington on June 15, 2015. The official summary (ementa) does not detail the rules of the convention.",
+"pontos":[
+"Deals with the Inter-American Convention on the Protection of the Human Rights of Older Persons",
+"It was concluded within the Organization of American States (OAS)",
+"It was signed in Washington on June 15, 2015"
+],
+"tags":[
+"older people",
+"older person",
+"convention",
+"OAS",
+"human rights"
+]
+},
 "2166236":{
 "h":"95c04fcb24d73dd7",
 "resumo":"The bill adds a provision to the Statute of the Child and Adolescent (ECA) to require an immediate alert when a child or adolescent goes missing. The alert must be issued by telephone companies and social media sites, in the so-called \"Âmber Brasileiro\" (Brazilian Amber).",
@@ -11410,6 +11426,22 @@
 "adhesion contract"
 ]
 },
+"2476909":{
+"h":"11e4addb165d39d0",
+"resumo":"Changes the Penal Code to provide that anyone convicted of rape of a vulnerable person automatically loses the position, public function or elected office they hold.",
+"pontos":[
+"Amends the Penal Code (Decree-Law No. 2.848/1940)",
+"Provides for automatic loss of position, public function or elected office",
+"Applies in case of conviction for rape of a vulnerable person"
+],
+"tags":[
+"rape of a vulnerable person",
+"loss of mandate",
+"loss of public office",
+"Penal Code",
+"conviction"
+]
+},
 "2477340":{
 "h":"c8acdb934355027a",
 "resumo":"The bill deals with the protection of children and adolescents in digital environments. The official summary (ementa) does not say what rules, obligations or penalties will be established.",
@@ -13772,6 +13804,22 @@
 "resolution"
 ]
 },
+"2578689":{
+"h":"7ace36d0b30e0176",
+"resumo":"Creates the National Laboratory Diagnosis Policy (PNDL) and sets guidelines for its application in the Unified Health System (SUS). The official summary (ementa) does not detail what these guidelines are or any other planned measures.",
+"pontos":[
+"Establishes the National Laboratory Diagnosis Policy (PNDL)",
+"Sets guidelines for implementing the policy in the SUS",
+"The official summary (ementa) does not detail the content of the guidelines"
+],
+"tags":[
+"laboratory tests",
+"diagnosis",
+"laboratory",
+"SUS",
+"national policy"
+]
+},
 "2578879":{
 "h":"b62f5bc8740e3c7f",
 "resumo":"The bill creates effective positions, commission positions and commissioned functions in the staff of the National Council of Justice. It also amends Law No. 11.364 of 2006. The official summary (ementa) does not say how many positions will be created or what they are.",
@@ -15589,6 +15637,22 @@
 "financing"
 ]
 },
+"2650051":{
+"h":"d5c3d6c8b126bcb9",
+"resumo":"Deals with measures related to taxes and customs inspection (entry and exit of goods from the country) for holding the 2027 FIFA Women's World Cup in Brazil. The official summary (ementa) does not detail which measures are planned.",
+"pontos":[
+"Subject: tax and customs rules for the 2027 FIFA Women's World Cup",
+"The event will be held in Brazil",
+"The official summary (ementa) does not specify which taxes or procedures are affected"
+],
+"tags":[
+"Women's World Cup",
+"FIFA 2027",
+"women's football",
+"customs",
+"tax exemption"
+]
+},
 "2652524":{
 "h":"99f757a8b1d9c39b",
 "resumo":"Creates the Trajectories of Success in Giftedness and Twice-Exceptionality Award. The official summary (ementa) does not detail who can receive the award, what the selection criteria are, or how it will be granted.",
@@ -15620,6 +15684,41 @@
 "complementary law",
 "federal management"
 ]
+},
+"2655695":{
+"h":"4b3a996b22247353",
+"resumo":"Changes Law No. 14.172/2021 to extend the deadline for using, and for any return of, the money that the federal government transferred to the states and the Federal District. The funds are meant to guarantee internet access, for educational purposes, to public schools, students and teachers. The official summary (ementa) does not state the new deadline.",
+"pontos":[
+"Amends Law No. 14.172 of June 10, 2021",
+"Extends the deadline for using the funds transferred by the federal government",
+"Also extends the deadline for any return of the money",
+"Benefits schools, students and teachers in the state, district and municipal public school systems"
+],
+"tags":[
+"internet in schools",
+"connectivity",
+"covid-19",
+"federal transfer",
+"public education"
+]
+},
+"2662639":{
+"h":"0b6c042dda1a75a9",
+"resumo":"Creates the CIDE-Digital, a contribution charged to large companies in the digital economy that exploit digital attention, intermediate goods, services or content, or exploit data. It also deals with temporary differences linked to losses from unpaid credits and changes tax legislation.",
+"pontos":[
+"Creates the CIDE-Digital, a contribution for intervention in the economic domain",
+"Applies to large economic agents in the digital economy",
+"Covers digital attention, digital intermediation and the economic exploitation of data",
+"Deals with losses from unpaid credits (art. 6 of Law 14.467/2022) and changes tax legislation"
+],
+"tags":[
+"CIDE-Digital",
+"big techs",
+"digital taxation",
+"digital platforms",
+"contribution"
+],
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary with no support in the original text."
 }
 },
 "votacoes":{
@@ -15838,6 +15937,10 @@
 "2162802-89":{
 "h":"39692dbecddb6999",
 "descricao":"The substitute text to Bill No. 9.133 of 2017, adopted by the rapporteur of the Education Committee, was approved. Yes: 297; No: 107; Abstention: 1; Total: 405."
+},
+"2164910-88":{
+"h":"353df4a9aa979225",
+"descricao":"Approved the Substitute Sub-amendment to Legislative Decree Bill No. 863, of 2017, adopted by the rapporteur of the Committee on the Rights of Older Persons, except for the separate vote."
 },
 "2166236-45":{
 "h":"69876cef904afaeb",
@@ -18229,6 +18332,10 @@
 "h":"bdfabc0316ba5f79",
 "descricao":"The Substitute Sub-amendment to Bill No. 4.734, of 2024, adopted by the rapporteur of the Consumer Protection Committee, was approved."
 },
+"2476909-48":{
+"h":"b450e9821fbaaefa",
+"descricao":"Approved the Substitute Sub-amendment to Bill No. 4.754, of 2024, adopted by the rapporteur of the Constitution and Justice and Citizenship Committee."
+},
 "2477340-69":{
 "h":"ce0c106400f521fc",
 "descricao":"Approved: the global substitute sub-amendment to Bill No. 2.628 of 2022, as adopted by the rapporteur of the Committee on Communication."
@@ -18822,6 +18929,10 @@
 "h":"528a377ea343fbb3",
 "descricao":"Approved: Draft Resolution No. 77 of 2025."
 },
+"2578689-60":{
+"h":"d63dbbabdf1ba25a",
+"descricao":"Approved the Substitute Text to Bill No. 5.478, of 2025, adopted by the rapporteur of the Health Committee, except for the separate vote."
+},
 "2578879-38":{
 "h":"d7d23e3f69de9b85",
 "descricao":"Approved: Bill No. 5.490 of 2025. Yes: 248; No: 164; Abstention: 2; Total: 414."
@@ -19280,6 +19391,10 @@
 "h":"c196f92286700df4",
 "descricao":"Approved the Substitute Text to Bill No. 5.649, of 2026, adopted by the rapporteur of the Committee on Science, Technology and Innovation."
 },
+"2650051-27":{
+"h":"2ccccee576262da7",
+"descricao":"Approved the Reformulated Substitute Text to Bill No. 5.742, of 2026, adopted by the rapporteur of the Finance and Taxation Committee."
+},
 "2652524-16":{
 "h":"d82755d3ca0c4127",
 "descricao":"Approved Resolution Bill No. 50, of 2026."
@@ -19287,6 +19402,18 @@
 "2655570-39":{
 "h":"5739615e546849ae",
 "descricao":"Approved Complementary Bill No. 299, of 2026, except for the separate votes. Yes: 353; No: 128; Abstention: 5; Total: 486."
+},
+"2655695-23":{
+"h":"4761bd4a7b5d4f46",
+"descricao":"Approved Bill No. 5.756, of 2026."
+},
+"2662639-45":{
+"h":"22992ee13657d9c7",
+"descricao":"Approved the Substitute Text to Bill No. 6.155, of 2026, adopted by the rapporteur of the Communication Committee, except for the separate votes."
+},
+"2662639-49":{
+"h":"281324c7c67a191e",
+"descricao":"Approved the Substitute Text to Bill No. 6.155, of 2026, adopted by the rapporteur of the Communication Committee, except for the separate votes. Yes: 361; No: 122; Abstention: 2; Total: 485."
 },
 "345311-270":{
 "h":"8e1aad80c07fa2f9",

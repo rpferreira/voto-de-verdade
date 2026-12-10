@@ -604,5 +604,19 @@
   "feitos": 6,
   "erros": 0,
   "sem_saldo": false
+ },
+ {
+  "data": "2026-12-10T01:44:09",
+  "usd": 0.039,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    9123,
+    2080
+   ]
+  },
+  "feitos": 13,
+  "erros": 0,
+  "sem_saldo": false,
+  "tarefa": "traducao"
  }
 ]
