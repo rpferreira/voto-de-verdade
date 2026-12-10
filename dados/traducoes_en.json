@@ -543,6 +543,21 @@
 "lawsuit"
 ]
 },
+"582806":{
+"h":"0a90e7480cdd22d3",
+"resumo":"Adds an article to Law No. 8.080 of 1990 to require the creation of an identification card for users of the Sistema Único de Saúde (SUS). The official summary (ementa) does not detail what the card will look like, who will issue it or what data it will contain.",
+"pontos":[
+"Adds art. 47-A to Law No. 8.080/1990",
+"Requires the creation of an identification card for SUS users",
+"The official summary (ementa) does not explain how the card would work"
+],
+"tags":[
+"SUS card",
+"user identification",
+"Law 8.080",
+"Sistema Único de Saúde"
+]
+},
 "589982":{
 "h":"0959245c6097b925",
 "resumo":"The bill adds the crime of forced disappearance of a person to the Penal Code. It also changes the Heinous Crimes Law (Law No. 8.072/1990) so that this crime is considered heinous, a category of crimes treated more strictly by the law.",
@@ -605,6 +620,22 @@
 "marine biome",
 "marine conservation",
 "coast"
+]
+},
+"606005":{
+"h":"2f309bebeeee257c",
+"resumo":"Changes the Racial Equality Statute (Law No. 12.288/2010) to include the color or race item in the records, registries and enrollments of the SUS Health Information System.",
+"pontos":[
+"Amends the Racial Equality Statute (Law No. 12.288/2010)",
+"Includes the color or race item in medical records, registries and enrollments",
+"Applies to the SUS Health Information System"
+],
+"tags":[
+"color or race",
+"racial equality",
+"SUS",
+"medical record",
+"Racial Equality Statute"
 ]
 },
 "610520":{
@@ -748,6 +779,22 @@
 "wildlife",
 "highways",
 "railways"
+]
+},
+"949156":{
+"h":"770cc0797992f7ce",
+"resumo":"Changes the Law of Guidelines and Bases of Education (LDB, Law No. 9.394/1996) to deal with full-time education. The official summary (ementa) does not detail which new rules will be added to the law.",
+"pontos":[
+"Amends Law No. 9.394/1996, the Law of Guidelines and Bases of Education (LDB)",
+"The subject is full-time education",
+"The official summary (ementa) does not detail the content of the changes"
+],
+"tags":[
+"full-time school",
+"full-time",
+"LDB",
+"teaching",
+"school day"
 ]
 },
 "962503":{
@@ -1231,6 +1278,22 @@
 ],
 "aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The bill deals with humanitarian emblems linked to international law, but the official summary (ementa) does not say whether the focus is domestic rules or an international commitment."
 },
+"2155928":{
+"h":"5f876645039d0b28",
+"resumo":"Changes the Brazilian Traffic Code (Law No. 9.503 of 1997) to allow tractors and agricultural machinery to circulate, as long as specific conditions are met. The official summary (ementa) does not give these conditions.",
+"pontos":[
+"Amends the Brazilian Traffic Code, Law No. 9.503 of 1997",
+"Deals with the circulation of tractors and agricultural machinery",
+"Circulation would be allowed under specific conditions, not detailed in the official summary (ementa)"
+],
+"tags":[
+"tractor",
+"agricultural machinery",
+"traffic code",
+"road circulation",
+"CTB"
+]
+},
 "2157806":{
 "h":"509bd64cf9c2be50",
 "resumo":"The bill deals with the provision of on-demand audiovisual content, that is, content that the viewer chooses when to watch. The official summary (ementa) also indicates changes to Provisional Measure 2.228-1 of 2001. It does not detail which rules are created.",
@@ -1325,6 +1388,22 @@
 "young people in the countryside",
 "national plan",
 "family farming"
+]
+},
+"2164910":{
+"h":"dfcbb2f0c50c0e6a",
+"resumo":"Approves the text of an international convention on the protection of the human rights of older persons. The convention was concluded within the Organization of American States (OAS) and signed in Washington on June 15, 2015. The official summary (ementa) does not detail the rules of the convention.",
+"pontos":[
+"Deals with the Inter-American Convention on the Protection of the Human Rights of Older Persons",
+"It was concluded within the Organization of American States (OAS)",
+"It was signed in Washington on June 15, 2015"
+],
+"tags":[
+"older people",
+"older person",
+"convention",
+"OAS",
+"human rights"
 ]
 },
 "2166236":{
@@ -1745,6 +1824,21 @@
 "national program"
 ]
 },
+"2204495":{
+"h":"2573feebb9270190",
+"resumo":"Creates the \"National Self-Care Day\" in the national calendar. The official summary (ementa) does not detail the date of the commemoration or whether there will be specific actions tied to the day.",
+"pontos":[
+"Establishes the National Self-Care Day",
+"The date is added to the national calendar",
+"The official summary (ementa) does not say on which day it will be commemorated"
+],
+"tags":[
+"national day",
+"self-care",
+"commemorative date",
+"calendar"
+]
+},
 "2205254":{
 "h":"152e2bab31897d60",
 "resumo":"The bill changes the Fiscal Responsibility Law to prevent the government from limiting the commitment of funds (setting money aside to spend) and the financial movement of expenses of the National Institute of Industrial Property (INPI). Thus, the agency's funds would not be included in spending cuts.",
@@ -1827,17 +1921,18 @@
 ]
 },
 "2215994":{
-"h":"e1a69f73a9848f64",
-"resumo":"The bill deals with the care and rights of people who are victims of burns. The original official summary (ementa) spoke of the rights of people with serious sequelae caused by burns. The official summary does not detail which rights or forms of care are provided for.",
+"h":"1ae23a060f32d1a2",
+"resumo":"Defines rights and the form of care for people who are burn victims, including those left with severe after-effects. The official summary (ementa) does not detail what these rights are or how care will be organized.",
 "pontos":[
-"Deals with the care and rights of people who are victims of burns",
-"The original official summary (ementa) mentioned people with serious sequelae from burns",
-"The official summary (ementa) does not detail which rights are provided for"
+"Deals with the rights of people who are burn victims",
+"The original official summary (ementa) mentions people with severe after-effects of burns",
+"The new official summary (ementa) also speaks of care for victims",
+"The official summary (ementa) does not detail the planned measures"
 ],
 "tags":[
 "burns",
 "burn victims",
-"sequelae",
+"after-effects",
 "victims of burns",
 "health care"
 ]
@@ -2209,6 +2304,22 @@
 "decarbonization"
 ]
 },
+"2238560":{
+"h":"a1660b2cf6f5d7d1",
+"resumo":"Changes Law No. 8.080/1990, which organizes the Unified Health System (SUS), to deal with health education actions carried out by SUS professionals. The official summary (ementa) does not detail which actions are planned or how they will be carried out.",
+"pontos":[
+"Amends Law No. 8.080 of 1990",
+"Deals with health education actions",
+"The actions are carried out by SUS professionals",
+"The official summary (ementa) does not detail the content of the actions"
+],
+"tags":[
+"SUS",
+"health education",
+"Law 8.080",
+"health professionals"
+]
+},
 "2238631":{
 "h":"d8080cb38992e9fb",
 "resumo":"The bill changes Law No. 12.737/2012, known as the Carolina Dieckmann Law. The goal is to prevent the actions of harassers who capture images without authorization using digital photographic equipment. The official summary (ementa) does not detail which measures or penalties will be adopted.",
@@ -2258,6 +2369,23 @@
 "health supplies",
 "research and development",
 "production autonomy"
+]
+},
+"2253448":{
+"h":"5c859cdda18f625d",
+"resumo":"Establishes measures so that the Black population has equitable health care, that is, treatment suited to its needs. The measures apply during epidemics, pandemics, outbreaks of contagious diseases and during a State of Public Calamity. The official summary (ementa) does not detail what the measures are.",
+"pontos":[
+"Deals with comprehensive health care for the Black population",
+"Applies during epidemics, pandemics and outbreaks of contagious diseases",
+"Also applies during a State of Public Calamity",
+"The ementa does not list the specific measures"
+],
+"tags":[
+"Black population",
+"racial equity",
+"pandemic",
+"public calamity",
+"health of the Black population"
 ]
 },
 "2253943":{
@@ -2527,6 +2655,20 @@
 "Ireland",
 "parliamentary diplomacy",
 "bilateral relations"
+]
+},
+"2270540":{
+"h":"40599b6dc47d673f",
+"resumo":"Creates the National Policy on Residency in Health Professional Areas. The official summary (ementa) does not say how the residency will work, who will be able to take part, or what the rules of each program will be.",
+"pontos":[
+"Creates a national policy for residency in health professional areas",
+"The official summary (ementa) does not explain the rules, requirements or operation of the residency"
+],
+"tags":[
+"health residency",
+"multiprofessional residency",
+"health professionals",
+"professional training"
 ]
 },
 "2270800":{
@@ -3401,6 +3543,23 @@
 "international treaty"
 ]
 },
+"2310535":{
+"h":"6ada87d3e85051e6",
+"resumo":"Creates the National Urban Tree Planting Policy, which deals with planting and caring for trees in cities. It also creates the National Information System on Urban Tree Planting. The official summary (ementa) does not detail the rules or who is responsible for each action.",
+"pontos":[
+"Establishes the National Urban Tree Planting Policy",
+"Creates the National Information System on Urban Tree Planting",
+"The official summary (ementa) mentions \"other measures\" without detailing them"
+],
+"tags":[
+"urban forestry",
+"trees",
+"cities",
+"green areas",
+"national policy"
+],
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: The official summary (ementa) does not say what the policy does; \"planting and caring for trees\" is an interpretation of the name."
+},
 "2311727":{
 "h":"f580f5901d4d89eb",
 "resumo":"Approves the text of a social security agreement between Brazil and Bulgaria, signed in Brasília on February 1, 2016. The official summary (ementa) does not detail the rules of the agreement.",
@@ -4237,6 +4396,23 @@
 "cancer prevention"
 ]
 },
+"2332174":{
+"h":"0693f9819a641b87",
+"resumo":"Recognizes that the state is responsible for the forced disappearance of the 11 victims of Acari. It also establishes reparation and non-repetition measures for the victims and the families of the Acari Massacre. The official summary (ementa) does not detail what these measures are.",
+"pontos":[
+"Recognizes the state's responsibility for the forced disappearance of 11 victims of Acari",
+"Provides for reparation measures for victims and families of the Acari Massacre",
+"Provides for non-repetition measures",
+"The ementa does not specify the content of the measures"
+],
+"tags":[
+"Acari Massacre",
+"forced disappearance",
+"reparation for victims",
+"state responsibility",
+"human rights"
+]
+},
 "2333334":{
 "h":"803adf9b92361778",
 "resumo":"The bill creates the National Day in Memory of the Victims of COVID-19. The official summary (ementa) does not detail the date chosen or how the tribute will be held.",
@@ -4317,6 +4493,22 @@
 "penitentiary fund"
 ]
 },
+"2335264":{
+"h":"a175e28be58df592",
+"resumo":"Changes the Code of Criminal Procedure and the Special Courts Law in the rules on when non-penalizing instruments can be used, which are measures that avoid or reduce the application of a penalty. The official summary (ementa) does not detail which changes are made.",
+"pontos":[
+"Amends the Code of Criminal Procedure (Decree-Law No. 3.689/1941)",
+"Amends the Special Courts Law (Law No. 9.099/1995)",
+"Deals with when non-penalizing instruments are applicable"
+],
+"tags":[
+"special courts",
+"code of criminal procedure",
+"decriminalization of penalties",
+"criminal procedure",
+"penalties"
+]
+},
 "2336393":{
 "h":"592270946a51cf25",
 "resumo":"Creates the Desenrola Brasil program, to renegotiate the debts of individuals in default. It also sets rules to make access to credit easier and to reduce the risks of default and over-indebtedness. Amends the CLT, the Civil Code and other laws, and repeals Provisional Measure No. 1.176/2023.",
@@ -4384,6 +4576,21 @@
 "LDB",
 "education management"
 ]
+},
+"2336566":{
+"h":"cbfffd7563d09090",
+"resumo":"Creates the National Policy on Sociocultural Coexistence and Solidarity Economy (PNCS). The official summary (ementa) does not detail the measures, the people served or how the policy would work in practice.",
+"pontos":[
+"Establishes the National Policy on Sociocultural Coexistence and Solidarity Economy (PNCS)",
+"The official summary (ementa) does not explain the measures or who would be served"
+],
+"tags":[
+"solidarity economy",
+"sociocultural coexistence",
+"national policy",
+"PNCS"
+],
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary with no support in the original text."
 },
 "2337246":{
 "h":"36eeb54ed17b3389",
@@ -4479,6 +4686,25 @@
 "real-time location",
 "assault"
 ]
+},
+"2341099":{
+"h":"bbfda03d3be51044",
+"resumo":"Creates the National Bioeconomy Policy, linked to the guidelines for planning balanced national development. It also changes four existing laws and complementary laws, including Law No. 12.187/2009. The official summary (ementa) does not detail the content of the measures.",
+"pontos":[
+"Establishes the National Bioeconomy Policy",
+"Links the policy to the planning of balanced national development",
+"Changes Laws 10.177/2001 and 12.187/2009",
+"Changes Complementary Laws 124/2007, 125/2007 and 129/2009"
+],
+"tags":[
+"bioeconomy",
+"sustainable development",
+"regional development",
+"national policy",
+"climate"
+],
+"aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The official summary (ementa) speaks of a bioeconomy policy and development planning, without detailing whether the focus is the economy or the environment; two automatic readings chose different subjects (Taxes and Economy and Agriculture and Rural Affairs).",
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary with no support in the original text."
 },
 "2341444":{
 "h":"af0f5c7d6d6ea230",
@@ -5960,6 +6186,23 @@
 "MPU"
 ]
 },
+"2361928":{
+"h":"089007393b1038b5",
+"resumo":"Creates the Policy for Coexistence with the Northeastern Drought. The official summary (ementa) does not detail which measures, actions or agencies will be part of this policy.",
+"pontos":[
+"Establishes a national policy aimed at coexistence with drought",
+"The focus is the Northeast region",
+"The official summary (ementa) does not state the planned measures"
+],
+"tags":[
+"drought",
+"Northeast",
+"semiarid region",
+"dry spell",
+"coexistence with drought"
+],
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary with no support in the original text."
+},
 "2362296":{
 "h":"7a8a94229a5626d7",
 "resumo":"The bill makes it mandatory to offer psychological assistance to public safety employees. The official summary (ementa) does not detail who must provide the care, how it works or which categories of employees are included.",
@@ -7180,6 +7423,22 @@
 "Jataí"
 ]
 },
+"2389679":{
+"h":"9a1e7a723061e0cd",
+"resumo":"Gives the name José Richa to the tunnel that connects annexes II and IV of the Chamber of Deputies. The official summary (ementa) does not detail who the honored person was or the reasons for the choice.",
+"pontos":[
+"Sets the name \"José Richa\" for a tunnel of the Chamber of Deputies",
+"The tunnel connects annexes II and IV of the Chamber",
+"It is a draft resolution, an internal rule of the Chamber"
+],
+"tags":[
+"tribute",
+"tunnel",
+"José Richa",
+"Chamber annexes",
+"naming"
+]
+},
 "2390091":{
 "h":"25499109cd151434",
 "resumo":"Creates the National Day of Women in Construction, to be celebrated every year on March 25. The official summary (ementa) does not detail any measures other than creating the commemorative date.",
@@ -7241,6 +7500,23 @@
 "rare disease",
 "benefit",
 "special pension"
+]
+},
+"2394518":{
+"h":"9773d0b2eebc9f31",
+"resumo":"Creates a protocol to receive and assist victims of racial discrimination and similar conduct in schools and other educational establishments across the country. It also changes Law No. 13.431 of 2017 and the Statute of the Child and Adolescent (Law No. 8.069 of 1990).",
+"pontos":[
+"Creates the Protocol for Reception and Assistance of victims of racial discrimination",
+"Applies to educational establishments across the country",
+"Also covers conduct similar to racial discrimination",
+"Amends Laws No. 13.431/2017 and No. 8.069/1990"
+],
+"tags":[
+"racism",
+"racial discrimination",
+"schools",
+"victim support",
+"child and adolescent"
 ]
 },
 "2394688":{
@@ -7554,6 +7830,23 @@
 "remission"
 ]
 },
+"2405324":{
+"h":"0386dff387b08ce0",
+"resumo":"Sets priority in access to the Minha Casa, Minha Vida housing program for some categories of families. The official summary (ementa) highlights families with children and adolescents and those with people with cancer. The official summary (ementa) does not detail the other categories.",
+"pontos":[
+"Deals with access to the Minha Casa, Minha Vida Program",
+"Creates priority for some categories of families",
+"Cites families with children and adolescents",
+"Cites families with people with cancer"
+],
+"tags":[
+"Minha Casa Minha Vida",
+"housing",
+"housing",
+"cancer",
+"children"
+]
+},
 "2405607":{
 "h":"5f4b55e58cfd47ad",
 "resumo":"The bill changes Complementary Law No. 195/2022, called the Paulo Gustavo Law. It extends until December 31, 2024 the deadline for states, the Federal District and municipalities to carry out the funds provided for in this law.",
@@ -7853,6 +8146,21 @@
 "football"
 ]
 },
+"2410357":{
+"h":"7fa7ad2a42ee7e5d",
+"resumo":"Changes the Penal Code to deal with the use of drones in the airspace of prisons. The official summary (ementa) does not detail what the rule will be, or whether there will be a ban or a penalty.",
+"pontos":[
+"Amends the Penal Code (Decree-Law No. 2.848/1940)",
+"Deals with the use of drones in prison airspace",
+"The official summary (ementa) does not detail the rules or penalties"
+],
+"tags":[
+"drones",
+"prisons",
+"jails",
+"Penal Code"
+]
+},
 "2410466":{
 "h":"91698157e6dcaa47",
 "resumo":"The bill changes the Penal Code and other laws to make femicide a crime with its own definition and increase its penalty. It also increases the penalty for other crimes committed against women because of their female sex and provides for other measures to prevent and combat violence against women.",
@@ -7935,6 +8243,22 @@
 "overtime",
 "working hours",
 "holiday"
+]
+},
+"2412504":{
+"h":"014f93e9d477e210",
+"resumo":"Allows the adapted reproduction of works for people with intellectual disabilities. The official summary (ementa) does not detail which types of works are included, who can make the adaptation, or under what conditions.",
+"pontos":[
+"Deals with the adapted reproduction of works",
+"Aimed at people with intellectual disabilities",
+"The official summary (ementa) does not detail the rules for the adaptation"
+],
+"tags":[
+"intellectual disability",
+"adapted works",
+"accessibility",
+"copyright",
+"easy reading"
 ]
 },
 "2413137":{
@@ -9601,6 +9925,22 @@
 "National Environment Fund"
 ]
 },
+"2448532":{
+"h":"065827a1bb81116d",
+"resumo":"Changes article 261 of the Penal Code to deal with anyone who acquires, prepares or uses a vessel or aircraft for an act of violence. Creates article 261-A, which defines as a crime flying an aircraft without proper licensing. It also repeals articles 33 and 35 of Law No. 3.688 of 1941.",
+"pontos":[
+"Amends article 261 of the Penal Code on a vessel or aircraft used in an act of violence",
+"Creates article 261-A: flying an aircraft without licensing becomes a crime",
+"Repeals articles 33 and 35 of Law No. 3.688 of 1941"
+],
+"tags":[
+"Penal Code",
+"aircraft",
+"vessel",
+"licensing",
+"crime"
+]
+},
 "2448730":{
 "h":"4a85d4f1626ccc56",
 "resumo":"The bill creates the National Program to Foster Resilient Schools. The official summary (ementa) does not detail how the program will work, who may take part or what \"resilient\" means in this context.",
@@ -10278,6 +10618,22 @@
 "funds"
 ]
 },
+"2458742":{
+"h":"64d2c3baa8ded9a3",
+"resumo":"Includes early childhood among the beneficiaries of the rights and guarantees set out in the Constitution. The official summary (ementa) does not detail which rights or guarantees would be added or how they would be applied.",
+"pontos":[
+"Constitutional amendment proposal, that is, it changes the text of the Constitution",
+"Names early childhood as a beneficiary of rights and guarantees",
+"The official summary (ementa) does not detail which rights or guarantees would be included"
+],
+"tags":[
+"early childhood",
+"children",
+"Constitution",
+"PEC",
+"children's rights"
+]
+},
 "2459456":{
 "h":"14153e3b6a600b26",
 "resumo":"Releases an extraordinary credit of R$ 1,659,821,159.00 in the federal budget. The money goes to the Ministries of Agriculture and Livestock, of Science, Technology and Innovation, of Agrarian Development and of Ports and Airports, and to Official Credit Operations. The official summary (ementa) does not detail the specific purposes.",
@@ -10535,6 +10891,21 @@
 "foreign garbage"
 ]
 },
+"2462635":{
+"h":"7cb25c93a6053302",
+"resumo":"Establishes a school holiday and the national day of teachers and education professionals. The official summary (ementa) does not give the chosen date or how the holiday will work in schools.",
+"pontos":[
+"Creates the school holiday",
+"Creates the national day of teachers and education professionals",
+"The official summary (ementa) does not state the date or the rules of the holiday"
+],
+"tags":[
+"school holiday",
+"teachers' day",
+"education professionals",
+"commemorative date"
+]
+},
 "2462730":{
 "h":"9c8f7019179b82a7",
 "resumo":"Approves the text of a protocol between Brazil and China on the joint development of CBERS-6. The protocol supplements a cooperation agreement on the peaceful use of outer space science and technology, signed in Beijing on April 14, 2023.",
@@ -10649,6 +11020,22 @@
 "donor seal",
 "food loss",
 "food security"
+]
+},
+"2465246":{
+"h":"8a0c5d9d453b34ec",
+"resumo":"Names the BR-343 viaduct at Ladeira do Uruguai, in the East Zone of Teresina, Piauí, \"Viaduto Severo Eulálio Filho.\" The official summary (ementa) does not detail who the honored person was.",
+"pontos":[
+"Names an already existing viaduct on the BR-343",
+"Location: Ladeira do Uruguai, East Zone of Teresina (PI)",
+"Name chosen: Viaduto Severo Eulálio Filho"
+],
+"tags":[
+"viaduct name",
+"BR-343",
+"Teresina",
+"Piauí",
+"tribute"
 ]
 },
 "2466104":{
@@ -10989,6 +11376,70 @@
 "telecommunications",
 "tax benefit",
 "internet of things"
+]
+},
+"2475487":{
+"h":"c3d68795cee5a59a",
+"resumo":"Deals with the offer of morphological ultrasound exams in the public health system. The official summary (ementa) does not detail who will be entitled to the exam, under what conditions, or what deadlines or rules will apply.",
+"pontos":[
+"Involves morphological ultrasound exams",
+"The exams would be offered in the public health system",
+"The official summary (ementa) does not detail the rules for access to the exam"
+],
+"tags":[
+"ultrasound",
+"exam",
+"SUS",
+"morphological ultrasound",
+"pregnant women"
+]
+},
+"2476576":{
+"h":"f690a24af3b8bc92",
+"resumo":"Changes the Electoral Code (Law No. 4.737/1965) to increase the penalty for the crime provided for in article 299 when it is committed through criminal associations or organizations. To do this, it adds a § 1º to that article.",
+"pontos":[
+"Adds § 1º to article 299 of the Electoral Code",
+"Creates a penalty increase for the crime in article 299",
+"The increase applies when the crime is committed by criminal associations or organizations"
+],
+"tags":[
+"Electoral Code",
+"electoral crime",
+"criminal organization",
+"penalty increase",
+"article 299"
+]
+},
+"2476625":{
+"h":"370af6ad63758211",
+"resumo":"Changes the Consumer Protection Code to address the option of immediate cancellation in adhesion contracts with automatic renewal. The official summary (ementa) does not detail how cancellation would work, or which contracts would be covered.",
+"pontos":[
+"Amends Law 8.078/1990, the Consumer Protection Code",
+"Deals with adhesion contracts with automatic renewal",
+"Provides for an immediate cancellation option"
+],
+"tags":[
+"contract cancellation",
+"automatic renewal",
+"subscription",
+"consumer",
+"adhesion contract"
+]
+},
+"2476909":{
+"h":"11e4addb165d39d0",
+"resumo":"Changes the Penal Code to provide that anyone convicted of rape of a vulnerable person automatically loses the position, public function or elected office they hold.",
+"pontos":[
+"Amends the Penal Code (Decree-Law No. 2.848/1940)",
+"Provides for automatic loss of position, public function or elected office",
+"Applies in case of conviction for rape of a vulnerable person"
+],
+"tags":[
+"rape of a vulnerable person",
+"loss of mandate",
+"loss of public office",
+"Penal Code",
+"conviction"
 ]
 },
 "2477340":{
@@ -12094,6 +12545,22 @@
 "R$ 520 million"
 ]
 },
+"2515534":{
+"h":"de0cff19c915aad4",
+"resumo":"Changes the Heinous Crimes Law (Law No. 8.072/1990) to include the crime of animal cruelty in the list of heinous crimes when the animal dies. Heinous crimes are those that the law treats with stricter rules.",
+"pontos":[
+"Amends Law No. 8.072/1990, the Heinous Crimes Law",
+"Covers the crime of animal cruelty",
+"Applies when the crime results in the animal's death"
+],
+"tags":[
+"cruelty",
+"animals",
+"heinous crime",
+"penalty",
+"animal protection"
+]
+},
 "2515648":{
 "h":"bc80d942d5900512",
 "resumo":"The bill suspends the effects of Decree No. 12.466 of May 22, 2025, using the power of Congress set out in art. 49, V, of the Constitution. The official summary (ementa) does not say what the decree contains or why it is being suspended.",
@@ -12109,6 +12576,21 @@
 "Decree 12.466"
 ],
 "aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The official summary (ementa) does not say what the subject of Decree No. 12.466/2025 is, so the subject cannot be known; two automatic readings chose different subjects (Other and Public Administration and Congress); the bill did not fit well in any of the subjects."
+},
+"2516578":{
+"h":"b6fe5f0bae367382",
+"resumo":"Approves the text of a treaty between Brazil and Guyana on international legal cooperation in civil matters, signed in Georgetown on May 6, 2022. The official summary (ementa) does not detail the rules set out in the treaty.",
+"pontos":[
+"Deals with legal cooperation in civil matters between Brazil and Guyana",
+"The treaty was signed in Georgetown, on May 6, 2022",
+"The official summary (ementa) does not explain the content of the treaty's rules"
+],
+"tags":[
+"Guyana",
+"international treaty",
+"legal cooperation",
+"bilateral agreement"
+]
 },
 "2516804":{
 "h":"d9adb1882d2d91b8",
@@ -12401,6 +12883,20 @@
 "staff"
 ]
 },
+"2531613":{
+"h":"5cbc3ba80ac56a31",
+"resumo":"Creates the National Day of the Consolidation of Brazil's Independence. The official summary (ementa) does not give the date of the commemoration or detail how it will be celebrated.",
+"pontos":[
+"Establishes the National Day of the Consolidation of Brazil's Independence",
+"The official summary (ementa) does not give the date or the way it will be celebrated"
+],
+"tags":[
+"commemorative date",
+"national day",
+"independence",
+"Brazilian history"
+]
+},
 "2531924":{
 "h":"dc2695cb22885853",
 "resumo":"The bill changes the Access to Information Law and the Administrative Misconduct Law to prohibit secrecy being placed on information about spending by the Federal Public Administration. The details of how this works are specified in the text of the proposal.",
@@ -12432,6 +12928,21 @@
 "Chamber of Deputies"
 ],
 "aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary with no support in the original text."
+},
+"2532113":{
+"h":"67db82415b367874",
+"resumo":"Approves the text of a treaty between Brazil and Guyana on mutual legal assistance in criminal matters, signed in Georgetown on May 6, 2022. The official summary (ementa) does not detail the cooperation rules set out in the treaty.",
+"pontos":[
+"Deals with mutual legal assistance in criminal matters between Brazil and Guyana",
+"Treaty signed in Georgetown, on May 6, 2022",
+"Approves the text of the treaty by means of a legislative decree"
+],
+"tags":[
+"Guyana",
+"international treaty",
+"legal cooperation",
+"criminal matters"
+]
 },
 "2532468":{
 "h":"3d14f2c52e70cd86",
@@ -12744,6 +13255,21 @@
 "UN"
 ]
 },
+"2551091":{
+"h":"9c898f842d270d03",
+"resumo":"Inscribes the name of Padre Inácio de Sousa Rolim in the Book of Heroes and Heroines of the Homeland, which is a record honoring people recognized by the country. The official summary (ementa) does not detail who he was or the reasons for the honor.",
+"pontos":[
+"Includes Padre Inácio de Sousa Rolim in the Book of Heroes and Heroines of the Homeland",
+"It is a symbolic honor, with no rules or expenses described in the official summary (ementa)"
+],
+"tags":[
+"tribute",
+"Padre Inácio de Sousa Rolim",
+"Book of Heroes",
+"national hero"
+],
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary without support in the original text."
+},
 "2551307":{
 "h":"1eee108336bdeb03",
 "resumo":"The bill changes the Penal Code and the Heinous Crimes Law to increase the penalties for homicide and bodily injury when the victim is a state agent. The official summary (ementa) also indicates that the text contains other provisions, without detailing them.",
@@ -12888,6 +13414,23 @@
 ],
 "aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The bill covers a social benefit (Auxílio Gás), but it can also be seen as an energy and economy topic."
 },
+"2557714":{
+"h":"1776178e389f8996",
+"resumo":"Changes the law that created the Habite Seguro Program. It changes the criteria for granting economic subsidies (financial aid from the government) and creates a new situation in which a person can access real estate credit under the program. The official summary (ementa) does not detail what these criteria or this new situation are.",
+"pontos":[
+"Amends Law No. 14.312 of 2022, on the Habite Seguro Program",
+"Changes the criteria for granting economic subsidies",
+"Creates a new case of access to real estate credit under the program"
+],
+"tags":[
+"Habite Seguro",
+"real estate credit",
+"subsidy",
+"housing",
+"housing finance"
+],
+"aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: the words in the official summary (ementa) suggest Public Safety."
+},
 "2558704":{
 "h":"7b69bc147bbfb916",
 "resumo":"The bill creates ways for oversight and control bodies to work together with criminal prosecution bodies, which are responsible for investigating crimes and bringing them to court. The official summary (ementa) does not say what these mechanisms are.",
@@ -13001,6 +13544,23 @@
 "civil servants"
 ]
 },
+"2562481":{
+"h":"0735f8eac5e723d0",
+"resumo":"Changes the law that organizes the defense of competition (Law No. 12.529/2011). Defines how Cade designates economic agents of \"systemic relevance\" in digital markets and how it imposes special obligations on them. Creates the Superintendence of Digital Markets within Cade.",
+"pontos":[
+"Amends Law No. 12.529 of 2011, which deals with economic defense",
+"Provides for a process to designate agents of systemic relevance in digital markets",
+"Provides for a process to determine special obligations for these agents",
+"Creates the Superintendence of Digital Markets in Cade"
+],
+"tags":[
+"Cade",
+"digital markets",
+"competition",
+"big tech",
+"digital platforms"
+]
+},
 "2562764":{
 "h":"71740e7c0764fe3a",
 "resumo":"The bill recognizes the city of Jaguariúna, in the State of São Paulo, as the \"Country Capital of Brazil\". It is an honorary title for the city.",
@@ -13063,6 +13623,22 @@
 "careers",
 "Judiciary branch",
 "Law 11.416"
+]
+},
+"2565161":{
+"h":"62582a2ea120dabe",
+"resumo":"Approves the text of a treaty between Brazil and Japan on mutual legal assistance in criminal matters. The agreement was signed in Tokyo on January 25, 2024. The official summary (ementa) does not detail the cooperation rules set out in the treaty.",
+"pontos":[
+"Concerns an agreement between Brazil and Japan",
+"Subject of the treaty: mutual legal assistance in criminal matters",
+"Signed in Tokyo on January 25, 2024"
+],
+"tags":[
+"Brazil Japan treaty",
+"legal cooperation",
+"international legal assistance",
+"international agreement",
+"criminal matters"
 ]
 },
 "2565441":{
@@ -13228,6 +13804,22 @@
 "resolution"
 ]
 },
+"2578689":{
+"h":"7ace36d0b30e0176",
+"resumo":"Creates the National Laboratory Diagnosis Policy (PNDL) and sets guidelines for its application in the Unified Health System (SUS). The official summary (ementa) does not detail what these guidelines are or any other planned measures.",
+"pontos":[
+"Establishes the National Laboratory Diagnosis Policy (PNDL)",
+"Sets guidelines for implementing the policy in the SUS",
+"The official summary (ementa) does not detail the content of the guidelines"
+],
+"tags":[
+"laboratory tests",
+"diagnosis",
+"laboratory",
+"SUS",
+"national policy"
+]
+},
 "2578879":{
 "h":"b62f5bc8740e3c7f",
 "resumo":"The bill creates effective positions, commission positions and commissioned functions in the staff of the National Council of Justice. It also amends Law No. 11.364 of 2006. The official summary (ementa) does not say how many positions will be created or what they are.",
@@ -13343,6 +13935,23 @@
 "committees",
 "party leadership",
 "Chamber of Deputies"
+]
+},
+"2584437":{
+"h":"d51dd6e27509e246",
+"resumo":"Creates the National Program for Annual Pediatric/Medical and Emotional/Psychosocial Monitoring of Childhood and Adolescence (PNAPE), called the Augusto Cury Law. The State would monitor the development of children and adolescents every year, with periodic listening, to prevent violence, sexual abuse and other harm. Amends Law No. 8.069 of 1990.",
+"pontos":[
+"Creates the PNAPE, a program of annual pediatric, medical and emotional monitoring of children and adolescents",
+"Mentions prevention of violence, neglect, exploitation, human trafficking and sexual abuse",
+"Provides for active and periodic listening to children and adolescents",
+"Amends Law No. 8.069 of 1990"
+],
+"tags":[
+"child",
+"adolescent",
+"Augusto Cury Law",
+"sexual abuse",
+"mental health"
 ]
 },
 "2585316":{
@@ -13737,6 +14346,23 @@
 "tax regime",
 "RETAD"
 ]
+},
+"2602370":{
+"h":"c29b687eaa8d91b8",
+"resumo":"Changes the Civil Code and the Statute of Older Persons to deal with liability for abusive interdiction. The official summary (ementa) does not say who would be held liable, or what the consequences would be.",
+"pontos":[
+"Amends the Civil Code (Law No. 10.406/2002)",
+"Amends the Statute of Older Persons (Law No. 10.741/2003)",
+"Subject: liability for abusive interdiction"
+],
+"tags":[
+"interdiction",
+"guardianship",
+"older people",
+"Civil Code",
+"liability"
+],
+"aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The focus can be read as the rights of older persons or as Civil Code rules on interdiction and liability."
 },
 "2603272":{
 "h":"cc0b4fc65e144192",
@@ -14173,6 +14799,22 @@
 "profession"
 ]
 },
+"2617269":{
+"h":"5df95faec49d5b26",
+"resumo":"Sets rules for electric power distribution companies to share the overhead physical infrastructure they own (such as poles) with telecommunications companies. It also changes three laws: Law No. 9.427/1996, Law No. 9.472/1997 and Law No. 14.947/2024.",
+"pontos":[
+"Deals with the sharing of overhead physical infrastructure of power distribution companies",
+"The sharing is with telecommunications service companies",
+"Amends Laws No. 9.427/1996, No. 9.472/1997 and No. 14.947/2024"
+],
+"tags":[
+"poles",
+"infrastructure sharing",
+"power distributors",
+"telecommunications",
+"internet"
+]
+},
 "2617614":{
 "h":"0ba89c8909e34300",
 "resumo":"The bill amends the Standing Orders of the Chamber of Deputies, which gather the rules for how the House works. The change creates the Secretariat for Monitoring and Oversight of the Decisions of the Inter-American Human Rights System. The official summary (ementa) does not detail the secretariat's functions.",
@@ -14219,6 +14861,38 @@
 "provisional measure",
 "budget",
 "Mines and Energy"
+]
+},
+"2620100":{
+"h":"aac516fc8ba28288",
+"resumo":"Creates, within the Chamber of Deputies, the \"Selo Câmara de Respeito à Voz do Cidadão\" (Chamber Seal of Respect for the Citizen's Voice). The official summary (ementa) does not say who can receive the seal, what the criteria are, or how it will be granted.",
+"pontos":[
+"Establishes the \"Selo Câmara de Respeito à Voz do Cidadão\" (Chamber Seal of Respect for the Citizen's Voice)",
+"The seal applies within the Chamber of Deputies",
+"The official summary (ementa) does not explain the criteria or who can receive the seal"
+],
+"tags":[
+"seal",
+"Chamber of Deputies",
+"citizen's voice",
+"resolution bill"
+],
+"aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The seal is created within the Chamber, but it can also be seen as a tribute or recognition, and the official summary (ementa) does not say who receives it."
+},
+"2620905":{
+"h":"82552fee495397fd",
+"resumo":"Approves the text of an agreement among the MERCOSUL countries and Associated States on the mutual recognition of protection measures for women in situations of gender-based violence. The agreement was signed in Asunción, Paraguay, on July 20, 2022.",
+"pontos":[
+"Approves an international agreement signed in Asunción, Paraguay, on July 20, 2022",
+"Involves the States Parties of MERCOSUL and the Associated States",
+"The subject of the agreement is the mutual recognition of protection measures for women in situations of gender-based violence"
+],
+"tags":[
+"MERCOSUL",
+"violence against women",
+"protective measures",
+"international agreement",
+"gender-based violence"
 ]
 },
 "2620930":{
@@ -14329,6 +15003,53 @@
 "provisional measure",
 "budget",
 "Integration and Regional Development"
+]
+},
+"2628054":{
+"h":"4f3bbacd4b203e17",
+"resumo":"Creates the national policy \"Mulheres em Movimento\" (Women in Motion), aimed at women's economic autonomy, entrepreneurship and productive inclusion. The proposal also changes five existing laws, from 1990, 1993, 2020, 2021 and 2024. The official summary (ementa) does not detail what each change alters.",
+"pontos":[
+"Establishes the Integrated National Policy \"Mulheres em Movimento\"",
+"Focus on women's economic autonomy, entrepreneurship and productive inclusion",
+"Changes Laws 8.742/1993, 13.999/2020, 14.133/2021, 14.995/2024 and 8.029/1990"
+],
+"tags":[
+"women",
+"women's entrepreneurship",
+"economic autonomy",
+"Mulheres em Movimento",
+"productive inclusion"
+]
+},
+"2629121":{
+"h":"01fdd4277f55fe0e",
+"resumo":"Deals with granting a prize to the players of the Brazilian national team who played in the FIFA Women's World Cup of 1995. The official summary (ementa) does not give the amount, the form of payment or who will bear the cost.",
+"pontos":[
+"Provides for a prize for the players of the Brazilian national team in the 1995 FIFA Women's World Cup",
+"The official summary (ementa) does not state the amount or the rules for paying the prize"
+],
+"tags":[
+"prize",
+"women's national team",
+"women's soccer",
+"1995 World Cup",
+"tribute"
+]
+},
+"2629310":{
+"h":"0ff019c0226e23ca",
+"resumo":"Approves the text of the 2009 Hong Kong International Convention on the safe and environmentally sound recycling of ships. Approving the text allows Brazil to join this international agreement.",
+"pontos":[
+"Deals with the 2009 Hong Kong Convention (HKC)",
+"The subject of the convention is the safe and environmentally sound recycling of ships",
+"Its purpose is Brazil's accession to the agreement"
+],
+"tags":[
+"Hong Kong Convention",
+"ship recycling",
+"international treaty",
+"HKC",
+"Brazil's accession"
 ]
 },
 "2629561":{
@@ -14509,6 +15230,21 @@
 "Simples Nacional"
 ]
 },
+"2636164":{
+"h":"c0722ccb373b7f65",
+"resumo":"Changes Law No. 13.483 of September 21, 2017. The official summary (ementa) does not detail what will be changed or what the subject of the law is, so it is not possible to know the content of the change from the official text.",
+"pontos":[
+"Changes Law No. 13.483 of September 21, 2017",
+"The official summary (ementa) does not state the content of the changes",
+"It was reviewed by the Committee on Science, Technology and Innovation"
+],
+"tags":[
+"Law 13.483",
+"law amendment",
+"2017"
+],
+"aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The official summary (ementa) only cites the number of a law and does not state the subject; the text of the votes does not detail the content either; two automatic readings chose different subjects (Other and Technology and Communication); the bill did not fit well in any of the subjects."
+},
 "2637101":{
 "h":"fd78427054d813cc",
 "resumo":"Adds more careers and special job plans to those that receive the compensation provided for in Law No. 12.855/2013. Changes Law No. 15.367/2026 so that people named in two constitutional amendments can make the choice provided for in that law. It also transforms vacant permanent positions.",
@@ -14539,6 +15275,21 @@
 "FIFA 2027",
 "women's football",
 "Law 15.421"
+]
+},
+"2637478":{
+"h":"45f5aa6912e1c36b",
+"resumo":"Recognizes the traditional handicrafts of the State of Maranhão as an expression of national culture. The official summary (ementa) does not detail other measures, such as financial support or specific rules for artisans.",
+"pontos":[
+"Deals with the traditional handicrafts of Maranhão",
+"Recognizes these handicrafts as an expression of national culture",
+"The official summary (ementa) does not mention any measures other than the recognition"
+],
+"tags":[
+"handicrafts",
+"Maranhão",
+"folk culture",
+"cultural recognition"
 ]
 },
 "2637883":{
@@ -14591,6 +15342,58 @@
 "Jardim da Imaculada"
 ]
 },
+"2639957":{
+"h":"26a53d0a2846c617",
+"resumo":"Authorizes the creation of credit lines to renegotiate rural credit debts and Rural Product Notes (CPR) debts. It also authorizes the federal government to take part in a guarantee fund that covers rural credit operations of producers affected by adverse weather events.",
+"pontos":[
+"Authorizes credit lines to settle rural credit debts and Rural Product Notes debts",
+"Authorizes the federal government to take part in a guarantee fund for rural credit operations",
+"The fund serves rural producers affected by adverse weather events",
+"Changes Provisional Measure 1359/2026 and Law 11.540/2007"
+],
+"tags":[
+"rural debts",
+"rural credit",
+"CPR",
+"drought",
+"guarantee fund"
+],
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary without support in the original text."
+},
+"2641546":{
+"h":"aaec6c130e5befda",
+"resumo":"Changes Law No. 15.473/2026, which had already amended Laws No. 9.818/1999 and No. 12.712/2012, on the Brazilian system of official support for export credit. The official summary (ementa) does not detail which changes are made.",
+"pontos":[
+"Amends Law No. 15.473 of July 22, 2026",
+"That law changes Laws No. 9.818/1999 and No. 12.712/2012",
+"Subject: official system of support for export credit",
+"The official summary (ementa) does not explain the specific measures"
+],
+"tags":[
+"export credit",
+"exports",
+"foreign trade",
+"provisional measure",
+"financing"
+]
+},
+"2642095":{
+"h":"f113c3d520fc50c2",
+"resumo":"Provides for ending the parent-child legal bond and the loss of the right to alimony (support payments) between parents and children in cases of serious emotional abandonment, domestic or family violence, sexual abuse or exploitation, or cruel or degrading treatment. Changes the Civil Code and the Public Records Law.",
+"pontos":[
+"Deals with ending the parent-child bond between ascendants and descendants",
+"Provides for loss of the right to alimony in these cases",
+"Cites serious emotional abandonment, family violence and sexual abuse as causes",
+"Changes the Civil Code and the Public Records Law"
+],
+"tags":[
+"parentage",
+"child support",
+"emotional abandonment",
+"Civil Code",
+"family violence"
+]
+},
 "2642167":{
 "h":"c361cbc1ea12bcee",
 "resumo":"The bill deals with the transformation of vacant positions in the permanent staff of the Regional Labor Court of the 18th Region. The official summary (ementa) states that this happens without an increase in expenses. The official summary (ementa) does not detail which positions are transformed or into which.",
@@ -14636,6 +15439,70 @@
 "technological education"
 ],
 "aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: two automatic readings chose different subjects (Education and Public Administration and Congress)."
+},
+"2643429":{
+"h":"982752b5b8a601db",
+"resumo":"Releases R$ 360 million in extraordinary credit to the Ministry of Integration and Regional Development. The official summary (ementa) does not detail what the money will be used for, saying only \"for the purpose specified\".",
+"pontos":[
+"Extraordinary credit of R$ 360,000,000.00",
+"Beneficiary: Ministry of Integration and Regional Development",
+"The official summary (ementa) does not state the specific purpose of the spending"
+],
+"tags":[
+"extraordinary credit",
+"provisional measure",
+"budget",
+"R$ 360 million",
+"regional development"
+]
+},
+"2643435":{
+"h":"37cb221a3553cf41",
+"resumo":"Releases an extraordinary credit of R$ 924,985,960.00 in the budget for two ministries: Agrarian Development and Family Farming, and Development and Social Assistance, Family and Fight Against Hunger. The official summary (ementa) does not detail what the money will be used for.",
+"pontos":[
+"Amount of the extraordinary credit: R$ 924,985,960.00",
+"Benefits the Ministry of Agrarian Development and Family Farming",
+"Benefits the Ministry of Development and Social Assistance, Family and Fight Against Hunger",
+"The official summary (ementa) says only that the purposes are those it specifies"
+],
+"tags":[
+"extraordinary credit",
+"provisional measure",
+"budget",
+"family farming",
+"social assistance"
+]
+},
+"2643736":{
+"h":"cfc1b663ffc5dda4",
+"resumo":"Creates the Passe Enem, a benefit that gives free public transit to people who take the National High School Exam (Enem) on exam days. It also sets that the federal government pays the cost of this benefit.",
+"pontos":[
+"Creates the Passe Enem, a fare benefit for Enem participants",
+"Free public transit on the days the exams are held",
+"The federal government is responsible for funding the benefit"
+],
+"tags":[
+"Enem",
+"free pass",
+"free transit",
+"bus",
+"university entrance exam"
+]
+},
+"2644208":{
+"h":"4bfef5326ca7645b",
+"resumo":"Recognizes the Romaria do Divino Pai Eterno as an expression of national culture. The pilgrimage is held in the municipality of Trindade, in the state of Goiás. The official summary (ementa) does not detail other measures.",
+"pontos":[
+"Recognizes the Romaria do Divino Pai Eterno as an expression of national culture",
+"The pilgrimage takes place in Trindade, in the state of Goiás"
+],
+"tags":[
+"pilgrimage",
+"Divino Pai Eterno",
+"Trindade",
+"Goiás",
+"national culture"
+]
 },
 "2645239":{
 "h":"414c537806f347c2",
@@ -14686,6 +15553,73 @@
 "Rodrigo Pacheco"
 ]
 },
+"2646241":{
+"h":"bbd27516e10f3bb9",
+"resumo":"Opens an extraordinary credit of R$ 6.605 billion in the budget in favor of the Ministry of Mines and Energy. The official summary (ementa) does not detail what the money will be used for, saying only \"for the purposes specified\".",
+"pontos":[
+"Extraordinary credit of R$ 6,605,000,000.00",
+"Beneficiary: Ministry of Mines and Energy",
+"The official summary (ementa) does not state the purpose of the funds",
+"It is a provisional measure"
+],
+"tags":[
+"extraordinary credit",
+"provisional measure",
+"mines and energy",
+"budget"
+]
+},
+"2647427":{
+"h":"001ba494e20ac0a8",
+"resumo":"Changes the Maria da Penha Law to set minimum guarantees for electronic monitoring used as an urgent protective measure. The official summary (ementa) mentions sound and light alerts, the exceptional use of remote physical restraint, and the protection of the victim.",
+"pontos":[
+"Amends the Maria da Penha Law (Law No. 11.340/2006)",
+"Deals with electronic monitoring as an urgent protective measure",
+"Provides for sound and light alerts",
+"Provides for the exceptional use of remote physical restraint"
+],
+"tags":[
+"Maria da Penha Law",
+"electronic ankle monitor",
+"domestic violence",
+"protective measure",
+"monitoring"
+]
+},
+"2648606":{
+"h":"d248cf03286e29c8",
+"resumo":"Releases an extraordinary credit of R$ 6,494,296,446.00 in the federal government's budget, intended for \"Financial Charges of the Federal Government\". The official summary (ementa) says the money is for \"the purpose specified\", but does not detail what that purpose is.",
+"pontos":[
+"Opens extraordinary credit of R$ 6,494,296,446.00",
+"The amount is in favor of Financial Charges of the Federal Government",
+"The official summary (ementa) does not detail the purpose of the spending",
+"It is a provisional measure, issued in 2026"
+],
+"tags":[
+"extraordinary credit",
+"provisional measure",
+"budget",
+"public spending",
+"financial charges"
+]
+},
+"2648616":{
+"h":"593ee395a168da6d",
+"resumo":"Releases R$ 300 million in extraordinary credit to the Ministry of Integration and Regional Development. The official summary (ementa) does not detail what the money will be used for, saying only \"for the purpose specified\".",
+"pontos":[
+"Credit amount: R$ 300,000,000.00",
+"Beneficiary: Ministry of Integration and Regional Development",
+"It is extraordinary credit, opened by provisional measure",
+"The official summary (ementa) does not state the specific purpose of the spending"
+],
+"tags":[
+"extraordinary credit",
+"provisional measure",
+"budget",
+"regional integration",
+"funds"
+]
+},
 "2648807":{
 "h":"53cd2d21560c3cd9",
 "resumo":"Authorizes financial support in 2026 for independent sugarcane producers in the Northeast. It also authorizes directing funds to reimbursable financing lines, to renew fleets. It also changes three laws: 9.818/1999, 11.540/2007 and 14.947/2024.",
@@ -14702,6 +15636,89 @@
 "fleet renewal",
 "financing"
 ]
+},
+"2650051":{
+"h":"d5c3d6c8b126bcb9",
+"resumo":"Deals with measures related to taxes and customs inspection (entry and exit of goods from the country) for holding the 2027 FIFA Women's World Cup in Brazil. The official summary (ementa) does not detail which measures are planned.",
+"pontos":[
+"Subject: tax and customs rules for the 2027 FIFA Women's World Cup",
+"The event will be held in Brazil",
+"The official summary (ementa) does not specify which taxes or procedures are affected"
+],
+"tags":[
+"Women's World Cup",
+"FIFA 2027",
+"women's football",
+"customs",
+"tax exemption"
+]
+},
+"2652524":{
+"h":"99f757a8b1d9c39b",
+"resumo":"Creates the Trajectories of Success in Giftedness and Twice-Exceptionality Award. The official summary (ementa) does not detail who can receive the award, what the selection criteria are, or how it will be granted.",
+"pontos":[
+"Establishes an award called Trajectories of Success in Giftedness and Twice-Exceptionality",
+"The award's theme is giftedness and twice-exceptionality",
+"The official summary (ementa) does not state selection criteria or how the award is delivered"
+],
+"tags":[
+"award",
+"giftedness",
+"high abilities",
+"twice-exceptionality",
+"tribute"
+]
+},
+"2655570":{
+"h":"a98750099f1ccfb6",
+"resumo":"Changes six laws, including complementary laws from 2020, 2023, 2025 and 2026, to give the federal Executive branch new management instruments. The official summary (ementa) says the goal is the country's macroeconomic stability and conditions for socioeconomic development. The ementa does not detail what these instruments are.",
+"pontos":[
+"Amends four complementary laws and two ordinary laws (Law 11.540/2007 and Law 9.796/1999)",
+"Gives the federal Executive branch new management instruments",
+"Cites macroeconomic stability and socioeconomic development as its purpose",
+"The ementa does not explain the content of the changes to each law"
+],
+"tags":[
+"macroeconomic stability",
+"Executive branch",
+"complementary law",
+"federal management"
+]
+},
+"2655695":{
+"h":"4b3a996b22247353",
+"resumo":"Changes Law No. 14.172/2021 to extend the deadline for using, and for any return of, the money that the federal government transferred to the states and the Federal District. The funds are meant to guarantee internet access, for educational purposes, to public schools, students and teachers. The official summary (ementa) does not state the new deadline.",
+"pontos":[
+"Amends Law No. 14.172 of June 10, 2021",
+"Extends the deadline for using the funds transferred by the federal government",
+"Also extends the deadline for any return of the money",
+"Benefits schools, students and teachers in the state, district and municipal public school systems"
+],
+"tags":[
+"internet in schools",
+"connectivity",
+"covid-19",
+"federal transfer",
+"public education"
+]
+},
+"2662639":{
+"h":"0b6c042dda1a75a9",
+"resumo":"Creates the CIDE-Digital, a contribution charged to large companies in the digital economy that exploit digital attention, intermediate goods, services or content, or exploit data. It also deals with temporary differences linked to losses from unpaid credits and changes tax legislation.",
+"pontos":[
+"Creates the CIDE-Digital, a contribution for intervention in the economic domain",
+"Applies to large economic agents in the digital economy",
+"Covers digital attention, digital intermediation and the economic exploitation of data",
+"Deals with losses from unpaid credits (art. 6 of Law 14.467/2022) and changes tax legislation"
+],
+"tags":[
+"CIDE-Digital",
+"big techs",
+"digital taxation",
+"digital platforms",
+"contribution"
+],
+"aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary with no support in the original text."
 }
 },
 "votacoes":{
@@ -14817,6 +15834,10 @@
 "h":"88de915c9c62f9af",
 "descricao":"The global substitute sub-amendment to Bill No. 347 of 2003, adopted by the rapporteur of the Environment and Sustainable Development Committee, was approved, except for the separate vote. Yes: 427; No: 1; Total: 428."
 },
+"110593-119":{
+"h":"994854ce46d0e388",
+"descricao":"Approved the Substitute Sub-amendment to Bill No. 8.841, of 2017, adopted by the rapporteur of the Constitution and Justice and Citizenship Committee."
+},
 "1194323-97":{
 "h":"f0dbda84152b44db",
 "descricao":"Bill No. 956 of 2015 was approved."
@@ -14916,6 +15937,10 @@
 "2162802-89":{
 "h":"39692dbecddb6999",
 "descricao":"The substitute text to Bill No. 9.133 of 2017, adopted by the rapporteur of the Education Committee, was approved. Yes: 297; No: 107; Abstention: 1; Total: 405."
+},
+"2164910-88":{
+"h":"353df4a9aa979225",
+"descricao":"Approved the Substitute Sub-amendment to Legislative Decree Bill No. 863, of 2017, adopted by the rapporteur of the Committee on the Rights of Older Persons, except for the separate vote."
 },
 "2166236-45":{
 "h":"69876cef904afaeb",
@@ -15025,6 +16050,10 @@
 "h":"e0adadcc758c707e",
 "descricao":"The substitute text to Bill No. 4.558 of 2019, adopted by the rapporteur of the Health Committee, was approved."
 },
+"2215994-91":{
+"h":"45fcd03815bf1a65",
+"descricao":"The Federal Senate's Substitute Text to Bill No. 4.558, of 2019, was rejected."
+},
 "2217388-52":{
 "h":"ed7cf6c996a4398f",
 "descricao":"The substitute text to Bill No. 4.712 of 2019, adopted by the rapporteur of the Health Committee, was approved."
@@ -15097,6 +16126,10 @@
 "h":"c0fd766bdc22a282",
 "descricao":"The global substitute sub-amendment to Bill No. 528 of 2020, adopted by the rapporteur of the Mines and Energy Committee, was approved, except for the separate votes. Yes: 429; No: 19; Abstention: 3; Total: 451."
 },
+"2238560-42":{
+"h":"6e56b08de17e99c9",
+"descricao":"Approved Bill No. 565, of 2020."
+},
 "2238631-90":{
 "h":"e7650e7f95b55cdf",
 "descricao":"The substitute text to Bill No. 583 of 2020, adopted by the rapporteur of the Communication Committee, was approved."
@@ -15104,6 +16137,10 @@
 "2244008-99":{
 "h":"518592de604e8f74",
 "descricao":"The reformulated floor substitute text to Bill No. 2.950 of 2019, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship, was approved."
+},
+"2253448-98":{
+"h":"407c0f9ab79a1eed",
+"descricao":"Approved the Substitute Text to Bill No. 2.819, of 2020, adopted by the rapporteur of the Health Committee."
 },
 "2254495-42":{
 "h":"5cf9f847e020d305",
@@ -15164,6 +16201,10 @@
 "2270327-36":{
 "h":"02ebc859130de85e",
 "descricao":"Resolution Bill No. 10 of 2021 was approved."
+},
+"2270540-87":{
+"h":"36c96eb2e4fac73c",
+"descricao":"Approved the Substitute Text to Bill No. 504, of 2021, adopted by the rapporteur of the Health Committee."
 },
 "2273166-67":{
 "h":"60aa6a2a41cb3653",
@@ -15569,6 +16610,10 @@
 "h":"ec5f7fa3599fc327",
 "descricao":"Substitute text to Bill No. 1.749 of 2022 approved, as adopted by the rapporteur of the Committee on Health."
 },
+"2332174-59":{
+"h":"874e036fb5af7b9a",
+"descricao":"Approved the Substitute Text to Bill No. 1.969, of 2022, from the Committee on Human Rights, Minorities and Racial Equality. Yes: 292; No: 147; Abstention: 2; Total: 441."
+},
 "2333334-44":{
 "h":"6bf1cc4b6bcc050a",
 "descricao":"Bill No. 2.120 of 2022 approved."
@@ -15593,6 +16638,10 @@
 "h":"7314c370174871b0",
 "descricao":"Global substitute sub-amendment to Complementary Bill No. 128 of 2022 approved, as adopted by the rapporteur of the Committee on Public Safety and Combating Organized Crime. Yes: 369; No: 4; Total: 373."
 },
+"2335264-73":{
+"h":"22982d3b98dfd3f5",
+"descricao":"Approved the substitute text to Bill No. 2.559, of 2022, adopted by the rapporteur of the Constitution, Justice and Citizenship Committee."
+},
 "2336393-52":{
 "h":"a891048eacc9d9f8",
 "descricao":"Global substitute sub-amendment to Bill No. 2.685 of 2022 approved, as adopted by the rapporteur of the Committee on Finance and Taxation, except for the separate votes."
@@ -15608,6 +16657,11 @@
 "2336549-36":{
 "h":"90ea0a539c61de69",
 "descricao":"Substitute text to Bill No. 2.725 of 2022 approved, as adopted by the rapporteur of the Committee on Education."
+},
+"2336566-74":{
+"h":"a29dfda75d056185",
+"descricao":"Approved the Substitute Sub-amendment adopted by the rapporteur of the Health Committee, except for the separate votes.",
+"aviso":"This vote was classified automatically and may be wrong: the text of the vote does not give the bill number; we used the bill that the Chamber indicates, because the text of the vote does not mention the number."
 },
 "2337246-43":{
 "h":"7809b59d569c9f65",
@@ -15632,6 +16686,10 @@
 "2341047-69":{
 "h":"5051ca6a17243cae",
 "descricao":"Global substitute sub-amendment to Bill No. 2.922 of 2022 approved, as adopted by the rapporteur of the Committee on Communication."
+},
+"2341099-75":{
+"h":"a58cd42a868e1639",
+"descricao":"Approved the Substitute Text to Complementary Bill No. 150, of 2022, adopted by the rapporteur of the Committee on Environment and Sustainable Development, except for the separate votes. Yes: 396; No: 41; Total: 437."
 },
 "2341444-55":{
 "h":"6bdd87cb5c091d70",
@@ -15987,6 +17045,10 @@
 "h":"f04a3c65a29ba10f",
 "descricao":"Approved Bill No. 2.402 of 2023."
 },
+"2361928-81":{
+"h":"99f1c369e84a0d29",
+"descricao":"The Substitute Text to Bill No. 2.525, of 2023, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship, was approved."
+},
 "2362125-72":{
 "h":"9609205475513b49",
 "descricao":"Approved Legislative Decree Bill No. 934 of 2025, adopted by the rapporteur of the Committee on Environment and Sustainable Development."
@@ -16292,6 +17354,10 @@
 "h":"d03cf24ad266ece6",
 "descricao":"Approved Bill No. 4.562 of 2023."
 },
+"2389679-27":{
+"h":"454361fb55cb53f1",
+"descricao":"Approved Draft Resolution No. 113, of 2023."
+},
 "2390091-39":{
 "h":"c8c305c364785476",
 "descricao":"Approved Bill No. 4.638 of 2023."
@@ -16307,6 +17373,10 @@
 "2392934-85":{
 "h":"41aa71b90ec551fc",
 "descricao":"Approved the Substitute Text to Bill No. 4.820 of 2023, adopted by the rapporteur of the Health Committee."
+},
+"2394518-60":{
+"h":"83bf3b0f584f3214",
+"descricao":"Approved the substitute text to Bill No. 4.887, of 2023, adopted by the rapporteur of the Social Security, Social Assistance, Childhood, Adolescence and Family Committee. Yes: 320; No: 102; Total: 422."
 },
 "2394688-56":{
 "h":"3535fbbd8dcd2d93",
@@ -16388,6 +17458,10 @@
 "h":"8f4a1b5b65e85959",
 "descricao":"Approved Bill No. 5.608 of 2023."
 },
+"2405324-63":{
+"h":"ff01038504382572",
+"descricao":"Approved the Substitute Text to Bill No. 5.621, of 2023, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship."
+},
 "2405705-65":{
 "h":"ec0a956d06417c59",
 "descricao":"Approved the Substitute Text to Bill No. 1.054 of 2019, adopted by the rapporteur of the Committee on Public Administration and Civil Service."
@@ -16456,6 +17530,10 @@
 "h":"a43bb2058e70b77c",
 "descricao":"Approved Bill No. 5.867 of 2023."
 },
+"2410357-44":{
+"h":"681ebd534ec7cf28",
+"descricao":"Approved the Substitute Sub-amendment to Bill No. 5.902, of 2023, adopted by the rapporteur of the Committee on Constitution and Justice and Citizenship."
+},
 "2410466-60":{
 "h":"a44268e74323114e",
 "descricao":"Approved Bill No. 4.266 of 2023, except for the separate vote."
@@ -16475,6 +17553,10 @@
 "2412181-88":{
 "h":"3fe2d0c406d36a06",
 "descricao":"Approved the Substitute Text to Bill No. 5.967 of 2023, adopted by the rapporteur of the Committee on Public Safety and the Fight Against Organized Crime."
+},
+"2412504-60":{
+"h":"833d7947e3135136",
+"descricao":"Approved the Substitute Text to Bill No. 5.974, of 2023, from the Committee on the Defense of the Rights of Persons with Disabilities."
 },
 "2413137-27":{
 "h":"a0bb513f9e1b0206",
@@ -16886,6 +17968,10 @@
 "h":"f5aceca165b8cf50",
 "descricao":"The Substitute Text to Bill No. 2.809 of 2024, adopted by the rapporteur of the Committee on National Integration and Regional Development, was approved, except for the separate vote."
 },
+"2448532-39":{
+"h":"177b9cc4601dace9",
+"descricao":"Approved the Substitute Text to Bill No. 2.826, of 2024, from the Constitution and Justice and Citizenship Committee."
+},
 "2448730-62":{
 "h":"7d979a47c4351d4b",
 "descricao":"The Substitute Text to Bill No. 2.841 of 2024, adopted by the rapporteur of the Committee on Education, was approved."
@@ -17110,6 +18196,10 @@
 "h":"b9ae1d0cc26e0813",
 "descricao":"The Global Substitute Sub-amendment to Bill No. 3.944 of 2024, adopted by the rapporteur of the Committee on Economic Development, was approved."
 },
+"2462635-67":{
+"h":"ef112acba419a9f2",
+"descricao":"Approved the Substitute Text to Bill No. 3.965, of 2024, from the Education Committee."
+},
 "2462730-34":{
 "h":"27a38c3ff3b29492",
 "descricao":"Legislative Decree Bill No. 361 of 2024 was approved. Yes: 296; No: 108; Total: 404."
@@ -17137,6 +18227,10 @@
 "2465241-55":{
 "h":"83da7944b30faa3e",
 "descricao":"The Substitute Text to Bill No. 2.874 of 2019, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship, was approved."
+},
+"2465246-61":{
+"h":"2e7ab28fcf4f3b97",
+"descricao":"Approved Bill No. 2.829, of 2024."
 },
 "2466104-39":{
 "h":"10c578bf8c569619",
@@ -17225,6 +18319,22 @@
 "2474069-68":{
 "h":"1c4c19751e170aad",
 "descricao":"Approved: the substitute text to Bill No. 4.635 of 2024, as adopted by the rapporteur of the Committee on Finance and Taxation."
+},
+"2475487-76":{
+"h":"b6b12f7bb93d0456",
+"descricao":"Approved the Substitute Text to Bill No. 4.674, of 2024, adopted by the rapporteur of the Health Committee."
+},
+"2476576-30":{
+"h":"de37ecf41089a323",
+"descricao":"Approved the Substitute Text to Bill No. 4.724, of 2024, from the Committee on Constitution, Justice and Citizenship."
+},
+"2476625-58":{
+"h":"bdfabc0316ba5f79",
+"descricao":"The Substitute Sub-amendment to Bill No. 4.734, of 2024, adopted by the rapporteur of the Consumer Protection Committee, was approved."
+},
+"2476909-48":{
+"h":"b450e9821fbaaefa",
+"descricao":"Approved the Substitute Sub-amendment to Bill No. 4.754, of 2024, adopted by the rapporteur of the Constitution and Justice and Citizenship Committee."
 },
 "2477340-69":{
 "h":"ce0c106400f521fc",
@@ -17494,9 +18604,17 @@
 "h":"9a9d9a21be4ac3cc",
 "descricao":"Approved: Provisional Measure No. 1.299 of 2025."
 },
+"2515534-66":{
+"h":"971c7b2ad753964a",
+"descricao":"Approved the Substitute Sub-Amendment to Bill No. 2.475, of 2025, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship."
+},
 "2515648-44":{
 "h":"cce768e2c1fc7e72",
 "descricao":"Approved: the substitute text to Legislative Decree Bill No. 214 of 2025, as adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship. Yes: 383; No: 98; Total: 481."
+},
+"2516578-33":{
+"h":"d4cff401c5e41984",
+"descricao":"Approved Legislative Decree Bill No. 235, of 2025."
 },
 "2516804-30":{
 "h":"d3ae118118f66e3a",
@@ -17571,6 +18689,10 @@
 "h":"f3ee1534249f433e",
 "descricao":"Approved: Bill No. 3.181 of 2025, except for the separate votes. Yes: 210; No: 166; Total: 376."
 },
+"2531613-28":{
+"h":"a0c3a75826834279",
+"descricao":"Approved Bill No. 3.220, of 2025."
+},
 "2531924-53":{
 "h":"b7f05b3d36cdec30",
 "descricao":"Approved: the substitute text to Bill No. 3.240 of 2025, as adopted by the rapporteur of the Committee on Public Administration and Civil Service, except for the separate vote."
@@ -17578,6 +18700,10 @@
 "2532000-22":{
 "h":"fe86129a11f6ff8e",
 "descricao":"Approved: Draft Resolution No. 55 of 2025."
+},
+"2532113-37":{
+"h":"f7fbb0467cec738d",
+"descricao":"Approved the Substitute Sub-amendment to Legislative Decree Bill No. 366, of 2025, adopted by the rapporteur of the Constitution, Justice and Citizenship Committee."
 },
 "2532468-61":{
 "h":"072c01b1d9df4872",
@@ -17663,6 +18789,10 @@
 "h":"4606a35db4c07fa5",
 "descricao":"Approved: the substitute text to Bill No. 4.028 of 2025, as adopted by the rapporteur of the Committee on Education."
 },
+"2551091-48":{
+"h":"75045535bbceb71e",
+"descricao":"Approved Bill No. 4.159, of 2025."
+},
 "2551307-35":{
 "h":"e7342149143f0665",
 "descricao":"Approved: the substitute text to Bill No. 4.176 of 2025, as adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship."
@@ -17703,6 +18833,10 @@
 "h":"805ef18eb40c0938",
 "descricao":"Approved: Provisional Measure No. 1.313 of 2025, in the form of the conversion bill, except for the separate votes. Yes: 415; No: 29; Abstention: 2; Total: 446."
 },
+"2557714-58":{
+"h":"fed62b6b73f22b9c",
+"descricao":"Approved the Substitute Text to Bill No. 4.480, of 2025, adopted by the rapporteur of the Committee on Public Safety and Combating Organized Crime."
+},
 "2558704-31":{
 "h":"2e10b8d5a76d2ca8",
 "descricao":"Approved: the substitute text to Bill No. 4.498 of 2025, as adopted by the rapporteur of the Committee on Public Safety and the Fight Against Organized Crime."
@@ -17731,6 +18865,10 @@
 "h":"f5d0f071721fb7c9",
 "descricao":"Approved: Provisional Measure No. 1.317 of 2025, in the form of the conversion bill. Yes: 271; No: 127; Total: 398."
 },
+"2562481-46":{
+"h":"3ef4e113f5c2c266",
+"descricao":"Approved the Substitute Sub-amendment to Bill No. 4.675, of 2025, adopted by the rapporteur of the Economic Development Committee, except for the separate votes. Yes: 311; No: 160; Abstention: 2; Total: 473."
+},
 "2562764-38":{
 "h":"5d24f4911b08fb01",
 "descricao":"Approved: the substitute text to Bill No. 4.689 of 2025, as adopted by the rapporteur of the Committee on Culture."
@@ -17746,6 +18884,10 @@
 "2564274-37":{
 "h":"d114d70c69cb3107",
 "descricao":"Approved: Bill No. 4.750 of 2025. Yes: 299; No: 119; Abstention: 4; Total: 422."
+},
+"2565161-34":{
+"h":"12d1cac40b33ecd2",
+"descricao":"Approved the Substitute Text to Legislative Decree Bill No. 756, of 2025, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship."
 },
 "2565441-32":{
 "h":"508b2e6862c6fddb",
@@ -17787,6 +18929,10 @@
 "h":"528a377ea343fbb3",
 "descricao":"Approved: Draft Resolution No. 77 of 2025."
 },
+"2578689-60":{
+"h":"d63dbbabdf1ba25a",
+"descricao":"Approved the Substitute Text to Bill No. 5.478, of 2025, adopted by the rapporteur of the Health Committee, except for the separate vote."
+},
 "2578879-38":{
 "h":"d7d23e3f69de9b85",
 "descricao":"Approved: Bill No. 5.490 of 2025. Yes: 248; No: 164; Abstention: 2; Total: 414."
@@ -17814,6 +18960,10 @@
 "2582523-40":{
 "h":"170ebd9d2fdc3593",
 "descricao":"Approved: the substitute text to Draft Resolution No. 80 of 2025, as adopted by the rapporteur of the Governing Board of the Chamber of Deputies."
+},
+"2584437-50":{
+"h":"1de84b9035823c00",
+"descricao":"Approved the Substitute Text to Bill No. 5.815, of 2025, adopted by the rapporteur of the Health Committee."
 },
 "2585316-39":{
 "h":"e6060b7ea80fb0b1",
@@ -17925,6 +19075,10 @@
 "h":"a0697e18aff2d4fc",
 "descricao":"Approved the Substitute Text to Complementary Bill No. 21 of 2026, adopted by the rapporteur of the Committee on Finance and Taxation. Yes: 421; No: 3; Abstention: 1; Total: 425."
 },
+"2602370-38":{
+"h":"a58cfff6ee1b0ad7",
+"descricao":"Approved the Substitute Text to Bill No. 464, of 2026, from the Committee on the Defense of the Rights of Elderly Persons."
+},
 "2603272-26":{
 "h":"ed3f2db3bcc8bf86",
 "descricao":"Approved the Substitute Text to Bill No. 591 of 2026, adopted by the rapporteur of the Committee on Public Administration and Civil Service."
@@ -18033,6 +19187,10 @@
 "h":"d7c4a1c8cdd8a057",
 "descricao":"Approved Bill No. 1.675 of 2023."
 },
+"2617269-32":{
+"h":"d9cdc49ad6f5b7e9",
+"descricao":"Approved the Substitute Text to Bill No. 3.220, of 2019, adopted by the rapporteur of the Communication Committee."
+},
 "2617614-20":{
 "h":"0d0b1bb4676f0c06",
 "descricao":"Approved Draft Resolution No. 22 of 2026."
@@ -18044,6 +19202,14 @@
 "2618769-33":{
 "h":"284a7f5e3266d0a6",
 "descricao":"Approved Provisional Measure No. 1.351 of 2026."
+},
+"2620100-19":{
+"h":"8893c3cc03c3fea5",
+"descricao":"Approved the Resolution Bill No. 25, of 2026."
+},
+"2620905-53":{
+"h":"e37830683df28376",
+"descricao":"Approved the Substitute Text to Legislative Decree Bill No. 274, of 2026, adopted by the rapporteur of the Committee on Foreign Relations and National Defense."
 },
 "2620930-35":{
 "h":"fed1fa8037fa20b9",
@@ -18072,6 +19238,18 @@
 "2626766-34":{
 "h":"8e078708ddb9c28c",
 "descricao":"Approved Provisional Measure No. 1.361 of 2026."
+},
+"2628054-44":{
+"h":"311d8c00810d53ef",
+"descricao":"Approved the Substitute Text to Bill No. 2.632, of 2026, adopted by the rapporteur of the Committee on the Defense of Women's Rights."
+},
+"2629121-27":{
+"h":"118715914073029d",
+"descricao":"Approved Bill No. 2.653, of 2026."
+},
+"2629310-42":{
+"h":"0c4634b355925411",
+"descricao":"Approved the Legislative Decree Bill No. 557, of 2026."
 },
 "2629561-29":{
 "h":"55be642e5989c9fd",
@@ -18117,6 +19295,10 @@
 "h":"28101c12dc9cac11",
 "descricao":"Approved the Global Substitute Sub-amendment to Complementary Bill No. 186, of 2026, adopted by the rapporteur of the Committee on Industry, Commerce and Services, except for the separate votes. Yes: 461; No: 4; Total: 465."
 },
+"2636164-37":{
+"h":"6fc344ceecf64a6e",
+"descricao":"Approved the Substitute Text to Bill No. 3.402, of 2026, adopted by the rapporteur of the Committee on Science, Technology and Innovation. Yes: 295; No: 114; Abstention: 1; Total: 410."
+},
 "2637101-42":{
 "h":"0bbdd401c2a72694",
 "descricao":"Approved Provisional Measure No. 1.375, of 2026, in the form of the Conversion Bill, except for the separate vote."
@@ -18124,6 +19306,10 @@
 "2637279-29":{
 "h":"2f4f1d13713f2112",
 "descricao":"Approved the Substitute Text to Bill No. 3.481 of 2026, adopted by the rapporteur of the Education Committee."
+},
+"2637478-26":{
+"h":"3b22c701809477ad",
+"descricao":"Approved Bill No. 3.507, of 2026."
 },
 "2637883-17":{
 "h":"d72e8d1dd5fab09f",
@@ -18137,6 +19323,18 @@
 "h":"c062ac179d9b0d21",
 "descricao":"Approved Bill No. 3.710 of 2026."
 },
+"2639957-18":{
+"h":"6b8759d13d2f79fd",
+"descricao":"Approved Provisional Measure No. 1.376 of 2026, in the form of the Conversion Bill."
+},
+"2641546-18":{
+"h":"79b3e3ed07497a3c",
+"descricao":"Approved Provisional Measure No. 1.379 of 2026, in the form of the Conversion Bill."
+},
+"2642095-29":{
+"h":"795e6030173fc3a0",
+"descricao":"Approved Bill No. 4.909, of 2026."
+},
 "2642167-20":{
 "h":"eae1ac3a6b4f4d45",
 "descricao":"Approved Bill No. 4.921 of 2026."
@@ -18149,17 +19347,73 @@
 "h":"ce6d05b540fb7695",
 "descricao":"Approved the Substitute Text to Bill No. 4.952 of 2026, adopted by the rapporteur of the Committee on Public Administration and Civil Service."
 },
+"2643429-30":{
+"h":"0ee3c840298bd955",
+"descricao":"Approved Provisional Measure No. 1.383, of 2026."
+},
+"2643435-32":{
+"h":"58662cfc5c4ea5a2",
+"descricao":"Approved Provisional Measure No. 1.384, of 2026."
+},
+"2643736-22":{
+"h":"e2ea17d06f11693f",
+"descricao":"Approved the Substitute Text to Bill No. 5.072, of 2026, adopted by the rapporteur of the Committee on Roads and Transport."
+},
+"2644208-16":{
+"h":"6ea87a4ac54773dd",
+"descricao":"Approved Bill No. 5.127, of 2026."
+},
 "2645346-18":{
 "h":"3fff9215dbaded31",
 "descricao":"Approved Legislative Decree Bill No. 995 of 2026 (Approves the nomination of Mr. Rodrigo Otávio Soares Pacheco for the position of Minister of the Federal Court of Accounts). Yes: 404; No: 61; Abstention: 1; Total: 466."
+},
+"2646241-32":{
+"h":"ced32e649e3f01f7",
+"descricao":"Approved Provisional Measure No. 1.389, of 2026."
 },
 "264726-144":{
 "h":"9d9b609854aefc28",
 "descricao":"Approved the Global Substitute Sub-amendment to Bill No. 4.149 of 2004, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship, except for the separate votes. Yes: 273; No: 153; Abstention: 1; Total: 427."
 },
+"2647427-43":{
+"h":"6587d49667905ba2",
+"descricao":"Approved the substitute text to Bill No. 5.542, of 2026, adopted by rapporteur Dep. Iza Arruda (MDB-PE) of the Constitution, Justice and Citizenship Committee."
+},
+"2648606-26":{
+"h":"2df885f8e95469d5",
+"descricao":"Approved Provisional Measure No. 1.397, of 2026."
+},
+"2648616-28":{
+"h":"cfb7d4aaaec276b8",
+"descricao":"Approved Provisional Measure No. 1.398, of 2026."
+},
 "2648807-19":{
 "h":"c196f92286700df4",
 "descricao":"Approved the Substitute Text to Bill No. 5.649, of 2026, adopted by the rapporteur of the Committee on Science, Technology and Innovation."
+},
+"2650051-27":{
+"h":"2ccccee576262da7",
+"descricao":"Approved the Reformulated Substitute Text to Bill No. 5.742, of 2026, adopted by the rapporteur of the Finance and Taxation Committee."
+},
+"2652524-16":{
+"h":"d82755d3ca0c4127",
+"descricao":"Approved Resolution Bill No. 50, of 2026."
+},
+"2655570-39":{
+"h":"5739615e546849ae",
+"descricao":"Approved Complementary Bill No. 299, of 2026, except for the separate votes. Yes: 353; No: 128; Abstention: 5; Total: 486."
+},
+"2655695-23":{
+"h":"4761bd4a7b5d4f46",
+"descricao":"Approved Bill No. 5.756, of 2026."
+},
+"2662639-45":{
+"h":"22992ee13657d9c7",
+"descricao":"Approved the Substitute Text to Bill No. 6.155, of 2026, adopted by the rapporteur of the Communication Committee, except for the separate votes."
+},
+"2662639-49":{
+"h":"281324c7c67a191e",
+"descricao":"Approved the Substitute Text to Bill No. 6.155, of 2026, adopted by the rapporteur of the Communication Committee, except for the separate votes. Yes: 361; No: 122; Abstention: 2; Total: 485."
 },
 "345311-270":{
 "h":"8e1aad80c07fa2f9",
@@ -18225,6 +19479,10 @@
 "h":"bbc030c86498e00e",
 "descricao":"Approved the Federal Senate Substitute Text to Bill No. 5.827 of 2013."
 },
+"582806-147":{
+"h":"129286c0570ca91c",
+"descricao":"The Substitute Text to Bill No. 5.875, of 2013, from the Health Committee, was approved."
+},
 "589982-119":{
 "h":"d19e8c074519aaf2",
 "descricao":"Approved the Substitute Text to Bill No. 6.240 of 2013, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship, except for the separate votes."
@@ -18233,9 +19491,17 @@
 "h":"d13b38d5e4488da4",
 "descricao":"Approved the Substitute Text to Bill No. 6.969 of 2013, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship, except for the separate vote. Yes: 378; No: 66; Abstention: 1; Total: 445."
 },
+"606005-107":{
+"h":"e6b5403d1134e38a",
+"descricao":"Approved the Substitute Text to Bill No. 7.103, of 2014, from the Committee on Social Security and Family."
+},
 "949094-181":{
 "h":"d398b17ebd01070b",
 "descricao":"Approved the Substitute Sub-amendment to Bill No. 466 of 2015, adopted by the Rapporteur of the Committee on Roads and Transport."
+},
+"949156-133":{
+"h":"f5cb4ba9ade81bcd",
+"descricao":"Approved the substitute text to Bill No. 479, of 2015, adopted by the rapporteur of the Finance and Taxation Committee."
 },
 "1198010-144":{
 "h":"6c6821f7dd3611a3",
@@ -18348,6 +19614,10 @@
 "descricao":"Approved, in second round, Constitutional Amendment Proposal No. 45 of 2019, except for the separate votes. Yes: 375; No: 113; Abstention: 3; Total: 491.",
 "aviso":"This vote was classified automatically and may be wrong: the search found 2 bills with the number PEC 45/2019; we chose the most recent one that had already been submitted on the date of the vote."
 },
+"2204495-106":{
+"h":"ef871993e5b5a772",
+"descricao":"Approved the Federal Senate's Substitute Text to Bill No. 3.099, of 2019."
+},
 "2225224-117":{
 "h":"b55560dca2f4a049",
 "descricao":"Approved, in first round, Constitutional Amendment Proposal No. 169 of 2019. Yes: 386; No: 15; Abstention: 1; Total: 402."
@@ -18415,6 +19685,10 @@
 "2284555-287":{
 "h":"35888faeb8d1109e",
 "descricao":"Approved, in second round, Constitutional Amendment Proposal No. 14 of 2021. Yes: 426; No: 10; Total: 436."
+},
+"2310535-104":{
+"h":"cd15a3b016b7f9ac",
+"descricao":"The Substitute Sub-amendment to Bill No. 4.309, of 2021, from the Committee on Constitution, Justice and Citizenship, was approved."
 },
 "2318547-106":{
 "h":"3a517468e43b47be",
@@ -18505,6 +19779,14 @@
 "2454495-166":{
 "h":"b76f0a7d55aa6c64",
 "descricao":"Approved, in second round, Constitutional Amendment Proposal No. 66 of 2023, except for the separate vote. Yes: 367; No: 97; Abstention: 2; Total: 466."
+},
+"2458742-130":{
+"h":"db454107e6c9c733",
+"descricao":"Approved, in the first round, the Substitute Text to Constitutional Amendment Proposal No. 34, of 2024, from the Special Committee. Yes: 448; No: 3; Total: 451."
+},
+"2458742-137":{
+"h":"60b31ef3884ef956",
+"descricao":"Approved, in the second round, Constitutional Amendment Proposal No. 34, of 2024. Yes: 465; Total: 465."
 },
 "2471177-102":{
 "h":"207c5ede8d7e40ba",

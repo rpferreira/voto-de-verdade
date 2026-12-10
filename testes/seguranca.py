@@ -19,6 +19,7 @@ Sai com código 1 se algo falhar.
 import functools
 import http.server
 import json
+import re
 import os
 import shutil
 import socketserver
@@ -113,13 +114,12 @@ def envenenar(site):
     mexer("painel.json", painel)
 
     def destaques(d):
-        """A tela inicial lê as 10 votações em destaque deste arquivo (título e código de cada projeto)."""
-        for lista in (d["recentes"], d["apertadas"]):
-            for x in lista:
-                x["p"]["titulo"] += HTML + SCRIPT
-                x["p"]["ca"] = "<img src=x onerror=window.__pwn=6>"
-                x["p"]["inc"] = "<img src=x onerror=window.__pwn=8>"  # a data da etiqueta «Novo» também vem dos dados
-                x["v"]["id"] += HTML
+        """A tela inicial lê as votações em destaque deste arquivo (título e código de cada projeto)."""
+        for x in d["recentes"]:
+            x["p"]["titulo"] += HTML + SCRIPT
+            x["p"]["ca"] = "<img src=x onerror=window.__pwn=6>"
+            x["p"]["inc"] = "<img src=x onerror=window.__pwn=8>"  # a data da etiqueta «Novo» também vem dos dados
+            x["v"]["id"] += HTML
 
     mexer("destaques.json", destaques)
     if os.path.isdir(os.path.join(site, "dados", "en")):
@@ -162,7 +162,7 @@ def ataque(p, base, projetos, deputados, assuntos):
         urls += [f"/deputado/{i}/", f"/#/deputado/{i}"]
     for a in assuntos[:4]:
         urls += [f"/assunto/{a['slug']}/", f"/#/assunto/{a['slug']}"]
-    urls += ["/", "/#/", "/deputados/", "/#/deputados", "/sobre/", "/em-numeros/", "/#/em-numeros", "/em-numeros/por-assunto/", "/#/em-numeros/por-assunto", "/inteligencia-artificial/", "/#/inteligencia-artificial", "/inteligencia-artificial/confianca/", "/#/inteligencia-artificial/confianca"]
+    urls += ["/", "/#/", "/deputados/", "/#/deputados", "/sobre/", "/catalogo/", "/#/catalogo", "/em-numeros/", "/#/em-numeros", "/em-numeros/por-assunto/", "/#/em-numeros/por-assunto", "/inteligencia-artificial/", "/#/inteligencia-artificial", "/inteligencia-artificial/confianca/", "/#/inteligencia-artificial/confianca"]
     img = "%3Cimg%20src=x%20onerror=window.__pwn=9%3E"
     urls += [
         f"/#/assunto/%22%3E{img}", f"/#/projeto/%22%3E{img}", "/#/deputado/<img src=x onerror=window.__pwn=9>",
@@ -208,6 +208,39 @@ def ataque(p, base, projetos, deputados, assuntos):
         titulo = pg.evaluate("() => (document.querySelector('h1') || {}).textContent || ''")
         confere(not erros and titulo.startswith("We could not find"), f"endereço malformado /en{u} vira «não encontrado», sem erro")
         pg.close()
+    b.close()
+
+
+def config_adulterada(p, base):
+    """O bloco de dados da página (id="config") traz a raiz dos endereços. Se alguém trocar a raiz por "javascript:…",
+    "//outro-site/" ou "https://…", o aplicativo precisa ignorar o valor: nenhum código roda, nenhum link sai do site."""
+    b = p.chromium.launch()
+    for raiz in ["javascript:window.__pwn=3//", "//evil.example/", "https://evil.example/", "data:text/html,x", "/../..//evil.example/x"]:
+        ctx = b.new_context()
+        pg = ctx.new_page()
+        hosts = set()
+        pg.on("request", lambda r: hosts.add(r.url.split("/")[2]))
+
+        def fazer(raiz):
+            def trocar(route, *_):  # o Playwright também passa o pedido como segundo argumento
+                if route.request.resource_type != "document":
+                    return route.continue_()
+                resp = route.fetch()
+                corpo = re.sub(r'(<script type="application/json" id="config">\{"raiz": )"[^"]*"', lambda m: m.group(1) + json.dumps(raiz), resp.text())
+                cabecalhos = {k: val for k, val in resp.headers.items() if k.lower() != "content-length"}  # o corpo mudou de tamanho
+                return route.fulfill(status=resp.status, headers=cabecalhos, body=corpo)
+            return trocar
+
+        pg.route("**/*", fazer(raiz))
+        pg.goto(base + "/404.html")
+        pg.wait_for_selector("a.botao")
+        pg.wait_for_timeout(300)
+        r = achados_na_pagina(pg)
+        destinos = pg.evaluate("() => [...document.querySelectorAll('a[href]')].map(a => a.href)")
+        fora = [h for h in destinos if "evil.example" in h or h.lower().startswith(("javascript:", "data:", "//"))]  # o rodapé tem links legítimos para o GitHub
+        confere(not r["pwn"] and r["jsurl"] == 0, f"raiz adulterada {raiz!r}: nenhum código executou nem link javascript:")
+        confere(not fora and hosts == {base.split("/")[2]}, f"raiz adulterada {raiz!r}: nenhum link nem pedido sai do site {fora[:1] + sorted(hosts - {base.split('/')[2]})[:1]}")
+        ctx.close()
     b.close()
 
 
@@ -260,6 +293,8 @@ def main():
             ataque(p, base1, projetos, deputados, assuntos)
             print("Site normal")
             normal(p, base2)
+            print("Bloco de configuração adulterado")
+            config_adulterada(p, base2)
         s1.shutdown()
         s2.shutdown()
     finally:

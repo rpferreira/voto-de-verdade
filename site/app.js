@@ -5,6 +5,8 @@
    As páginas prontas (projeto/<id>/, deputado/<id>/, assunto/<slug>/) são feitas por site/gerar_paginas.py,
    com título e prévia próprios para Google e WhatsApp; elas abrem o mesmo aplicativo (rota inicial no bloco de configuração).
    Os filtros ficam no endereço para poder compartilhar. */
+import { h, svg, semAcento, termos, casa, decodificar, soHttps, somaDe, pctNum } from "./js/util.js";
+
 (async function () {
   "use strict";
 
@@ -28,7 +30,10 @@
   const POR_PAGINA = 30;
   // Configuração da página (raiz relativa, rota inicial e doação): vem num bloco de dados, não em script embutido.
   const CONFIG = (() => { try { return JSON.parse(document.getElementById("config").textContent) || {}; } catch (e) { return {}; } })();
-  const RAIZ = CONFIG.raiz || "";
+  // A raiz vem do bloco de dados da página e vira prefixo de endereços (links, redirecionamento, dicionário). Só aceitamos o que o
+  // gerador escreve: "" ou "../" repetido (páginas estáticas) ou um caminho absoluto como "/" (página 404). Qualquer outra coisa
+  // ("javascript:…", "//outro-site/", "https://…") vira "".
+  const RAIZ = /^(?:(?:\.\.\/)*|\/(?:[\w.~-]+\/)*)$/.test(CONFIG.raiz || "") ? CONFIG.raiz || "" : "";
   // Página de erro (404): o GitHub Pages usa a mesma 404.html para qualquer endereço quebrado. Se o endereço era do site em
   // inglês (/en/...), vamos para en/404.html, guardando o endereço que deu erro em ?de=.
   const EM_404 = CONFIG.rota === "nao-encontrada" && !location.hash;
@@ -92,7 +97,7 @@
     else if (nome === "projetos") for (const p of dado) sobrepor(p, en[p.id], ["titulo", "resumo", "tags", "aa", "ar"]);
     else if (nome === "votacoes") for (const v of dado) sobrepor(v, en[v.id], ["desc", "av"]);
     else if (nome.startsWith("projetos/")) sobrepor(dado, en, ["pontos"]);
-    else if (nome === "destaques") { for (const lista of [dado.recentes, dado.apertadas]) for (const it of lista) sobrepor(it.p, en[it.p.id], ["titulo"]); }
+    else if (nome === "destaques") { for (const it of dado.recentes) sobrepor(it.p, en[it.p.id], ["titulo"]); }
     else if (nome === "painel") {
       const trocar = (lista) => { for (const a of lista || []) if (en.assuntos && en.assuntos[a.slug]) a.nome = en.assuntos[a.slug]; };
       trocar(dado.assuntos);
@@ -100,32 +105,10 @@
     }
   }
 
-  const semAcento = (t) => (t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const formato = new Intl.DateTimeFormat(LOCALE, { day: "numeric", month: "long", year: "numeric" });
   const data = (iso) => (iso ? formato.format(new Date(iso + "T12:00:00")) : "");
   const num = (n) => n.toLocaleString(LOCALE);
   const plural = (n, um, varios) => `${num(n)} ${n === 1 ? um : varios}`;
-
-  function h(tag, attrs, ...filhos) {
-    const el = document.createElement(tag);
-    for (const [k, v] of Object.entries(attrs || {})) {
-      if (v === false || v == null) continue;
-      if (k === "class") el.className = v;
-      else if (k.startsWith("on") && typeof v === "function") el.addEventListener(k.slice(2), v);
-      else if (v === true) el.setAttribute(k, "");
-      else el.setAttribute(k, v);
-    }
-    for (const f of filhos.flat()) {
-      if (f == null || f === false) continue;
-      el.append(f.nodeType ? f : document.createTextNode(String(f)));
-    }
-    return el;
-  }
-
-  // Endereço com "%" malformado (por exemplo #/assunto/%) não pode derrubar o roteador: vira "não encontrado".
-  const decodificar = (t) => { try { return decodeURIComponent(t); } catch (e) { return t; } };
-  // Só aceitamos link https que venha dos dados; qualquer outro esquema (javascript:, data:…) é ignorado.
-  const soHttps = (u) => (typeof u === "string" && /^https:\/\//i.test(u) ? u : null);
 
   function lerRota() {
     const hash = location.hash;
@@ -203,9 +186,6 @@
     for (const p of lista) p._t = semAcento([p.titulo, p.resumo, p.nome, (p.tags || []).join(" ")].join(" "));
     return (indiceProjetos = lista);
   }
-  // "pl4952" vale como "pl 4952". Termos de até 3 letras só casam no começo de uma palavra ("ia" não acha "previdência").
-  const termos = (q) => semAcento(q).replace(/([a-z])(\d)/g, "$1 $2").split(/\s+/).filter((t) => t.length > 1);
-  const casa = (texto, ts) => ts.every((t) => (t.length <= 3 ? texto.startsWith(t) || texto.includes(" " + t) || new RegExp("[^a-z0-9]" + t.replace(/[^a-z0-9]/g, "\\$&")).test(texto) : texto.includes(t)));
 
   let indiceVot = null;
   async function indiceVotacoes() {
@@ -250,12 +230,6 @@
     "ia": "M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z|M19 16l.7 1.8L21.5 18.5l-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z",
     "p-sem-rastreio": "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z|M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z|M3 3l18 18",
   };
-  const SVGNS = "http://www.w3.org/2000/svg";
-  function svg(tag, attrs) {
-    const el = document.createElementNS(SVGNS, tag);
-    for (const [k, v] of Object.entries(attrs || {})) el.setAttribute(k, v);
-    return el;
-  }
   function icone(slug) {
     const s = svg("svg", { viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", "stroke-width": "1.8", "stroke-linecap": "round", "stroke-linejoin": "round", "aria-hidden": "true", class: "icone" });
     for (const d of (ICONES[slug] || ICONES.outros).split("|")) s.append(svg("path", { d }));
@@ -539,24 +513,35 @@
     await atualizar(true);
     if (p.get("ir") === "1" && estado.q) irAoResultado(estadoTxt);  // veio da busca da página de erro (404): já leva ao resultado
 
-    // Últimas votações e votações apertadas: chegam depois, sem atrasar o resto. Vêm já escolhidas (dados/destaques.json,
+    // Atalho para a tela de deputados: nome e/ou estado viram os filtros ?q= e ?uf= (a lista de estados é fixa: não baixa deputados.json).
+    const UFS = ["AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "MG", "PA", "PB", "PR", "PE", "PI", "RJ", "RN", "RS", "RO", "RR", "SC", "SP", "SE", "TO"];
+    function encontreDeputado() {
+      const nome = h("input", { id: "home-dep-q", type: "search", name: "q", autocomplete: "off", spellcheck: "false", placeholder: tx("Ex.: Maria"), enterkeyhint: "search" });
+      const uf = h("select", { id: "home-dep-uf", name: "uf" }, h("option", { value: "" }, tx("Todos os estados")), UFS.map((u) => h("option", { value: u }, u)));
+      return h("section", { class: "secao encontre", "aria-labelledby": "t-deputado" },
+        h("div", { class: "filtros encontre__caixa" },
+          h("div", { class: "encontre__texto" },
+            h("h2", { id: "t-deputado" }, tx("Encontre seu deputado")),
+            h("p", { class: "secao__intro" }, tx("Veja como cada deputado federal votou. Procure pelo nome ou escolha o estado."))),
+          h("form", { class: "encontre__form", role: "search", "aria-label": tx("Procurar deputado"),
+            onsubmit: (e) => { e.preventDefault(); location.hash = "#/deputados" + (nome.value.trim() || uf.value ? "?" + new URLSearchParams({ ...(nome.value.trim() && { q: nome.value.trim() }), ...(uf.value && { uf: uf.value }) }) : ""); } },
+            h("div", { class: "campo" }, h("label", { for: "home-dep-q" }, tx("Nome")), nome),
+            h("div", { class: "campo" }, h("label", { for: "home-dep-uf" }, tx("Estado")), uf),
+            h("button", { type: "submit", class: "botao" }, tx("Ver deputados")))));
+    }
+
+    // Últimas votações: chegam depois, sem atrasar o resto. Vêm já escolhidas (dados/destaques.json,
     // feito por site/destaques.py), então a tela inicial não baixa projetos.json nem votacoes.json antes de alguém buscar.
     (async () => {
+      // O atalho não depende da rede: aparece já, e as últimas votações entram embaixo dele quando chegam.
+      destaques.replaceChildren(encontreDeputado());
       try {
-        const { recentes, apertadas } = await dados("destaques");
+        const { recentes } = await dados("destaques");
         if (!recentes.length) return;
-        const lista = (itens, comNovo) => h("ul", { class: "projetos lista-home" }, itens.map((x) => linhaProjeto(x.p, null, { votacao: x.v, novo: comNovo && ehNovo(x.p.inc) })));
-        destaques.replaceChildren(h("div", { class: "duas-colunas" },
-          h("section", { class: "secao", "aria-labelledby": "t-recentes" },
-            h("h2", { id: "t-recentes" }, tx("Últimas votações")),
-            h("p", { class: "secao__intro" }, tx("As mais recentes em que cada deputado votou.")),
-            lista(recentes, true)),
-          apertadas.length
-            ? h("section", { class: "secao", "aria-labelledby": "t-apertadas" },
-                h("h2", { id: "t-apertadas" }, tx("Decididas por pouco")),
-                h("p", { class: "secao__intro" }, tx("Votações em que sim e não ficaram a menos de 15% de diferença.")),
-                lista(apertadas))
-            : null));
+        destaques.append(h("section", { class: "secao", "aria-labelledby": "t-recentes" },
+          h("h2", { id: "t-recentes" }, tx("Últimas votações")),
+          h("p", { class: "secao__intro" }, tx("As mais recentes em que cada deputado votou.")),
+          h("ul", { class: "projetos lista-home" }, recentes.map((x) => linhaProjeto(x.p, null, { votacao: x.v, novo: ehNovo(x.p.inc) })))));
       } catch (e) { console.error(e); }
     })();
     return document.getElementById("titulo-inicio");
@@ -606,7 +591,7 @@
   const NOME_MODELO = { "claude-sonnet-5-5": "Claude Sonnet 5.5", "claude-haiku-4-5-20251001": "Claude Haiku 4.5" };
   const nomeModelo = (id) => NOME_MODELO[id] || id || "";
   const VOTOS_PLACAR = [["S", "sim", tx("Sim")], ["N", "nao", tx("Não")], ["A", "abstencao", tx("Abstenção")], ["O", "obstrucao", tx("Obstrução")]];
-  // Diferença entre sim e não, dividida pelo total de sim e não (o mesmo corte de 15% da home, em «Decididas por pouco»).
+  // Diferença entre sim e não, dividida pelo total de sim e não (o corte de 15%).
   const FAIXAS_PLACAR = [
     ["sem_contra", tx("Sem voto contrário"), tx("só houve votos de um lado")],
     ["ampla", tx("Ampla"), tx("diferença de 50% ou mais")],
@@ -614,8 +599,6 @@
     ["apertada", tx("Apertada"), tx("diferença de menos de 15%")],
   ];
   const NIVEIS_IA = [["alta", tx("Alta")], ["media", tx("Média")], ["baixa", tx("Baixa")]];
-  const somaDe = (obj, chaves) => chaves.reduce((a, k) => a + (obj[k] || 0), 0);
-  const pctNum = (a, b) => (b ? Math.round((1000 * a) / b) / 10 : 0);
   const fmtPct = (v) => v.toLocaleString(LOCALE, { maximumFractionDigits: 1 }) + "%";
   // Os números do período inteiro ou de um ano: o que a tela mostra e o que as tabelas e os arquivos baixados trazem.
   const visao = (pn, ano) => (ano && pn.por_ano && pn.por_ano[ano] ? Object.assign({}, pn, pn.por_ano[ano]) : pn);
@@ -1006,8 +989,8 @@
       paragrafo(tx("[Veja como a inteligência artificial é usada, com os números](#/inteligencia-artificial)")),
       h("h2", {}, tx("Por que nem todo projeto mostra o voto de cada deputado")),
       paragrafo(tx("**{0} das {1} votações ({2}%) foram simbólicas**: os partidos chegam a um acordo e o resultado é anunciado sem registrar o voto de cada deputado. Nesses casos **não há como saber como cada um votou**. Só as {3} votações nominais têm o voto de cada deputado.", num(meta.simbolicas), num(meta.votacoes), pct, num(meta.nominais))),
-      h("h2", {}, tx("Últimas votações e decididas por pouco: só as nominais")),
-      paragrafo(tx("As listas «Últimas votações» e «Decididas por pouco», na tela inicial, mostram **só votações nominais**, porque são as únicas em que dá para ver o voto de cada deputado. Por isso uma votação simbólica recente não aparece ali: ela está na página do projeto, na do assunto e nos números de [Em números](#/em-numeros). Os projetos que entraram no site há menos de 7 dias levam a etiqueta **Novo**.")),
+      h("h2", {}, tx("Últimas votações: só as nominais")),
+      paragrafo(tx("A lista «Últimas votações», na tela inicial, mostra **só votações nominais**, porque são as únicas em que dá para ver o voto de cada deputado. Por isso uma votação simbólica recente não aparece ali: ela está na página do projeto, na do assunto e nos números de [Em números](#/em-numeros). Os projetos que entraram no site há menos de 7 dias levam a etiqueta **Novo**.")),
       h("h2", {}, tx("O que significa “presidia a sessão”")),
       paragrafo(tx("Quem conduz a sessão **só vota em situações previstas** no Regimento Interno da Câmara ([artigo 17](https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html)). Nos dados da Câmara, o voto de quem presidia aparece com esse registro, e não como sim ou não.")),
       h("h2", {}, tx("Licença e uso do conteúdo")),
@@ -1640,6 +1623,115 @@
     return document.getElementById("titulo-apoie");
   }
 
+  // ------------------------------------------------------------------ catálogo (cores, tipos, espaços e peças da interface)
+  // Mostra as peças de verdade (as mesmas funções das telas) com dados de exemplo, claros e escuros. Serve de mapa para quem mexe no
+  // visual e de rede de segurança: se uma peça quebrar, ela aparece quebrada aqui. Os nomes, números e votações são inventados.
+  const CATALOGO_CORES = [
+    ["--papel", tx("Fundo da página")], ["--superficie", tx("Fundo de cartões e painéis")], ["--tinta", tx("Texto")], ["--tinta-suave", tx("Texto de apoio")],
+    ["--linha", tx("Filetes e bordas")], ["--cobalto", tx("Destaque: links, foco e o voto «Sim»")], ["--cobalto-claro", tx("Fundo suave do destaque")],
+    ["--cinza-voto", tx("Abstenção, obstrução e presidia")], ["--aviso-fundo", tx("Aviso de incerteza: fundo")],
+    ["--aviso-borda", tx("Aviso de incerteza: borda")], ["--aviso-texto", tx("Aviso de incerteza: texto")],
+  ];
+  const CATALOGO_ESPACOS = [
+    ["--junto", "4", tx("Partes de uma coisa só")], ["--perto", "8", tx("Itens do mesmo grupo")], ["--item", "16", tx("Irmãos: o espaço padrão")],
+    ["--grupo", "24", tx("Grupos dentro de um bloco")], ["--bloco", "32 · 48", tx("Blocos de uma seção")], ["--respiro", "40 · 64", tx("Seções da página")],
+    ["--margem", "16 · 32", tx("Lateral da página")], ["--calha", "32 · 48", tx("Entre colunas")],
+  ];
+
+  async function telaCatalogo() {
+    const titulo = tx("Catálogo de componentes");
+    const assuntos = await dados("assuntos");
+    const secao = (id, nome, texto, ...filhos) => h("section", { class: "catalogo__secao", "aria-labelledby": id },
+      h("h2", { id }, nome), texto ? h("p", {}, texto) : null, ...filhos);
+    const exemplo = (...filhos) => h("div", { class: "catalogo__exemplo" }, ...filhos);
+    const sub = (nome) => h("h3", {}, nome);
+
+    // Cores: o valor é lido do tema que está na tela e refeito quando o tema muda.
+    const valores = [];
+    const cores = h("ul", { class: "catalogo__grade" }, CATALOGO_CORES.map(([nome, papel]) => {
+      const valor = h("span", { class: "catalogo__valor" });
+      valores.push([valor, nome]);
+      return h("li", { class: "catalogo__cor" }, h("span", { class: "catalogo__amostra", style: `--amostra:var(${nome})` }),
+        h("span", { class: "catalogo__nome" }, nome), valor, h("span", { class: "catalogo__papel" }, papel));
+    }));
+    const lerCores = () => { const cs = getComputedStyle(document.documentElement); for (const [el, nome] of valores) el.textContent = cs.getPropertyValue(nome).trim(); };
+
+    const espacos = h("ul", { class: "catalogo__espacos" }, CATALOGO_ESPACOS.map(([nome, px, papel]) => h("li", {},
+      h("span", { class: "catalogo__linha" }, h("span", { class: "catalogo__nome" }, nome), h("span", {}, tx("{0} px", px)), h("span", { class: "catalogo__papel" }, papel)),
+      h("span", { class: "catalogo__medida", style: `--medida:var(${nome})`, "aria-hidden": "true" }))));
+
+    const formas = h("ul", { class: "catalogo__grade" }, [
+      ["raio", tx("Raio comum")], ["raio-grande", tx("Raio grande")], ["sombra", tx("Sombra")], ["sombra-alta", tx("Sombra alta")],
+    ].map(([cls, nome]) => h("li", { class: "catalogo__forma catalogo__forma--" + cls }, nome)));
+
+    // Cartões de projeto de exemplo: os mesmos que as listas usam, em cada situação.
+    const base = { id: 0, nome: "PL 0000/0000", ultima: "2026-01-15", aprovada: true, tipo: "nominal" };
+    const nominal = (ap, s) => ({ id: "0-0", d: "2026-01-15", s, ap });
+    const semVotos = { porProjeto: {} };
+    const projetos = h("ul", { class: "projetos" }, [
+      linhaProjeto({ ...base, titulo: tx("Projeto de exemplo com votação nominal, aprovado") }, null, { votacao: nominal(true, [320, 120, 6, 2, 1]) }),
+      linhaProjeto({ ...base, titulo: tx("Projeto de exemplo que entrou há pouco e foi rejeitado"), aprovada: false }, null, { votacao: nominal(false, [180, 240, 4, 0, 1]), novo: true }),
+      linhaProjeto({ ...base, titulo: tx("Projeto de exemplo com classificação incerta"), ca: "media" }, null, { votacao: nominal(true, [250, 190, 3, 0, 1]) }),
+      linhaProjeto({ ...base, titulo: tx("Projeto de exemplo com votação simbólica"), tipo: "simbolica" }, semVotos),
+      linhaProjeto({ ...base, titulo: tx("Projeto de exemplo com votação secreta"), tipo: "secreta" }, semVotos),
+    ]);
+
+    // TODO (plano de componentização, passo 3): o cartão de deputado ainda é montado em quatro lugares; vira uma função só.
+    const sub1 = (extra) => [h("span", {}, tx("PARTIDO · UF")), extra];
+    const deputados = h("ul", { class: "lista-dep" }, [
+      h("li", {}, h("a", { class: "linha-dep", href: "#/catalogo" }, h("span", { class: "linha-dep__nome" }, tx("Nome de Exemplo")), h("span", { class: "linha-dep__sub" }, sub1(null)))),
+      h("li", {}, h("a", { class: "linha-dep", href: "#/catalogo" }, h("span", { class: "linha-dep__nome" }, tx("Nome de Exemplo")),
+        h("span", { class: "linha-dep__sub" }, sub1(h("span", { class: "selo-aviso" }, tx("Fora do exercício agora")))))),
+    ]);
+    const deputadosComVoto = h("ul", { class: "lista-dep" }, ORDEM_VOTO.map((c) => h("li", {}, h("a", { class: "linha-dep linha-dep--voto", href: "#/catalogo" },
+      h("span", { class: "linha-dep__nome" }, tx("Nome de Exemplo")), h("span", { class: "linha-dep__sub" }, tx("PARTIDO · UF")), fichaVoto(c)))));
+
+    const campo = h("input", { type: "search", name: "q", autocomplete: "off", spellcheck: "false", placeholder: tx("Busque por assunto ou palavra"), "aria-label": tx("Busque por assunto ou palavra"), enterkeyhint: "search" });
+    const raiz = h("div", { class: "miolo catalogo" },
+      h("nav", { class: "migalhas", "aria-label": tx("Você está em") }, h("ol", {}, h("li", {}, h("a", { href: "#/" }, tx("Início"))), h("li", { "aria-current": "page" }, titulo))),
+      h("h1", { id: "titulo-catalogo", tabindex: "-1" }, titulo),
+      h("p", {}, tx("As cores, os tipos de letra, os espaços e as peças com que as telas do Voto de Verdade são montadas, como aparecem no site. Tudo aqui é exemplo: nomes, números e votações são inventados. Use o botão de modo escuro para ver os dois temas.")),
+      secao("cat-cores", tx("Cores"), tx("Cada cor tem um papel, e o valor muda no modo escuro. Nenhuma cor lembra partido."), cores),
+      secao("cat-tipos", tx("Tipos de letra"),
+        tx("Uma fonte só, a Atkinson Hyperlegible Next, feita para ler bem mesmo com baixa visão. Títulos de página: 32 a 48 px; seções: 24 a 30 px; títulos de cartão: 20 px; títulos pequenos: 17 px; texto de apoio: 18 px; notas e contagens: 15 px."),
+        exemplo(h("p", { class: "abertura__texto" }, tx("Texto de apoio: cinza, logo abaixo do título da página.")),
+          h("p", {}, tx("Texto comum: 16 px, com linhas de 24 px.")), h("p", { class: "nota" }, tx("Nota ou contagem: 15 px, para o que é secundário.")))),
+      secao("cat-espacos", tx("Espaços"), tx("Os componentes só usam estes papéis, nunca números soltos. Quanto mais distante a relação entre dois elementos, maior o espaço. Quando há dois números, o segundo vale em telas largas."), espacos),
+      secao("cat-formas", tx("Formas e sombras"), tx("Cantos arredondados de 16 e 24 px e duas sombras: a comum e a alta (a do cartão sob o cursor)."), formas),
+      secao("cat-botoes", tx("Botões e campos"), null,
+        exemplo(h("p", { class: "catalogo__linha-botoes" }, h("button", { type: "button", class: "botao" }, tx("Botão principal")),
+            h("button", { type: "button", class: "botao botao--leve" }, tx("Botão leve")), h("a", { href: "#/catalogo" }, tx("Link de exemplo"))),
+          h("form", { class: "heroi__busca catalogo__busca", role: "search", "aria-label": tx("Procurar assunto ou projeto"), onsubmit: (e) => e.preventDefault() }, caixaDeBusca(campo)))),
+      secao("cat-votos", tx("Votos"), tx("Cada voto se distingue também pela forma, não só pela cor: sim é cheio em azul, não é cheio em tinta, abstenção é vazada, obstrução tem borda tracejada e presidia tem borda pontilhada."),
+        sub(tx("Fichas de voto")), exemplo(h("p", { class: "catalogo__linha-botoes" }, ORDEM_VOTO.map(fichaVoto))),
+        sub(tx("Placar")), exemplo(placarVotos({ S: 320, N: 120, A: 6, O: 2, P: 1 })),
+        sub(tx("Barra do placar")), exemplo(barraDoPlacar([320, 120, 6, 2, 1]))),
+      secao("cat-selos", tx("Selos e avisos"), null,
+        exemplo(h("p", { class: "catalogo__linha-botoes" }, h("span", { class: "selo-novo" }, tx("Novo")), seloResultado(true), seloResultado(false),
+            h("span", { class: "selo-info" }, TIPO_SEM.simbolica), h("span", { class: "selo-aviso" }, tx("Classificação incerta"))),
+          seloIA(tx("Resumo feito por inteligência artificial. ")),
+          h("div", { class: "cartao-aviso" }, h("strong", {}, tx("Atenção")), h("p", {}, tx("Exemplo de aviso: a classificação foi feita automaticamente e pode estar errada."))),
+          h("p", { class: "nota-neutra" }, tx("O resumo foi feito a partir da ementa do projeto original. Esta votação foi sobre um substitutivo ou emenda, e o texto votado pode ser diferente.")))),
+      secao("cat-cartoes", tx("Cartões"), null,
+        sub(tx("Projeto")), exemplo(projetos),
+        sub(tx("Deputado")), exemplo(deputados),
+        sub(tx("Deputado, com o voto")), exemplo(deputadosComVoto),
+        sub(tx("Assunto")), exemplo(h("ul", { class: "tiles" }, assuntos.map((a) => cartaoTile(a, a.n, null, ""))))),
+      secao("cat-vazio", tx("Estado vazio"), null,
+        exemplo(estadoVazio({ icone: "v-filtro", titulo: tx("Nada para mostrar aqui"), texto: tx("Explica por que não há nada e oferece o próximo passo."), acoes: [{ rotulo: tx("Limpar filtros"), onclick: () => {} }] }))),
+      secao("cat-icones", tx("Ícones"), null,
+        h("ul", { class: "catalogo__grade catalogo__grade--icones" }, Object.keys(ICONES).map((nome) => h("li", { class: "catalogo__icone" }, icone(nome), h("span", { class: "catalogo__nome" }, nome))))),
+      secao("cat-faltam", tx("Em construção"), tx("O topo, o rodapé, os filtros, os gráficos de Em números e as telas inteiras entram nas próximas versões do catálogo.")));
+    // Os exemplos não levam a lugar nenhum: clicar neles não muda de página.
+    raiz.addEventListener("click", (e) => { const a = e.target.closest("a"); if (a && a.closest(".catalogo__exemplo")) e.preventDefault(); });
+    principal.replaceChildren(raiz);
+    lerCores();
+    const observador = new MutationObserver(() => { if (document.body.contains(raiz)) lerCores(); else observador.disconnect(); });
+    observador.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    document.title = tx("Catálogo de componentes: {0}", "Voto de Verdade");
+    return document.getElementById("titulo-catalogo");
+  }
+
   const NAO_ENCONTRADA = {
     projeto: { titulo: tx("Não achamos este projeto"), texto: tx("O número pode estar errado, ou este projeto não teve votação de mérito no plenário desde 1º de fevereiro de 2023. Só esses projetos estão aqui."), acoes: [{ rotulo: tx("Buscar um projeto ou ver os assuntos"), href: "#/" }, { rotulo: tx("Procurar um deputado"), href: "#/deputados" }] },
     assunto: { titulo: tx("Não achamos este assunto"), texto: tx("O endereço pode estar errado. Os assuntos disponíveis estão na página inicial."), acoes: [{ rotulo: tx("Ver todos os assuntos"), href: "#/" }] },
@@ -1702,6 +1794,7 @@
       else if (partes[0] === "votacao" && partes[1]) titulo = await telaVotacao(partes[1], p);
       else if (partes[0] === "sobre") titulo = await telaSobre();
       else if (partes[0] === "licenca") titulo = telaLicenca();
+      else if (partes[0] === "catalogo") titulo = await telaCatalogo();
       else if (partes[0] === "em-numeros") titulo = partes[1] ? await telaTabelaNumeros(partes[1], "numeros", p) : await telaPainel(p);
       else if (partes[0] === "inteligencia-artificial") titulo = partes[1] ? await telaTabelaNumeros(partes[1], "ia", p) : await telaIA();
       else if (partes[0] === "apoie" && soHttps(CONFIG.doacao)) titulo = telaApoie();

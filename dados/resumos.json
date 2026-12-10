@@ -893,6 +893,33 @@
    "emblema"
   ]
  },
+ "2155928": {
+  "assunto": "Infraestrutura e Transporte",
+  "assunto_secundario": "Agropecuária e Campo",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "118b66af5f650cbe",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código de Trânsito Brasileiro, Lei nº 9.503, de 1997",
+   "Trata da circulação de tratores e máquinas agrícolas",
+   "A circulação seria permitida sob condições específicas, não detalhadas na ementa"
+  ],
+  "resumo": "Muda o Código de Trânsito Brasileiro (Lei nº 9.503, de 1997) para permitir que tratores e máquinas agrícolas circulem, desde que cumpridas condições específicas. A ementa não detalha quais são essas condições.",
+  "tags": [
+   "trator",
+   "máquinas agrícolas",
+   "Código de Trânsito",
+   "circulação em vias",
+   "CTB"
+  ]
+ },
  "2157806": {
   "assunto": "Tecnologia e Comunicação",
   "assunto_secundario": "Cultura, Esporte e Turismo",
@@ -1053,6 +1080,33 @@
    "jovens do campo",
    "plano nacional",
    "agricultura familiar"
+  ]
+ },
+ "2164910": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "e9fb358d82c87c78",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos",
+   "Foi concluída no âmbito da Organização dos Estados Americanos (OEA)",
+   "Foi celebrada em Washington, em 15 de junho de 2015"
+  ],
+  "resumo": "Aprova o texto de uma convenção internacional sobre a proteção dos direitos humanos dos idosos. A convenção foi concluída no âmbito da Organização dos Estados Americanos (OEA) e celebrada em Washington, em 15 de junho de 2015. A ementa não detalha as regras da convenção.",
+  "tags": [
+   "idosos",
+   "pessoa idosa",
+   "convenção",
+   "OEA",
+   "direitos humanos"
   ]
  },
  "2166236": {
@@ -1762,6 +1816,32 @@
    "programa nacional"
   ]
  },
+ "2204495": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "ffb39ea657d9cb85",
+  "gerado_em": "2026-11-11",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui o Dia Nacional do Autocuidado",
+   "A data entra no calendário nacional",
+   "A ementa não informa em que dia será comemorado"
+  ],
+  "resumo": "Cria o \"Dia Nacional do Autocuidado\" no calendário nacional. A ementa não detalha a data da comemoração nem se haverá ações específicas ligadas ao dia.",
+  "tags": [
+   "dia nacional",
+   "autocuidado",
+   "data comemorativa",
+   "calendário"
+  ]
+ },
  "2205254": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": "Administração Pública e Congresso",
@@ -1905,18 +1985,19 @@
   "conferencia_obs": [],
   "confianca_assunto": "alta",
   "confianca_resumo": "alta",
-  "entrada": "7d17e086845d9abb",
-  "gerado_em": "2026-10-07",
+  "entrada": "d1aa27790001ea2c",
+  "gerado_em": "2026-12-09",
   "modelo": "claude-sonnet-5-5",
   "motivo_assunto": null,
   "motivo_resumo": null,
   "pode_diferir": true,
   "pontos_chave": [
-   "Trata da atenção e dos direitos de pessoas vítimas de queimaduras",
-   "A ementa original citava pessoas com sequelas graves de queimaduras",
-   "A ementa não detalha quais direitos são previstos"
+   "Trata de direitos de pessoas vítimas de queimaduras",
+   "A ementa original menciona pessoas com sequelas graves de queimaduras",
+   "A nova ementa fala também em atenção às vítimas",
+   "A ementa não detalha as medidas previstas"
   ],
-  "resumo": "O projeto trata da atenção e dos direitos das pessoas vítimas de queimaduras. A ementa original falava em direitos de pessoas com sequelas graves causadas por queimaduras. A ementa não detalha quais direitos ou formas de atenção são previstos.",
+  "resumo": "Define direitos e a forma de atenção às pessoas vítimas de queimaduras, incluindo as que ficaram com sequelas graves. A ementa não detalha quais são esses direitos nem como o atendimento será organizado.",
   "tags": [
    "queimaduras",
    "queimados",
@@ -2544,6 +2625,36 @@
    "descarbonização"
   ]
  },
+ "2238560": {
+  "assunto": "Saúde",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "A ementa não detalha quais ações são previstas nem como serão executadas",
+   "A ementa não detalha o conteúdo das ações"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "9ae78942338577cc",
+  "gerado_em": "2026-11-06",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Altera a Lei nº 8.080, de 1990",
+   "Trata de ações de educação em saúde",
+   "As ações são executadas por profissionais do SUS",
+   "A ementa não detalha o conteúdo das ações"
+  ],
+  "resumo": "Muda a Lei nº 8.080/1990, que organiza o Sistema Único de Saúde (SUS), para tratar de ações de educação em saúde feitas pelos profissionais do SUS. A ementa não detalha quais ações são previstas nem como serão executadas.",
+  "tags": [
+   "SUS",
+   "educação em saúde",
+   "Lei 8.080",
+   "profissionais de saúde"
+  ]
+ },
  "2238631": {
   "assunto": "Segurança Pública",
   "assunto_secundario": "Tecnologia e Comunicação",
@@ -2626,6 +2737,34 @@
    "insumos de saúde",
    "pesquisa e desenvolvimento",
    "autonomia produtiva"
+  ]
+ },
+ "2253448": {
+  "assunto": "Saúde",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "b431dd060dacd26d",
+  "gerado_em": "2026-11-25",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata da atenção integral à saúde da população negra",
+   "Vale em epidemias, pandemias e surtos de doenças contagiosas",
+   "Vale também durante Estado de Calamidade Pública",
+   "A ementa não lista as medidas específicas"
+  ],
+  "resumo": "Estabelece medidas para que a população negra tenha atendimento de saúde com equidade, ou seja, com tratamento adequado às suas necessidades. As medidas valem em epidemias, pandemias, surtos de doenças contagiosas e durante Estado de Calamidade Pública. A ementa não detalha quais são as medidas.",
+  "tags": [
+   "população negra",
+   "equidade racial",
+   "pandemia",
+   "calamidade pública",
+   "saúde da população negra"
   ]
  },
  "2253943": {
@@ -3082,6 +3221,31 @@
    "Irlanda",
    "diplomacia parlamentar",
    "relações bilaterais"
+  ]
+ },
+ "2270540": {
+  "assunto": "Saúde",
+  "assunto_secundario": "Educação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "035d6169f3146f32",
+  "gerado_em": "2026-11-12",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria uma política nacional para a residência em área profissional da saúde",
+   "A ementa não explica regras, requisitos ou funcionamento da residência"
+  ],
+  "resumo": "Cria a Política Nacional de Residência em Área Profissional da Saúde. A ementa não detalha como a residência vai funcionar, quem poderá participar nem quais serão as regras de cada programa.",
+  "tags": [
+   "residência em saúde",
+   "residência multiprofissional",
+   "profissionais de saúde",
+   "formação profissional"
   ]
  },
  "2270800": {
@@ -4551,6 +4715,35 @@
    "tratado internacional"
   ]
  },
+ "2310535": {
+  "assunto": "Meio Ambiente",
+  "assunto_secundario": "Infraestrutura e Transporte",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "A ementa não detalha as regras nem quem fica responsável por cada ação"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "cefe9e33841e0c5e",
+  "gerado_em": "2026-12-09",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "A ementa não diz o que a política faz; \"plantio e cuidado de árvores\" é interpretação do nome",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional de Arborização Urbana",
+   "Cria o Sistema Nacional de Informações sobre Arborização Urbana",
+   "A ementa menciona \"outras providências\" sem detalhá-las"
+  ],
+  "resumo": "Cria a Política Nacional de Arborização Urbana, que trata do plantio e cuidado de árvores nas cidades. Também cria o Sistema Nacional de Informações sobre Arborização Urbana. A ementa não detalha as regras nem quem fica responsável por cada ação.",
+  "tags": [
+   "arborização",
+   "árvores",
+   "cidades",
+   "áreas verdes",
+   "política nacional"
+  ]
+ },
  "2311727": {
   "assunto": "Relações Internacionais e Defesa",
   "assunto_secundario": "Trabalho e Direitos",
@@ -5969,6 +6162,34 @@
    "prevenção de câncer"
   ]
  },
+ "2332174": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Segurança Pública",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "b99f4f04aa6ee87f",
+  "gerado_em": "2026-11-25",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Reconhece a responsabilidade do Estado pelo desaparecimento forçado de 11 vítimas de Acari",
+   "Prevê medidas de reparação para vítimas e familiares da Chacina de Acari",
+   "Prevê medidas de não repetição",
+   "A ementa não especifica o conteúdo das medidas"
+  ],
+  "resumo": "Reconhece que o Estado é responsável pelo desaparecimento forçado das 11 vítimas de Acari. Também estabelece medidas de reparação e de não repetição para as vítimas e os familiares da Chacina de Acari. A ementa não detalha quais são essas medidas.",
+  "tags": [
+   "Chacina de Acari",
+   "desaparecimento forçado",
+   "reparação às vítimas",
+   "responsabilidade do Estado",
+   "direitos humanos"
+  ]
+ },
  "2333334": {
   "assunto": "Cultura, Esporte e Turismo",
   "assunto_secundario": "Saúde",
@@ -6104,6 +6325,33 @@
    "fundo penitenciário"
   ]
  },
+ "2335264": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "d5767f85875c7f01",
+  "gerado_em": "2026-11-26",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código de Processo Penal (Decreto-Lei nº 3.689/1941)",
+   "Altera a Lei dos Juizados Especiais (Lei nº 9.099/1995)",
+   "Trata do cabimento de instrumentos despenalizantes"
+  ],
+  "resumo": "Muda o Código de Processo Penal e a Lei dos Juizados Especiais nas regras sobre quando se pode usar instrumentos despenalizantes, que são medidas que evitam ou reduzem a aplicação de pena. A ementa não detalha quais mudanças são feitas.",
+  "tags": [
+   "juizados especiais",
+   "código de processo penal",
+   "despenalização",
+   "processo penal",
+   "penas"
+  ]
+ },
  "2336393": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": "Trabalho e Direitos",
@@ -6213,6 +6461,33 @@
    "controle social",
    "LDB",
    "gestão educacional"
+  ]
+ },
+ "2336566": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "como a política funcionaria na prática"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "01b76d8041febbc2",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS)",
+   "A ementa não explica as medidas nem quem seria atendido"
+  ],
+  "resumo": "Cria a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS). A ementa não detalha as medidas, o público atendido nem como a política funcionaria na prática.",
+  "tags": [
+   "economia solidária",
+   "convivência sociocultural",
+   "política nacional",
+   "PNCS"
   ]
  },
  "2337246": {
@@ -6374,6 +6649,36 @@
    "Anatel",
    "localização em tempo real",
    "agressão"
+  ]
+ },
+ "2341099": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Meio Ambiente",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "muda quatro leis e leis complementares já existentes - o texto original menciona alterações em cinco atos legais (Lei nº 10.177, Lei Complementar nº 124, Lei Complementar nº 125, Lei Complementar nº 129 e Lei nº 12.187), não quatro"
+  ],
+  "confianca_assunto": "baixa",
+  "confianca_resumo": "media",
+  "entrada": "9e79b242a819936e",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": "A ementa fala em política de bioeconomia e planejamento do desenvolvimento, sem detalhar se o foco é economia ou meio ambiente; duas leituras automáticas escolheram assuntos diferentes (Impostos e Economia e Agropecuária e Campo)",
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional de Bioeconomia",
+   "Articula a política com o planejamento do desenvolvimento nacional equilibrado",
+   "Altera as Leis 10.177/2001 e 12.187/2009",
+   "Altera as Leis Complementares 124/2007, 125/2007 e 129/2009"
+  ],
+  "resumo": "Cria a Política Nacional de Bioeconomia, ligada às diretrizes de planejamento do desenvolvimento nacional equilibrado. Também muda quatro leis e leis complementares já existentes, entre elas a Lei nº 12.187/2009. A ementa não detalha o conteúdo das medidas.",
+  "tags": [
+   "bioeconomia",
+   "desenvolvimento sustentável",
+   "desenvolvimento regional",
+   "política nacional",
+   "clima"
   ]
  },
  "2341444": {
@@ -8857,6 +9162,35 @@
    "MPU"
   ]
  },
+ "2361928": {
+  "assunto": "Meio Ambiente",
+  "assunto_secundario": "Agropecuária e Campo",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "Institui uma política nacional voltada à convivência com a seca - o texto especifica que é a Política de Convivência com a Seca Nordestina, não uma política nacional genérica"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "79cf18142cf8f757",
+  "gerado_em": "2026-12-09",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui uma política nacional voltada à convivência com a seca",
+   "O foco é a região Nordeste",
+   "A ementa não informa as medidas previstas"
+  ],
+  "resumo": "Cria a Política de Convivência com a Seca Nordestina. A ementa não detalha quais medidas, ações ou órgãos farão parte dessa política.",
+  "tags": [
+   "seca",
+   "Nordeste",
+   "semiárido",
+   "estiagem",
+   "convivência com a seca"
+  ]
+ },
  "2362296": {
   "assunto": "Segurança Pública",
   "assunto_secundario": "Saúde",
@@ -10899,6 +11233,33 @@
    "Jataí"
   ]
  },
+ "2389679": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": "Administração Pública e Congresso",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "e5f9ac5ea2e6542f",
+  "gerado_em": "2026-11-06",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Define o nome \"José Richa\" para um túnel da Câmara dos Deputados",
+   "O túnel conecta os anexos II e IV da Câmara",
+   "É um projeto de resolução, norma interna da Câmara"
+  ],
+  "resumo": "Dá o nome de José Richa ao túnel que liga os anexos II e IV da Câmara dos Deputados. A ementa não detalha quem foi a pessoa homenageada nem os motivos da escolha.",
+  "tags": [
+   "homenagem",
+   "túnel",
+   "José Richa",
+   "anexos da Câmara",
+   "denominação"
+  ]
+ },
  "2390091": {
   "assunto": "Cultura, Esporte e Turismo",
   "assunto_secundario": "Trabalho e Direitos",
@@ -11004,6 +11365,34 @@
    "doença rara",
    "benefício",
    "pensão especial"
+  ]
+ },
+ "2394518": {
+  "assunto": "Educação",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "89566a082d69be74",
+  "gerado_em": "2026-11-26",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria o Protocolo de Acolhimento e Atendimento às vítimas de discriminação racial",
+   "Vale para estabelecimentos de ensino do país",
+   "Abrange também condutas análogas à discriminação racial",
+   "Altera as Leis nº 13.431/2017 e nº 8.069/1990"
+  ],
+  "resumo": "Cria um protocolo para acolher e atender vítimas de discriminação racial e condutas parecidas em escolas e outros estabelecimentos de ensino do país. Também muda a Lei nº 13.431, de 2017, e o Estatuto da Criança e do Adolescente (Lei nº 8.069, de 1990).",
+  "tags": [
+   "racismo",
+   "discriminação racial",
+   "escolas",
+   "acolhimento de vítimas",
+   "criança e adolescente"
   ]
  },
  "2394688": {
@@ -11528,6 +11917,34 @@
    "remissão"
   ]
  },
+ "2405324": {
+  "assunto": "Infraestrutura e Transporte",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "8945d9ed7649dab0",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata do acesso ao Programa Minha Casa, Minha Vida",
+   "Cria prioridade para algumas categorias de famílias",
+   "Cita famílias com crianças e adolescentes",
+   "Cita famílias com pessoas com câncer"
+  ],
+  "resumo": "Define prioridade no acesso ao programa de moradia Minha Casa, Minha Vida para algumas categorias de famílias. A ementa dá destaque às famílias com crianças e adolescentes e às com pessoas com câncer. A ementa não detalha as demais categorias.",
+  "tags": [
+   "Minha Casa Minha Vida",
+   "moradia",
+   "habitação",
+   "câncer",
+   "crianças"
+  ]
+ },
  "2405607": {
   "assunto": "Cultura, Esporte e Turismo",
   "assunto_secundario": null,
@@ -12038,6 +12455,32 @@
    "futebol"
   ]
  },
+ "2410357": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "374e2718c6a79adb",
+  "gerado_em": "2026-11-05",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código Penal (Decreto-Lei nº 2.848/1940)",
+   "Trata do uso de drones no espaço aéreo de presídios",
+   "A ementa não detalha as regras ou penas"
+  ],
+  "resumo": "Muda o Código Penal para tratar do uso de drones no espaço aéreo dos presídios. A ementa não detalha qual será a regra, nem se haverá proibição ou pena.",
+  "tags": [
+   "drones",
+   "presídios",
+   "prisões",
+   "Código Penal"
+  ]
+ },
  "2410466": {
   "assunto": "Segurança Pública",
   "assunto_secundario": "Trabalho e Direitos",
@@ -12175,6 +12618,33 @@
    "hora extra",
    "jornada de trabalho",
    "feriado"
+  ]
+ },
+ "2412504": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Cultura, Esporte e Turismo",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "72c232800a954172",
+  "gerado_em": "2026-11-06",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata de reprodução adaptada de obras",
+   "Voltado a pessoas com deficiência intelectual",
+   "A ementa não detalha as regras da adaptação"
+  ],
+  "resumo": "Permite a reprodução adaptada de obras para pessoas com deficiência intelectual. A ementa não detalha quais tipos de obra entram, quem pode fazer a adaptação nem em que condições.",
+  "tags": [
+   "deficiência intelectual",
+   "obras adaptadas",
+   "acessibilidade",
+   "direitos autorais",
+   "leitura fácil"
   ]
  },
  "2413137": {
@@ -14962,6 +15432,33 @@
    "Fundo Nacional do Meio Ambiente"
   ]
  },
+ "2448532": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": "Infraestrutura e Transporte",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "5b76db086421c185",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o artigo 261 do Código Penal sobre embarcação ou aeronave usada em ato de violência",
+   "Cria o artigo 261-A: dirigir aeronave sem licenciamento passa a ser crime",
+   "Revoga os artigos 33 e 35 da Lei nº 3.688, de 1941"
+  ],
+  "resumo": "Muda o artigo 261 do Código Penal para tratar de quem adquire, prepara ou usa embarcação ou aeronave para ato de violência. Cria o artigo 261-A, que define como crime dirigir aeronave sem o devido licenciamento. Também revoga os artigos 33 e 35 da Lei nº 3.688, de 1941.",
+  "tags": [
+   "Código Penal",
+   "aeronave",
+   "embarcação",
+   "licenciamento",
+   "crime"
+  ]
+ },
  "2448730": {
   "assunto": "Educação",
   "assunto_secundario": null,
@@ -16102,6 +16599,33 @@
    "verba"
   ]
  },
+ "2458742": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "17e1854e83f8cca4",
+  "gerado_em": "2026-12-05",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Proposta de Emenda à Constituição, ou seja, muda o texto da Constituição",
+   "Cita a primeira infância como beneficiária de direitos e garantias",
+   "A ementa não detalha quais direitos ou garantias seriam incluídos"
+  ],
+  "resumo": "Inclui a primeira infância entre os beneficiários de direitos e garantias previstos na Constituição. A ementa não detalha quais direitos ou garantias seriam acrescentados nem como seriam aplicados.",
+  "tags": [
+   "primeira infância",
+   "crianças",
+   "Constituição",
+   "PEC",
+   "direitos da criança"
+  ]
+ },
  "2459456": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": null,
@@ -16538,6 +17062,32 @@
    "lixo estrangeiro"
   ]
  },
+ "2462635": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": "Educação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "3abfa5b0e4642d53",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria o feriado escolar",
+   "Cria o dia nacional dos professores, professoras e profissionais de educação",
+   "A ementa não informa a data nem as regras do feriado"
+  ],
+  "resumo": "Institui um feriado escolar e o dia nacional dos professores, professoras e profissionais de educação. A ementa não detalha a data escolhida nem como o feriado funcionará nas escolas.",
+  "tags": [
+   "feriado escolar",
+   "dia do professor",
+   "profissionais da educação",
+   "data comemorativa"
+  ]
+ },
  "2462730": {
   "assunto": "Relações Internacionais e Defesa",
   "assunto_secundario": "Tecnologia e Comunicação",
@@ -16731,6 +17281,33 @@
    "selo doador",
    "perda de alimentos",
    "segurança alimentar"
+  ]
+ },
+ "2465246": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": "Infraestrutura e Transporte",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "32e7eccec75dc39e",
+  "gerado_em": "2026-11-11",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Dá nome a um viaduto já existente na BR-343",
+   "Local: Ladeira do Uruguai, Zona Leste de Teresina (PI)",
+   "Nome escolhido: Viaduto Severo Eulálio Filho"
+  ],
+  "resumo": "Dá o nome de \"Viaduto Severo Eulálio Filho\" ao viaduto da BR-343, na Ladeira do Uruguai, Zona Leste de Teresina, no Piauí. A ementa não detalha quem foi a pessoa homenageada.",
+  "tags": [
+   "nome de viaduto",
+   "BR-343",
+   "Teresina",
+   "Piauí",
+   "homenagem"
   ]
  },
  "2466104": {
@@ -17303,6 +17880,114 @@
    "telecomunicações",
    "benefício tributário",
    "internet das coisas"
+  ]
+ },
+ "2475487": {
+  "assunto": "Saúde",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "f916bf5fa952e8f0",
+  "gerado_em": "2026-11-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Envolve exames de ultrassonografia morfológica",
+   "Os exames seriam oferecidos na rede pública de saúde",
+   "A ementa não detalha as regras de acesso ao exame"
+  ],
+  "resumo": "Trata da oferta de exames de ultrassonografia morfológica na rede pública de saúde. A ementa não detalha quem terá direito ao exame, em quais condições nem quais prazos ou regras serão aplicados.",
+  "tags": [
+   "ultrassom",
+   "exame",
+   "SUS",
+   "ultrassonografia morfológica",
+   "gestantes"
+  ]
+ },
+ "2476576": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": "Administração Pública e Congresso",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "f588b5920f3031d4",
+  "gerado_em": "2026-11-11",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Acrescenta o § 1º ao artigo 299 do Código Eleitoral",
+   "Cria causa de aumento de pena para o crime do artigo 299",
+   "O aumento vale quando o crime é cometido por associações ou organizações criminosas"
+  ],
+  "resumo": "Muda o Código Eleitoral (Lei nº 4.737/1965) para aumentar a pena do crime previsto no artigo 299 quando ele for cometido por meio de associações ou organizações criminosas. Para isso, acrescenta um § 1º a esse artigo.",
+  "tags": [
+   "Código Eleitoral",
+   "crime eleitoral",
+   "organização criminosa",
+   "aumento de pena",
+   "artigo 299"
+  ]
+ },
+ "2476625": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "11a109ce54a982bd",
+  "gerado_em": "2026-12-09",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei 8.078/1990, o Código de Defesa do Consumidor",
+   "Trata de contratos de adesão com renovação automática",
+   "Prevê opção de cancelamento imediato"
+  ],
+  "resumo": "Muda o Código de Defesa do Consumidor para tratar da opção de cancelamento imediato em contratos de adesão com renovação automática. A ementa não detalha como o cancelamento funcionaria, nem quais contratos seriam atingidos.",
+  "tags": [
+   "cancelamento de contrato",
+   "renovação automática",
+   "assinatura",
+   "consumidor",
+   "contrato de adesão"
+  ]
+ },
+ "2476909": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": "Administração Pública e Congresso",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "da14e3f95ccb531f",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código Penal (Decreto-Lei nº 2.848/1940)",
+   "Prevê perda automática de cargo, função pública ou mandato eletivo",
+   "Vale em caso de condenação por estupro de vulnerável"
+  ],
+  "resumo": "Muda o Código Penal para prever que quem for condenado por estupro de vulnerável perde automaticamente o cargo, a função pública ou o mandato eletivo que ocupa.",
+  "tags": [
+   "estupro de vulnerável",
+   "perda de mandato",
+   "perda de cargo público",
+   "Código Penal",
+   "condenação"
   ]
  },
  "2477340": {
@@ -19156,6 +19841,33 @@
    "R$ 520 milhões"
   ]
  },
+ "2515534": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": "Meio Ambiente",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "da557834795d9925",
+  "gerado_em": "2026-11-12",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 8.072/1990, a Lei dos Crimes Hediondos",
+   "Atinge o crime de maus-tratos aos animais",
+   "Vale quando o crime resultar na morte do animal"
+  ],
+  "resumo": "Muda a Lei dos Crimes Hediondos (Lei nº 8.072/1990) para incluir o crime de maus-tratos aos animais na lista de crimes hediondos quando o animal morrer. Crimes hediondos são os que a lei trata com regras mais rígidas.",
+  "tags": [
+   "maus-tratos",
+   "animais",
+   "crime hediondo",
+   "pena",
+   "proteção animal"
+  ]
+ },
  "2515648": {
   "assunto": "Outros",
   "assunto_secundario": null,
@@ -19180,6 +19892,32 @@
    "decreto presidencial",
    "decreto legislativo",
    "Decreto 12.466"
+  ]
+ },
+ "2516578": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "a1996e599af017dc",
+  "gerado_em": "2026-11-27",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Trata de cooperação jurídica em matéria civil entre Brasil e Guiana",
+   "O tratado foi assinado em Georgetown, em 6 de maio de 2022",
+   "A ementa não explica o conteúdo das regras do tratado"
+  ],
+  "resumo": "Aprova o texto de um tratado entre o Brasil e a Guiana sobre cooperação jurídica internacional em matéria civil, assinado em Georgetown em 6 de maio de 2022. A ementa não detalha as regras previstas no tratado.",
+  "tags": [
+   "Guiana",
+   "tratado internacional",
+   "cooperação jurídica",
+   "acordo bilateral"
   ]
  },
  "2516804": {
@@ -19673,6 +20411,31 @@
    "quadro de pessoal"
   ]
  },
+ "2531613": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "b40b8644c9d72f48",
+  "gerado_em": "2026-11-05",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Institui o Dia Nacional da Consolidação da Independência do Brasil",
+   "A ementa não informa a data nem a forma de celebração"
+  ],
+  "resumo": "Cria o Dia Nacional da Consolidação da Independência do Brasil. A ementa não informa a data da comemoração nem detalha como ela será celebrada.",
+  "tags": [
+   "data comemorativa",
+   "dia nacional",
+   "independência",
+   "história do Brasil"
+  ]
+ },
  "2531924": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": "Tecnologia e Comunicação",
@@ -19726,6 +20489,32 @@
    "Vaticano",
    "Santa Sé",
    "Câmara dos Deputados"
+  ]
+ },
+ "2532113": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": "Segurança Pública",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "60929c3d26e4e807",
+  "gerado_em": "2026-11-27",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata de auxílio jurídico mútuo em matéria penal entre Brasil e Guiana",
+   "Tratado assinado em Georgetown, em 6 de maio de 2022",
+   "Aprova o texto do tratado por meio de decreto legislativo"
+  ],
+  "resumo": "Aprova o texto de um tratado entre o Brasil e a Guiana sobre auxílio jurídico mútuo em matéria penal, assinado em Georgetown em 6 de maio de 2022. A ementa não detalha as regras de cooperação previstas no tratado.",
+  "tags": [
+   "Guiana",
+   "tratado internacional",
+   "cooperação jurídica",
+   "matéria penal"
   ]
  },
  "2532468": {
@@ -20279,6 +21068,34 @@
    "ONU"
   ]
  },
+ "2551091": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "É uma homenagem simbólica",
+   "sem criação de regras ou despesas descritas na ementa"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "ebb5531fd9359b56",
+  "gerado_em": "2026-11-11",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Inclui Padre Inácio de Sousa Rolim no Livro dos Heróis e Heroínas da Pátria",
+   "É uma homenagem simbólica, sem criação de regras ou despesas descritas na ementa"
+  ],
+  "resumo": "Inscreve o nome de Padre Inácio de Sousa Rolim no Livro dos Heróis e Heroínas da Pátria, que é um registro de homenagem a pessoas reconhecidas pelo país. A ementa não detalha quem foi ele nem os motivos da homenagem.",
+  "tags": [
+   "homenagem",
+   "Padre Inácio de Sousa Rolim",
+   "Livro dos Heróis",
+   "herói nacional"
+  ]
+ },
  "2551307": {
   "assunto": "Segurança Pública",
   "assunto_secundario": null,
@@ -20548,6 +21365,33 @@
    "medida provisória"
   ]
  },
+ "2557714": {
+  "assunto": "Infraestrutura e Transporte",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "media",
+  "confianca_resumo": "alta",
+  "entrada": "ed8927002531283d",
+  "gerado_em": "2026-11-11",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": "as palavras da ementa sugerem Segurança Pública",
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 14.312, de 2022, do Programa Habite Seguro",
+   "Muda os critérios para conceder subvenções econômicas",
+   "Cria nova hipótese de acesso a crédito imobiliário no programa"
+  ],
+  "resumo": "Muda a lei que criou o Programa Habite Seguro. Altera os critérios para dar subvenções econômicas (ajuda financeira do governo) e cria uma nova situação em que a pessoa pode ter acesso a crédito imobiliário no programa. A ementa não detalha quais são esses critérios nem essa nova situação.",
+  "tags": [
+   "Habite Seguro",
+   "crédito imobiliário",
+   "subvenção",
+   "moradia",
+   "financiamento habitacional"
+  ]
+ },
  "2558704": {
   "assunto": "Segurança Pública",
   "assunto_secundario": "Administração Pública e Congresso",
@@ -20738,6 +21582,34 @@
    "servidores"
   ]
  },
+ "2562481": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Tecnologia e Comunicação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "32589bf043247b74",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 12.529, de 2011, que trata da defesa econômica",
+   "Prevê processo de designação de agentes de relevância sistêmica em mercados digitais",
+   "Prevê processo para determinar obrigações especiais a esses agentes",
+   "Cria a Superintendência de Mercados Digitais no Cade"
+  ],
+  "resumo": "Muda a lei que organiza a defesa da concorrência (Lei nº 12.529/2011). Define como o Cade designa agentes econômicos de \"relevância sistêmica\" em mercados digitais e como impõe a eles obrigações especiais. Cria a Superintendência de Mercados Digitais dentro do Cade.",
+  "tags": [
+   "Cade",
+   "mercados digitais",
+   "concorrência",
+   "big techs",
+   "plataformas digitais"
+  ]
+ },
  "2562764": {
   "assunto": "Cultura, Esporte e Turismo",
   "assunto_secundario": null,
@@ -20845,6 +21717,35 @@
    "carreiras",
    "Poder Judiciário",
    "Lei 11.416"
+  ]
+ },
+ "2565161": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": "Segurança Pública",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "A ementa não detalha as regras de cooperação previstas no tratado"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "4f2a4a7567b187f9",
+  "gerado_em": "2026-11-19",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata de acordo entre o Brasil e o Japão",
+   "Assunto do tratado: assistência jurídica mútua em matéria penal",
+   "Assinado em Tóquio, em 25 de janeiro de 2024"
+  ],
+  "resumo": "Aprova o texto de um tratado entre o Brasil e o Japão sobre assistência jurídica mútua em matéria penal. O acordo foi assinado em Tóquio, em 25 de janeiro de 2024. A ementa não detalha as regras de cooperação previstas no tratado.",
+  "tags": [
+   "tratado Brasil Japão",
+   "cooperação jurídica",
+   "assistência jurídica internacional",
+   "acordo internacional",
+   "matéria penal"
   ]
  },
  "2565441": {
@@ -21120,6 +22021,33 @@
    "resolução"
   ]
  },
+ "2578689": {
+  "assunto": "Saúde",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "1329dcd13890f91e",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL)",
+   "Estabelece diretrizes para implementação da política no SUS",
+   "A ementa não detalha o conteúdo das diretrizes"
+  ],
+  "resumo": "Cria a Política Nacional de Diagnóstico Laboratorial (PNDL) e define diretrizes para sua aplicação no Sistema Único de Saúde (SUS). A ementa não detalha quais são essas diretrizes nem outras medidas previstas.",
+  "tags": [
+   "exames laboratoriais",
+   "diagnóstico",
+   "laboratório",
+   "SUS",
+   "política nacional"
+  ]
+ },
  "2578879": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": null,
@@ -21340,6 +22268,34 @@
    "comissões",
    "liderança partidária",
    "Câmara dos Deputados"
+  ]
+ },
+ "2584437": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Saúde",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "44d2ea678069e254",
+  "gerado_em": "2026-11-05",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria o PNAPE, programa de acompanhamento anual pediátrico, médico e emocional de crianças e adolescentes",
+   "Cita prevenção de violência, negligência, exploração, tráfico humano e abuso sexual",
+   "Prevê escuta ativa e periódica de crianças e adolescentes",
+   "Altera a Lei nº 8.069 de 1990"
+  ],
+  "resumo": "Cria o Programa Nacional de Acompanhamento Anual Pediátrico/Médico e Emocional/Psicossocial da Infância e Adolescência (PNAPE), chamado de Lei Augusto Cury. O Estado passaria a acompanhar todo ano o desenvolvimento de crianças e adolescentes, com escuta periódica, para prevenir violência, abuso sexual e outros danos. Altera a Lei nº 8.069 de 1990.",
+  "tags": [
+   "criança",
+   "adolescente",
+   "Lei Augusto Cury",
+   "abuso sexual",
+   "saúde mental"
   ]
  },
  "2585316": {
@@ -22010,6 +22966,33 @@
    "tributos federais",
    "regime tributário",
    "RETAD"
+  ]
+ },
+ "2602370": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "media",
+  "confianca_resumo": "alta",
+  "entrada": "aed94ac6efc1b0c9",
+  "gerado_em": "2026-11-12",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": "O foco pode ser lido como direitos da pessoa idosa ou como regras do Código Civil sobre interdição e responsabilidade",
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código Civil (Lei nº 10.406/2002)",
+   "Altera o Estatuto da Pessoa Idosa (Lei nº 10.741/2003)",
+   "Tema: responsabilização por interdição abusiva"
+  ],
+  "resumo": "Muda o Código Civil e o Estatuto da Pessoa Idosa para tratar da responsabilização por interdição abusiva. A ementa não detalha quem seria responsabilizado, nem quais seriam as consequências.",
+  "tags": [
+   "interdição",
+   "curatela",
+   "idosos",
+   "Código Civil",
+   "responsabilidade"
   ]
  },
  "2603272": {
@@ -22745,6 +23728,33 @@
    "profissão"
   ]
  },
+ "2617269": {
+  "assunto": "Tecnologia e Comunicação",
+  "assunto_secundario": "Infraestrutura e Transporte",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "17785855d6a74197",
+  "gerado_em": "2026-11-05",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata do compartilhamento de infraestrutura física aérea de distribuidoras de energia",
+   "O compartilhamento é com empresas de serviços de telecomunicações",
+   "Altera as Leis nº 9.427/1996, nº 9.472/1997 e nº 14.947/2024"
+  ],
+  "resumo": "Define regras para que empresas de distribuição de energia elétrica compartilhem a infraestrutura física aérea que possuem (como postes) com empresas de telecomunicações. Também muda três leis: a Lei nº 9.427/1996, a Lei nº 9.472/1997 e a Lei nº 14.947/2024.",
+  "tags": [
+   "postes",
+   "compartilhamento de infraestrutura",
+   "distribuidoras de energia",
+   "telecomunicações",
+   "internet"
+  ]
+ },
  "2617614": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": "Relações Internacionais e Defesa",
@@ -22824,6 +23834,59 @@
    "medida provisória",
    "orçamento",
    "Minas e Energia"
+  ]
+ },
+ "2620100": {
+  "assunto": "Administração Pública e Congresso",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "media",
+  "confianca_resumo": "alta",
+  "entrada": "b38fbf2ef236d381",
+  "gerado_em": "2026-11-19",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": "O selo é criado dentro da Câmara, mas pode ser visto também como homenagem ou reconhecimento, e a ementa não diz quem o recebe",
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Institui o \"Selo Câmara de Respeito à Voz do Cidadão\"",
+   "O selo vale no âmbito da Câmara dos Deputados",
+   "A ementa não explica critérios nem quem pode receber o selo"
+  ],
+  "resumo": "Cria, dentro da Câmara dos Deputados, o \"Selo Câmara de Respeito à Voz do Cidadão\". A ementa não detalha quem pode receber o selo, quais são os critérios nem como ele será concedido.",
+  "tags": [
+   "selo",
+   "Câmara dos Deputados",
+   "voz do cidadão",
+   "projeto de resolução"
+  ]
+ },
+ "2620905": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "ac21d951907ecce2",
+  "gerado_em": "2026-10-29",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Aprova um acordo internacional assinado em Assunção, Paraguai, em 20 de julho de 2022",
+   "Envolve os Estados Partes do MERCOSUL e os Estados Associados",
+   "O tema do acordo é o reconhecimento mútuo de medidas de proteção a mulheres em situação de violência de gênero"
+  ],
+  "resumo": "Aprova o texto de um acordo entre os países do MERCOSUL e Estados Associados sobre o reconhecimento mútuo de medidas de proteção às mulheres em situação de violência de gênero. O acordo foi assinado em Assunção, no Paraguai, em 20 de julho de 2022.",
+  "tags": [
+   "MERCOSUL",
+   "violência contra a mulher",
+   "medidas protetivas",
+   "acordo internacional",
+   "violência de gênero"
   ]
  },
  "2620930": {
@@ -23012,6 +24075,86 @@
    "medida provisória",
    "orçamento",
    "Integração e Desenvolvimento Regional"
+  ]
+ },
+ "2628054": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "f6e2b3531bc0e965",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a Política Nacional Integrada \"Mulheres em Movimento\"",
+   "Foco em autonomia econômica, empreendedorismo e inserção produtiva de mulheres",
+   "Altera as Leis 8.742/1993, 13.999/2020, 14.133/2021, 14.995/2024 e 8.029/1990"
+  ],
+  "resumo": "Cria a política nacional \"Mulheres em Movimento\", voltada à autonomia econômica, ao empreendedorismo e à inserção produtiva de mulheres. A proposta também muda cinco leis já existentes, de 1990, 1993, 2020, 2021 e 2024. A ementa não detalha o que cada mudança altera.",
+  "tags": [
+   "mulheres",
+   "empreendedorismo feminino",
+   "autonomia econômica",
+   "Mulheres em Movimento",
+   "inserção produtiva"
+  ]
+ },
+ "2629121": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "6155cdc150b41269",
+  "gerado_em": "2026-12-04",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Prevê um prêmio para as jogadoras da Seleção Brasileira na Copa do Mundo Feminina FIFA 1995",
+   "A ementa não informa o valor nem as regras de pagamento do prêmio"
+  ],
+  "resumo": "Trata da concessão de um prêmio às jogadoras da Seleção Brasileira que disputaram a Copa do Mundo Feminina da FIFA de 1995. A ementa não detalha o valor, a forma de pagamento nem quem arcará com o custo.",
+  "tags": [
+   "prêmio",
+   "seleção feminina",
+   "futebol feminino",
+   "Copa do Mundo 1995",
+   "homenagem"
+  ]
+ },
+ "2629310": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": "Meio Ambiente",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "db1860f3bb88d5ea",
+  "gerado_em": "2026-11-12",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Trata da Convenção de Hong Kong de 2009 (HKC)",
+   "O tema da convenção é a reciclagem segura e ambientalmente adequada de navios",
+   "Tem como finalidade a adesão do Brasil ao acordo"
+  ],
+  "resumo": "Aprova o texto da Convenção Internacional de Hong Kong de 2009, sobre a reciclagem segura e ambientalmente adequada de navios. A aprovação do texto serve para que o Brasil possa aderir a esse acordo internacional.",
+  "tags": [
+   "Convenção de Hong Kong",
+   "reciclagem de navios",
+   "tratado internacional",
+   "HKC",
+   "adesão do Brasil"
   ]
  },
  "2629561": {
@@ -23313,6 +24456,31 @@
    "Simples Nacional"
   ]
  },
+ "2636164": {
+  "assunto": "Outros",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "baixa",
+  "confianca_resumo": "alta",
+  "entrada": "f56b465b382c613f",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": "A ementa só cita o número de uma lei e não diz o tema; o texto das votações também não detalha o conteúdo; duas leituras automáticas escolheram assuntos diferentes (Outros e Tecnologia e Comunicação); o projeto não coube bem em nenhum dos assuntos",
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 13.483, de 21 de setembro de 2017",
+   "A ementa não informa o conteúdo das mudanças",
+   "Foi analisado pela Comissão de Ciência, Tecnologia e Inovação"
+  ],
+  "resumo": "Muda a Lei nº 13.483, de 21 de setembro de 2017. A ementa não detalha o que será alterado nem qual é o tema da lei, então não é possível saber pelo texto oficial o conteúdo da mudança.",
+  "tags": [
+   "Lei 13.483",
+   "alteração de lei",
+   "2017"
+  ]
+ },
  "2637101": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": "Trabalho e Direitos",
@@ -23365,6 +24533,32 @@
    "FIFA 2027",
    "futebol feminino",
    "Lei 15.421"
+  ]
+ },
+ "2637478": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "de5487de98417bca",
+  "gerado_em": "2026-11-06",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Trata do artesanato tradicional do Maranhão",
+   "Reconhece esse artesanato como manifestação da cultura nacional",
+   "A ementa não cita outras medidas além do reconhecimento"
+  ],
+  "resumo": "Reconhece o artesanato tradicional do Estado do Maranhão como manifestação da cultura nacional. A ementa não detalha outras medidas, como apoio financeiro ou regras específicas para os artesãos.",
+  "tags": [
+   "artesanato",
+   "Maranhão",
+   "cultura popular",
+   "reconhecimento cultural"
   ]
  },
  "2637883": {
@@ -23452,6 +24646,92 @@
    "Jardim da Imaculada"
   ]
  },
+ "2639957": {
+  "assunto": "Agropecuária e Campo",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "O resumo usa o termo 'renegociar dívidas' quando o texto original especifica 'composição de dívidas para liquidação ou amortização de operações', que são conceitos distintos"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "fcf5f4f20fa02479",
+  "gerado_em": "2026-11-11",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Autoriza linhas de crédito para compor dívidas de crédito rural e de Cédulas de Produto Rural",
+   "Autoriza a União a participar de fundo garantidor de operações de crédito rural",
+   "O fundo atende produtores rurais afetados por eventos climáticos adversos",
+   "Muda a Medida Provisória 1359/2026 e a Lei 11.540/2007"
+  ],
+  "resumo": "Autoriza a criação de linhas de crédito para renegociar dívidas de crédito rural e de Cédulas de Produto Rural (CPR). Também autoriza a União a participar de um fundo garantidor que cobre operações de crédito rural de produtores afetados por eventos climáticos adversos.",
+  "tags": [
+   "dívidas rurais",
+   "crédito rural",
+   "CPR",
+   "seca",
+   "fundo garantidor"
+  ]
+ },
+ "2641546": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Relações Internacionais e Defesa",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "b244c9b2ca4a5d2e",
+  "gerado_em": "2026-11-11",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 15.473, de 22 de julho de 2026",
+   "Essa lei mexe nas leis nº 9.818/1999 e nº 12.712/2012",
+   "Tema: sistema oficial de apoio ao crédito à exportação",
+   "A ementa não explica as medidas concretas"
+  ],
+  "resumo": "Muda a Lei nº 15.473/2026, que já havia alterado as leis nº 9.818/1999 e nº 12.712/2012, sobre o sistema brasileiro de apoio oficial ao crédito à exportação. A ementa não detalha quais mudanças são feitas.",
+  "tags": [
+   "crédito à exportação",
+   "exportações",
+   "comércio exterior",
+   "medida provisória",
+   "financiamento"
+  ]
+ },
+ "2642095": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Segurança Pública",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "850f5ab4f075fd30",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Trata do fim do vínculo de filiação entre ascendentes e descendentes",
+   "Prevê perda do direito a alimentos nesses casos",
+   "Cita abandono afetivo grave, violência familiar e abuso sexual como causas",
+   "Altera o Código Civil e a Lei de Registros Públicos"
+  ],
+  "resumo": "Prevê o fim do vínculo de filiação e a perda do direito a alimentos (pensão) entre pais e filhos quando houver abandono afetivo grave, violência doméstica ou familiar, abuso ou exploração sexual, ou tratamento cruel ou degradante. Muda o Código Civil e a Lei de Registros Públicos.",
+  "tags": [
+   "filiação",
+   "pensão alimentícia",
+   "abandono afetivo",
+   "Código Civil",
+   "violência familiar"
+  ]
+ },
  "2642167": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": null,
@@ -23528,6 +24808,114 @@
    "Minas Gerais",
    "Rio de Janeiro",
    "ensino tecnológico"
+  ]
+ },
+ "2643429": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "e6add0f88d74e9e7",
+  "gerado_em": "2026-11-18",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Crédito extraordinário de R$ 360.000.000,00",
+   "Beneficiado: Ministério da Integração e do Desenvolvimento Regional",
+   "A ementa não informa a finalidade específica do gasto"
+  ],
+  "resumo": "Libera R$ 360 milhões em crédito extraordinário para o Ministério da Integração e do Desenvolvimento Regional. A ementa não detalha para qual finalidade o dinheiro será usado, dizendo apenas \"para o fim que especifica\".",
+  "tags": [
+   "crédito extraordinário",
+   "medida provisória",
+   "orçamento",
+   "R$ 360 milhões",
+   "desenvolvimento regional"
+  ]
+ },
+ "2643435": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "e0e50d68d8ce767f",
+  "gerado_em": "2026-11-18",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Valor do crédito extraordinário: R$ 924.985.960,00",
+   "Beneficia o Ministério do Desenvolvimento Agrário e Agricultura Familiar",
+   "Beneficia o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome",
+   "A ementa diz apenas que os fins são os que especifica"
+  ],
+  "resumo": "Libera um crédito extraordinário de R$ 924.985.960,00 no orçamento para dois ministérios: o do Desenvolvimento Agrário e Agricultura Familiar e o do Desenvolvimento e Assistência Social, Família e Combate à Fome. A ementa não detalha para quais finalidades o dinheiro será usado.",
+  "tags": [
+   "crédito extraordinário",
+   "medida provisória",
+   "orçamento",
+   "agricultura familiar",
+   "assistência social"
+  ]
+ },
+ "2643736": {
+  "assunto": "Infraestrutura e Transporte",
+  "assunto_secundario": "Educação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "4329b8ddb043b0ae",
+  "gerado_em": "2026-12-03",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria o Passe Enem, benefício de tarifa para participantes do Enem",
+   "Gratuidade no transporte público coletivo nos dias de aplicação das provas",
+   "A União fica responsável pelo custeio do benefício"
+  ],
+  "resumo": "Cria o Passe Enem, um benefício que dá gratuidade no transporte público coletivo a quem participa do Exame Nacional do Ensino Médio (Enem) nos dias de prova. Também define que a União paga o custo desse benefício.",
+  "tags": [
+   "Enem",
+   "passe livre",
+   "transporte gratuito",
+   "ônibus",
+   "vestibular"
+  ]
+ },
+ "2644208": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "6f70a3dcec8a956d",
+  "gerado_em": "2026-11-18",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Reconhece a Romaria do Divino Pai Eterno como manifestação da cultura nacional",
+   "A romaria acontece em Trindade, no Estado de Goiás"
+  ],
+  "resumo": "Reconhece a Romaria do Divino Pai Eterno como manifestação da cultura nacional. A romaria é realizada no Município de Trindade, no Estado de Goiás. A ementa não detalha outras medidas.",
+  "tags": [
+   "romaria",
+   "Divino Pai Eterno",
+   "Trindade",
+   "Goiás",
+   "cultura nacional"
   ]
  },
  "2645239": {
@@ -23612,6 +25000,33 @@
    "Rodrigo Pacheco"
   ]
  },
+ "2646241": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Infraestrutura e Transporte",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "5b8b50f172964ee8",
+  "gerado_em": "2026-11-18",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Crédito extraordinário de R$ 6.605.000.000,00",
+   "Beneficiário: Ministério de Minas e Energia",
+   "A ementa não informa a finalidade dos recursos",
+   "Trata-se de uma medida provisória"
+  ],
+  "resumo": "Abre um crédito extraordinário de R$ 6,605 bilhões no orçamento em favor do Ministério de Minas e Energia. A ementa não detalha para quais finalidades o dinheiro será usado, dizendo apenas \"para os fins que especifica\".",
+  "tags": [
+   "crédito extraordinário",
+   "medida provisória",
+   "Minas e Energia",
+   "orçamento"
+  ]
+ },
  "264726": {
   "assunto": "Segurança Pública",
   "assunto_secundario": null,
@@ -23637,6 +25052,90 @@
    "arma de uso restrito",
    "aumento de pena",
    "armas"
+  ]
+ },
+ "2647427": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "57d55375dd5937a4",
+  "gerado_em": "2026-11-26",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei Maria da Penha (Lei nº 11.340/2006)",
+   "Trata da monitoração eletrônica como medida protetiva de urgência",
+   "Prevê alertas sonoros e luminosos",
+   "Prevê uso excepcional de contenção física remota"
+  ],
+  "resumo": "Muda a Lei Maria da Penha para fixar garantias mínimas na monitoração eletrônica usada como medida protetiva de urgência. A ementa cita alertas sonoros e luminosos, o uso excepcional de contenção física à distância e a proteção da vítima.",
+  "tags": [
+   "Lei Maria da Penha",
+   "tornozeleira eletrônica",
+   "violência doméstica",
+   "medida protetiva",
+   "monitoramento"
+  ]
+ },
+ "2648606": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "c66a7e146fe90104",
+  "gerado_em": "2026-11-18",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Abre crédito extraordinário de R$ 6.494.296.446,00",
+   "O valor é em favor de Encargos Financeiros da União",
+   "A ementa não detalha a finalidade do gasto",
+   "É uma medida provisória, editada em 2026"
+  ],
+  "resumo": "Libera um crédito extraordinário de R$ 6.494.296.446,00 no orçamento da União, destinado a \"Encargos Financeiros da União\". A ementa diz que o dinheiro é para \"o fim que especifica\", mas não detalha qual é essa finalidade.",
+  "tags": [
+   "crédito extraordinário",
+   "medida provisória",
+   "orçamento",
+   "gasto público",
+   "encargos financeiros"
+  ]
+ },
+ "2648616": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "8ae9e871f868d8ab",
+  "gerado_em": "2026-11-18",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Valor do crédito: R$ 300.000.000,00",
+   "Beneficiado: Ministério da Integração e do Desenvolvimento Regional",
+   "Trata-se de crédito extraordinário, aberto por medida provisória",
+   "A ementa não informa a finalidade específica do gasto"
+  ],
+  "resumo": "Libera R$ 300 milhões em crédito extraordinário para o Ministério da Integração e do Desenvolvimento Regional. A ementa não detalha para qual finalidade o dinheiro será usado, dizendo apenas \"para o fim que especifica\".",
+  "tags": [
+   "crédito extraordinário",
+   "medida provisória",
+   "orçamento",
+   "Integração Regional",
+   "verba"
   ]
  },
  "2648807": {
@@ -23665,6 +25164,145 @@
    "apoio financeiro",
    "renovação de frota",
    "financiamento"
+  ]
+ },
+ "2650051": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Cultura, Esporte e Turismo",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "c8de011b569dc8d8",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Tema: regras de tributos e de aduana para a Copa do Mundo Feminina da FIFA 2027",
+   "O evento será realizado no Brasil",
+   "A ementa não especifica quais tributos ou procedimentos são afetados"
+  ],
+  "resumo": "Trata de medidas ligadas a tributos e à fiscalização aduaneira (entrada e saída de mercadorias do país) para a realização da Copa do Mundo Feminina da FIFA de 2027 no Brasil. A ementa não detalha quais medidas são previstas.",
+  "tags": [
+   "Copa do Mundo Feminina",
+   "FIFA 2027",
+   "futebol feminino",
+   "alfândega",
+   "isenção de impostos"
+  ]
+ },
+ "2652524": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": "Educação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "ab63db4d57412f62",
+  "gerado_em": "2026-11-18",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Institui um prêmio chamado Trajetórias de Êxito na Superdotação e na Dupla Excepcionalidade",
+   "O prêmio tem como tema a superdotação e a dupla excepcionalidade",
+   "A ementa não informa critérios de escolha nem forma de entrega"
+  ],
+  "resumo": "Cria o Prêmio Trajetórias de Êxito na Superdotação e na Dupla Excepcionalidade. A ementa não detalha quem pode receber o prêmio, quais são os critérios de escolha nem como ele será concedido.",
+  "tags": [
+   "prêmio",
+   "superdotação",
+   "altas habilidades",
+   "dupla excepcionalidade",
+   "homenagem"
+  ]
+ },
+ "2655570": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Administração Pública e Congresso",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "ff49d31e8ef66ae3",
+  "gerado_em": "2026-11-25",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Altera quatro leis complementares e duas leis ordinárias (Lei 11.540/2007 e Lei 9.796/1999)",
+   "Dá ao Poder Executivo federal novos instrumentos de gestão",
+   "Cita como finalidade a estabilidade macroeconômica e o desenvolvimento socioeconômico",
+   "A ementa não explica o conteúdo das mudanças em cada lei"
+  ],
+  "resumo": "Muda seis leis, entre elas leis complementares de 2020, 2023, 2025 e 2026, para dar ao Poder Executivo federal novos instrumentos de gestão. A ementa diz que o objetivo é a estabilidade macroeconômica do País e condições para o desenvolvimento socioeconômico. A ementa não detalha quais instrumentos são esses.",
+  "tags": [
+   "estabilidade macroeconômica",
+   "Poder Executivo",
+   "lei complementar",
+   "gestão federal"
+  ]
+ },
+ "2655695": {
+  "assunto": "Educação",
+  "assunto_secundario": "Tecnologia e Comunicação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "e0973911d1466c0a",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Altera a Lei nº 14.172, de 10 de junho de 2021",
+   "Amplia o prazo para aplicar os recursos repassados pela União",
+   "Amplia também o prazo para eventual devolução do dinheiro",
+   "Beneficia escolas, alunos e professores da rede pública estadual, distrital e municipal"
+  ],
+  "resumo": "Muda a Lei nº 14.172/2021 para ampliar o prazo de uso e de eventual devolução do dinheiro que a União repassou aos Estados e ao Distrito Federal. Os recursos são para garantir internet, com fins educacionais, a escolas, alunos e professores da rede pública. A ementa não informa o novo prazo.",
+  "tags": [
+   "internet nas escolas",
+   "conectividade",
+   "covid-19",
+   "repasse da União",
+   "ensino público"
+  ]
+ },
+ "2662639": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Tecnologia e Comunicação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "O resumo omite que a exploração de atenção digital, intermediação digital e exploração de dados devem ocorrer através de 'serviços digitais', conforme especificado no texto original que diz 'realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados'"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "bf7bdc8d909d5f73",
+  "gerado_em": "2026-12-10",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria a CIDE-Digital, contribuição de intervenção no domínio econômico",
+   "Atinge agentes econômicos de grande porte da economia digital",
+   "Abrange atenção digital, intermediação digital e exploração econômica de dados",
+   "Trata das perdas com créditos inadimplidos (art. 6º da Lei 14.467/2022) e altera a legislação tributária"
+  ],
+  "resumo": "Cria a CIDE-Digital, uma contribuição cobrada de grandes empresas da economia digital que exploram a atenção digital, intermediam bens, serviços ou conteúdos, ou exploram dados. Também trata de diferenças temporárias ligadas a perdas com créditos inadimplidos e muda a legislação tributária.",
+  "tags": [
+   "CIDE-Digital",
+   "big techs",
+   "tributação digital",
+   "plataformas digitais",
+   "contribuição"
   ]
  },
  "285284": {
@@ -24375,6 +26013,32 @@
    "processo judicial"
   ]
  },
+ "582806": {
+  "assunto": "Saúde",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "7b234e618413ef23",
+  "gerado_em": "2026-12-09",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Inclui o art. 47-A na Lei nº 8.080/1990",
+   "Determina a criação de um cartão de identificação do usuário do SUS",
+   "A ementa não explica o funcionamento do cartão"
+  ],
+  "resumo": "Acrescenta um artigo à Lei nº 8.080, de 1990, para determinar a criação de um cartão de identificação do usuário do Sistema Único de Saúde (SUS). A ementa não detalha como será o cartão, quem o emitirá nem quais dados ele terá.",
+  "tags": [
+   "cartão SUS",
+   "identificação do usuário",
+   "Lei 8.080",
+   "Sistema Único de Saúde"
+  ]
+ },
  "589982": {
   "assunto": "Segurança Pública",
   "assunto_secundario": null,
@@ -24481,6 +26145,33 @@
    "bioma marinho",
    "conservação marinha",
    "litoral"
+  ]
+ },
+ "606005": {
+  "assunto": "Saúde",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "f3c3c9d42fac2ff9",
+  "gerado_em": "2026-11-25",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Estatuto da Igualdade Racial (Lei nº 12.288/2010)",
+   "Inclui o quesito cor ou raça em prontuários, registros e cadastramentos",
+   "Vale para o Sistema de Informação em Saúde do SUS"
+  ],
+  "resumo": "Muda o Estatuto da Igualdade Racial (Lei nº 12.288/2010) para incluir o quesito cor ou raça nos prontuários, registros e cadastros do Sistema de Informação em Saúde do SUS.",
+  "tags": [
+   "cor ou raça",
+   "igualdade racial",
+   "SUS",
+   "prontuário",
+   "Estatuto da Igualdade Racial"
   ]
  },
  "610520": {
@@ -24724,6 +26415,33 @@
    "fauna",
    "rodovias",
    "ferrovias"
+  ]
+ },
+ "949156": {
+  "assunto": "Educação",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "e534579e38afbfa8",
+  "gerado_em": "2026-11-26",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 9.394/1996, a Lei de Diretrizes e Bases da Educação (LDB)",
+   "O tema é a educação em tempo integral",
+   "A ementa não detalha o conteúdo das mudanças"
+  ],
+  "resumo": "Muda a Lei de Diretrizes e Bases da Educação (LDB, Lei nº 9.394/1996) para tratar da educação em tempo integral. A ementa não detalha quais regras novas serão incluídas na lei.",
+  "tags": [
+   "escola integral",
+   "tempo integral",
+   "LDB",
+   "ensino",
+   "jornada escolar"
   ]
  },
  "962503": {
