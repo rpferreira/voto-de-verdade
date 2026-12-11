@@ -25305,6 +25305,34 @@
    "contribuição"
   ]
  },
+ "2664325": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Administração Pública e Congresso",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "80d3b14a20fad9b1",
+  "gerado_em": "2026-12-11",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Prevê contribuição da União sobre serviços digitais prestados por agentes econômicos de grande porte",
+   "Cria o Fundo de Investimentos Estruturantes e o Conselho Federal de Governança Fiscal",
+   "Prevê mecanismo de contenção de despesas quando a dívida pública cresce",
+   "Trata de câmara de conciliação para precatórios de elevado valor e de critérios para benefícios da seguridade social"
+  ],
+  "resumo": "Muda a Constituição em vários pontos: cria uma contribuição da União sobre serviços digitais de grandes empresas, um Fundo de Investimentos Estruturantes e um Conselho Federal de Governança Fiscal. Também trata de contenção de despesas quando a dívida pública cresce, precatórios de alto valor e benefícios da seguridade social.",
+  "tags": [
+   "PEC",
+   "dívida pública",
+   "precatórios",
+   "serviços digitais",
+   "seguridade social"
+  ]
+ },
  "285284": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": "Relações Internacionais e Defesa",
