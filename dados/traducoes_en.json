@@ -15721,13 +15721,13 @@
 "aviso_resumo":"This summary was written by artificial intelligence and may contain errors: an automatic check found parts of the summary with no support in the original text."
 },
 "2664325":{
-"h":"f01ea14da91ff5af",
-"resumo":"Changes the Constitution in several points: creates a federal government contribution on digital services of large companies, a Structuring Investments Fund and a Federal Council of Fiscal Governance. It also deals with spending containment when public debt grows, high-value court-ordered debts (precatórios) and social security benefits.",
+"h":"72dd38faf3234b63",
+"resumo":"Changes the Constitution in several places: creates a federal government contribution on digital services of large companies, a Structuring Investments Fund and a Federal Council of Fiscal Governance. It also provides for spending containment when public debt grows and rules for social security benefits.",
 "pontos":[
 "Provides for a federal government contribution on digital services provided by large economic agents",
-"Creates the Structuring Investments Fund and the Federal Council of Fiscal Governance",
+"Creates a Structuring Investments Fund and a Federal Council of Fiscal Governance",
 "Provides for a spending containment mechanism when public debt grows",
-"Deals with a conciliation chamber for high-value court-ordered debts (precatórios) and criteria for social security benefits"
+"Deals with a prior conciliation chamber for high-value court-ordered payments (precatórios) and with pay transparency"
 ],
 "tags":[
 "PEC",
@@ -15735,6 +15735,22 @@
 "precatórios",
 "digital services",
 "social security"
+]
+},
+"2664784":{
+"h":"81e9e70bf290b139",
+"resumo":"Approves the text of a WIPO (World Intellectual Property Organization) treaty on intellectual property, genetic resources and traditional knowledge linked to those resources. The treaty was signed in Geneva on May 24, 2024.",
+"pontos":[
+"Approves the text of a WIPO treaty signed in Geneva",
+"Date of signature: May 24, 2024",
+"Subject of the treaty: intellectual property, genetic resources and associated traditional knowledge"
+],
+"tags":[
+"WIPO",
+"international treaty",
+"traditional knowledge",
+"genetic resources",
+"patents"
 ]
 }
 },
@@ -19280,6 +19296,10 @@
 "h":"8d10f500f4d0cfe2",
 "descricao":"Approved Legislative Decree Bill No. 571 of 2026."
 },
+"2631193-20":{
+"h":"949dfb43a6e1c93f",
+"descricao":"Approved the Legislative Decree Bill No. 1.367, of 2026, adopted by the rapporteur of the Committee on Foreign Affairs and National Defense."
+},
 "2632245-21":{
 "h":"11631a7f7270f9fe",
 "descricao":"Approved Bill No. 3.083 of 2026."
@@ -19568,6 +19588,10 @@
 "2119881-412":{
 "h":"ce5c881eb61d89f9",
 "descricao":"Approved, in the first round, the Constitutional Amendment Proposal No. 26, of 2026, except for the separate votes. Yes: 356; No: 116; Abstention: 3; Total: 475."
+},
+"2119881-454":{
+"h":"bbbf6f58b8ed8e18",
+"descricao":"Approved, in the second round, the Constitutional Amendment Proposal No. 26, of 2026. Yes: 362; No: 121; Abstention: 2; Total: 485."
 },
 "2122125-115":{
 "h":"027828d390976a4e",
