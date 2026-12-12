@@ -25312,25 +25312,52 @@
   "conferencia_obs": [],
   "confianca_assunto": "alta",
   "confianca_resumo": "alta",
-  "entrada": "80d3b14a20fad9b1",
-  "gerado_em": "2026-12-11",
+  "entrada": "7029cb90f275ce7f",
+  "gerado_em": "2026-12-12",
   "modelo": "claude-sonnet-5-5",
   "motivo_assunto": null,
   "motivo_resumo": null,
   "pode_diferir": false,
   "pontos_chave": [
    "Prevê contribuição da União sobre serviços digitais prestados por agentes econômicos de grande porte",
-   "Cria o Fundo de Investimentos Estruturantes e o Conselho Federal de Governança Fiscal",
+   "Cria Fundo de Investimentos Estruturantes e Conselho Federal de Governança Fiscal",
    "Prevê mecanismo de contenção de despesas quando a dívida pública cresce",
-   "Trata de câmara de conciliação para precatórios de elevado valor e de critérios para benefícios da seguridade social"
+   "Trata de câmara de conciliação prévia para precatórios de elevado valor e de transparência remuneratória"
   ],
-  "resumo": "Muda a Constituição em vários pontos: cria uma contribuição da União sobre serviços digitais de grandes empresas, um Fundo de Investimentos Estruturantes e um Conselho Federal de Governança Fiscal. Também trata de contenção de despesas quando a dívida pública cresce, precatórios de alto valor e benefícios da seguridade social.",
+  "resumo": "Muda a Constituição em vários pontos: cria uma contribuição da União sobre serviços digitais de grandes empresas, um Fundo de Investimentos Estruturantes e um Conselho Federal de Governança Fiscal. Prevê também contenção de despesas quando a dívida pública crescer e regras para benefícios da seguridade social.",
   "tags": [
    "PEC",
    "dívida pública",
    "precatórios",
    "serviços digitais",
    "seguridade social"
+  ]
+ },
+ "2664784": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": "Meio Ambiente",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "e77536ab0d325dd4",
+  "gerado_em": "2026-12-12",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Aprova o texto de tratado da OMPI assinado em Genebra",
+   "Data da assinatura: 24 de maio de 2024",
+   "Tema do tratado: propriedade intelectual, recursos genéticos e conhecimentos tradicionais associados"
+  ],
+  "resumo": "Aprova o texto de um tratado da OMPI (Organização Mundial da Propriedade Intelectual) sobre propriedade intelectual, recursos genéticos e conhecimentos tradicionais ligados a esses recursos. O tratado foi assinado em Genebra, em 24 de maio de 2024.",
+  "tags": [
+   "OMPI",
+   "tratado internacional",
+   "conhecimentos tradicionais",
+   "recursos genéticos",
+   "patentes"
   ]
  },
  "285284": {
