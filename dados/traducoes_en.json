@@ -14049,6 +14049,23 @@
 "international treaty"
 ]
 },
+"2589379":{
+"h":"f628479851f38064",
+"resumo":"Approves the text of an agreement between Brazil and France on the exchange of classified (confidential) and protected information. The agreement was signed in Brasília on March 28, 2024. The official summary (ementa) does not detail the rules set out in the agreement.",
+"pontos":[
+"Concerns a security agreement between Brazil and France",
+"Subject of the agreement: exchange of classified and protected information",
+"Signed in Brasília on March 28, 2024",
+"The official summary (ementa) does not explain the detailed content of the agreement"
+],
+"tags":[
+"France",
+"international agreement",
+"confidential information",
+"information security",
+"treaty"
+]
+},
 "2589671":{
 "h":"0c0b00510108a626",
 "resumo":"The bill creates the National Strategy for Control and Assessment of the Quality of Health Care provided by the private sector. It also amends Law No. 9.782/1999, which deals with the National Health Surveillance System. The official summary (ementa) does not detail how the control and assessment will work.",
@@ -14705,6 +14722,23 @@
 "North and Northeast"
 ]
 },
+"2612008":{
+"h":"e727fc0580d41aea",
+"resumo":"Approves the text of an agreement between Brazil and Finland on the exchange and mutual protection of classified information, that is, official information kept secret. The agreement was signed in Brasília on July 24, 2024. It also approves an amendment made by exchange of notes between November 2024 and April 2025.",
+"pontos":[
+"Agreement between the governments of Brazil and Finland",
+"Concerns the exchange and mutual protection of classified information",
+"Signed in Brasília on July 24, 2024",
+"Includes an amendment by exchange of notes, between November 2024 and April 2025"
+],
+"tags":[
+"Finland",
+"international agreement",
+"confidential information",
+"treaty",
+"classified information"
+]
+},
 "2612633":{
 "h":"1775402ffd317380",
 "resumo":"Opens an extraordinary credit of R$ 20,429,000.00 in the budget, in favor of the Ministry of Agrarian Development and Family Farming and of Official Credit Operations. The official summary (ementa) does not detail what purposes the money will be used for.",
@@ -14784,6 +14818,22 @@
 "public utility"
 ],
 "aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The bill creates a crime (public safety), but deals with price increases of public utility goods (economy and consumers); two automatic readings chose different subjects (Public Safety and Labor and Rights)."
+},
+"2615671":{
+"h":"4a81a1d8d0959f6a",
+"resumo":"Approves the text of an agreement between Brazil and Mauritania on the exchange and mutual protection of classified information. The agreement was signed in Rio de Janeiro on April 1, 2025. The official summary (ementa) does not detail the rules set out in the agreement.",
+"pontos":[
+"Concerns an agreement between Brazil and the Islamic Republic of Mauritania",
+"The subject is the exchange and mutual protection of classified information",
+"Agreement signed in Rio de Janeiro on April 1, 2025"
+],
+"tags":[
+"Mauritania",
+"international agreement",
+"confidential information",
+"treaty",
+"secrecy"
+]
 },
 "2616937":{
 "h":"c348b07020f79ff4",
@@ -19022,6 +19072,10 @@
 "h":"a551e5ba92d4d2b9",
 "descricao":"Approved: Legislative Decree Bill No. 1.023 of 2025."
 },
+"2589379-27":{
+"h":"c67424b59f95ed45",
+"descricao":"Approved Legislative Decree Bill No. 1.029, of 2025."
+},
 "2589671-49":{
 "h":"4244551cb22ddb80",
 "descricao":"Approved: Bill No. 287 of 2024, except for the separate vote."
@@ -19196,6 +19250,10 @@
 "h":"fa9892a2ccc3c593",
 "descricao":"Approved the Substitute Text to Complementary Bill No. 80 of 2026, adopted by the rapporteur of the Committee on Finance and Taxation. Yes: 327; No: 26; Total: 353."
 },
+"2612008-25":{
+"h":"e1ad058606737871",
+"descricao":"Approved Legislative Decree Bill No. 157, of 2026."
+},
 "2612633-32":{
 "h":"01135781b0e7f55e",
 "descricao":"Approved Provisional Measure No. 1.346 of 2026."
@@ -19215,6 +19273,10 @@
 "2613731-42":{
 "h":"dd640441b1cabfd7",
 "descricao":"Approved the Substitute Sub-amendment to Bill No. 1.625 of 2026, adopted by the rapporteur of the Consumer Protection Committee, except for the separate votes."
+},
+"2615671-26":{
+"h":"63f70093060da6ec",
+"descricao":"Approved Legislative Decree Bill No. 244, of 2026."
 },
 "2616937-26":{
 "h":"d7c4a1c8cdd8a057",
