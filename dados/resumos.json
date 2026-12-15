@@ -22459,6 +22459,34 @@
    "tratado internacional"
   ]
  },
+ "2589379": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "73f54e157acaba93",
+  "gerado_em": "2026-12-15",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Trata de acordo de segurança entre Brasil e França",
+   "Tema do acordo: troca de informações classificadas e protegidas",
+   "Assinado em Brasília, em 28 de março de 2024",
+   "A ementa não explica o conteúdo detalhado do acordo"
+  ],
+  "resumo": "Aprova o texto de um acordo entre o Brasil e a França sobre a troca de informações classificadas (sigilosas) e protegidas. O acordo foi assinado em Brasília, em 28 de março de 2024. A ementa não detalha as regras previstas no acordo.",
+  "tags": [
+   "França",
+   "acordo internacional",
+   "informações sigilosas",
+   "segurança da informação",
+   "tratado"
+  ]
+ },
  "2589671": {
   "assunto": "Saúde",
   "assunto_secundario": null,
@@ -23569,6 +23597,34 @@
    "Norte e Nordeste"
   ]
  },
+ "2612008": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "634c096b4e5b7d1a",
+  "gerado_em": "2026-12-15",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Acordo entre os governos do Brasil e da Finlândia",
+   "Trata da troca e da proteção mútua de informações classificadas",
+   "Assinado em Brasília, em 24 de julho de 2024",
+   "Inclui emenda por troca de notas, entre novembro de 2024 e abril de 2025"
+  ],
+  "resumo": "Aprova o texto de um acordo entre o Brasil e a Finlândia sobre troca e proteção mútua de informações classificadas, ou seja, informações oficiais mantidas em sigilo. O acordo foi assinado em Brasília, em 24 de julho de 2024. Também aprova uma emenda feita por troca de notas entre novembro de 2024 e abril de 2025.",
+  "tags": [
+   "Finlândia",
+   "acordo internacional",
+   "informações sigilosas",
+   "tratado",
+   "informações classificadas"
+  ]
+ },
  "2612633": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": "Agropecuária e Campo",
@@ -23701,6 +23757,33 @@
    "crime contra o consumidor",
    "preço de combustíveis",
    "utilidade pública"
+  ]
+ },
+ "2615671": {
+  "assunto": "Relações Internacionais e Defesa",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "3dd95fc1d642f56b",
+  "gerado_em": "2026-12-15",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Trata de acordo entre Brasil e República Islâmica da Mauritânia",
+   "O tema é a troca e a proteção mútua de informações classificadas",
+   "Acordo assinado no Rio de Janeiro, em 1º de abril de 2025"
+  ],
+  "resumo": "Aprova o texto de um acordo entre o Brasil e a Mauritânia sobre a troca e a proteção mútua de informações classificadas. O acordo foi assinado no Rio de Janeiro, em 1º de abril de 2025. A ementa não detalha as regras previstas no acordo.",
+  "tags": [
+   "Mauritânia",
+   "acordo internacional",
+   "informações sigilosas",
+   "tratado",
+   "sigilo"
   ]
  },
  "2616937": {

@@ -680,5 +680,22 @@
   "erros": 0,
   "sem_saldo": false,
   "tarefa": "traducao"
+ },
+ {
+  "data": "2026-12-15T02:03:46",
+  "usd": 0.0498,
+  "tokens": {
+   "claude-sonnet-5-5": [
+    10757,
+    1527
+   ],
+   "claude-haiku-4-5-20251001": [
+    8782,
+    840
+   ]
+  },
+  "feitos": 3,
+  "erros": 0,
+  "sem_saldo": false
  }
 ]
