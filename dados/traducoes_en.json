@@ -1986,6 +1986,23 @@
 "national policy"
 ]
 },
+"2224115":{
+"h":"1fcf7222b1455d61",
+"resumo":"Changes Law No. 9.933/1999 to pass to the states and the Federal District the carrying out of activities that this law mentions. The official summary (ementa) does not detail which activities these are. Also repeals a provision of Law No. 5.966/1973.",
+"pontos":[
+"Amends Law No. 9.933 of 1999",
+"Transfers the carrying out of the law's activities to the states and the Federal District",
+"Repeals a provision of Law No. 5.966 of 1973",
+"The official summary (ementa) does not specify which activities are transferred"
+],
+"tags":[
+"states",
+"Federal District",
+"transfer of activities",
+"Law 9.933",
+"Law 5.966"
+]
+},
 "2224999":{
 "h":"b5e3e1fd579d0579",
 "resumo":"The bill changes Provisional Measure No. 2.228-1/2001, which sets out the general principles of the National Film Policy. The change extends the deadline of the requirement to show Brazilian films commercially.",
@@ -6135,6 +6152,22 @@
 "ambulance operator",
 "profession",
 "regulation"
+]
+},
+"2360367":{
+"h":"d88ed737008553af",
+"resumo":"Changes the law on the National School Feeding Program (Law 11.947/2009) and law 14.113/2020 to include community schools. Provides for direct transfer to them of the funds of the PNAE and the Programa Dinheiro Direto na Escola (PDDE).",
+"pontos":[
+"Amends Laws 11.947/2009 and 14.113/2020",
+"Includes community schools in the PNAE and the PDDE",
+"Provides for direct transfer of funds to community schools"
+],
+"tags":[
+"community schools",
+"school meals",
+"PNAE",
+"PDDE",
+"fund transfers"
 ]
 },
 "2360457":{
@@ -12577,6 +12610,23 @@
 ],
 "aviso_assunto":"The subject of this bill was chosen by artificial intelligence and may be wrong: The official summary (ementa) does not say what the subject of Decree No. 12.466/2025 is, so the subject cannot be known; two automatic readings chose different subjects (Other and Public Administration and Congress); the bill did not fit well in any of the subjects."
 },
+"2515664":{
+"h":"350f8061d3b3950a",
+"resumo":"Changes the Penal Code and the Penal Execution Law to make the rules on progression of regime (moving to a milder sentence regime) and conditional release stricter. The rules apply to repeat offenders of property crimes committed with violence or serious threat.",
+"pontos":[
+"Amends the Penal Code and the Penal Execution Law",
+"Toughens the requirements for progression of regime",
+"Toughens the requirements for conditional release",
+"Affects repeat offenders of property crimes with violence or serious threat"
+],
+"tags":[
+"recidivism",
+"progression of regime",
+"conditional release",
+"robbery",
+"penal execution"
+]
+},
 "2516578":{
 "h":"b6fe5f0bae367382",
 "resumo":"Approves the text of a treaty between Brazil and Guyana on international legal cooperation in civil matters, signed in Georgetown on May 6, 2022. The official summary (ementa) does not detail the rules set out in the treaty.",
@@ -13785,6 +13835,22 @@
 "strategic projects",
 "Armed Forces",
 "complementary law"
+]
+},
+"2577143":{
+"h":"53ccfdee6825dc13",
+"resumo":"Creates the \"Setembro Dourado\" (Golden September) campaign, aimed at informing and raising public awareness about childhood and adolescent cancer, that is, cancer that affects children and adolescents. The official summary (ementa) does not detail how the campaign will be carried out.",
+"pontos":[
+"Establishes the \"Setembro Dourado\" campaign",
+"Campaign theme: childhood and adolescent cancer",
+"Goal: to raise public awareness"
+],
+"tags":[
+"golden september",
+"childhood cancer",
+"awareness",
+"campaign",
+"pediatric oncology"
 ]
 },
 "2578161":{
@@ -15040,6 +15106,23 @@
 "conservation unit"
 ]
 },
+"2626137":{
+"h":"a557c1787acd2905",
+"resumo":"Creates the crime of inducing, instigating or assisting suicide when it occurs in a situation of domestic violence. To do this, it changes the Penal Code (Decree-Law 2.848/1940) and the Code of Criminal Procedure (Decree-Law 3.689/1941). The official summary (ementa) does not detail the penalty or the procedural rules.",
+"pontos":[
+"Defines as a crime the inducement, instigation and assistance of suicide in the context of domestic violence",
+"Amends Decree-Law 2.848/1940 (Penal Code)",
+"Amends Decree-Law 3.689/1941 (Code of Criminal Procedure)",
+"The official summary (ementa) does not state the penalty provided"
+],
+"tags":[
+"suicide",
+"domestic violence",
+"crime",
+"Penal Code",
+"instigation to suicide"
+]
+},
 "2626766":{
 "h":"9356daffe2f42df4",
 "resumo":"Releases an extraordinary credit of R$ 75,344,207.00 to the Ministry of Integration and Regional Development. An extraordinary credit is extra money in the budget, beyond what was initially planned. The official summary (ementa) does not detail the purpose of the spending, saying only \"for the purpose it specifies\".",
@@ -15619,6 +15702,40 @@
 "budget"
 ]
 },
+"2647154":{
+"h":"ecccc66786a5d6d8",
+"resumo":"Changes Law No. 14.690/2023 to create Desenrola Brasil 3.0, an emergency mode of renegotiating the debts of individuals in default. Provides for responsible credit measures and sets a new deadline for Desenrola Adimplentes, created by another provisional measure.",
+"pontos":[
+"Creates Desenrola Brasil 3.0, to renegotiate the debts of individuals in default",
+"Provides for measures to promote responsible credit",
+"Sets a new deadline for Desenrola Adimplentes (MPV 1.373/2026)",
+"Amends Law No. 14.690 of 2023"
+],
+"tags":[
+"Desenrola",
+"debts",
+"renegotiation",
+"default",
+"credit"
+]
+},
+"2647400":{
+"h":"608c2bdc6c45aab7",
+"resumo":"Changes the law on the rights of people with autism spectrum disorder (Law No. 12.764/2012). The official summary (ementa) indicates that the text deals with inclusion at work, mental health care and suicide prevention for autistic people in adolescence and adult life. The official summary (ementa) does not detail the measures.",
+"pontos":[
+"Amends Law No. 12.764/2012, on people with autism spectrum disorder",
+"Addresses inclusion at work of autistic people in adolescence and adult life",
+"Addresses mental health care and suicide prevention",
+"Is named Fernanda Fialho Law"
+],
+"tags":[
+"autism",
+"ASD",
+"autistic adult",
+"mental health",
+"suicide prevention"
+]
+},
 "2647427":{
 "h":"001ba494e20ac0a8",
 "resumo":"Changes the Maria da Penha Law to set minimum guarantees for electronic monitoring used as an urgent protective measure. The official summary (ementa) mentions sound and light alerts, the exceptional use of remote physical restraint, and the protection of the victim.",
@@ -15750,6 +15867,23 @@
 "covid-19",
 "federal transfer",
 "public education"
+]
+},
+"2660024":{
+"h":"6790d1011d9f4b25",
+"resumo":"Changes the law that created the IBS, the CBS and the Selective Tax. Increases the presumed credit (a tax discount) for those who buy solid waste from incentivized collectors. Also postpones the charging of IBS and CBS on waste and services supplied by these collectors to taxpayers under the regular regime.",
+"pontos":[
+"Amends Complementary Law 214/2025, on IBS, CBS and the Selective Tax",
+"Raises the presumed credit of IBS and CBS on the purchase of solid waste from incentivized collectors",
+"Creates deferral (postponement of the charge) of IBS and CBS on the supply of waste and services by the collectors",
+"The deferral applies to sales to taxpayers under the regular regime"
+],
+"tags":[
+"tax reform",
+"recycling",
+"waste pickers",
+"solid waste",
+"presumed credit"
 ]
 },
 "2662639":{
@@ -16148,6 +16282,10 @@
 "2218267-68":{
 "h":"48bf72035ca41037",
 "descricao":"The substitute text to Bill No. 4.817 of 2019, adopted by the rapporteur of the Health Committee, was approved."
+},
+"2224115-93":{
+"h":"79b183c75dadbb02",
+"descricao":"Approved the Global Substitute Sub-amendment to Bill No. 5.389, of 2019, adopted by the rapporteur of the Finance and Taxation Committee, except for the separate vote."
 },
 "2224999-96":{
 "h":"87e4da1db171a362",
@@ -17115,6 +17253,10 @@
 "2359820-92":{
 "h":"6277c3c7f79e9cdd",
 "descricao":"Approved the Federal Senate Substitute Text to Bill No. 2.336 of 2023."
+},
+"2360367-85":{
+"h":"6b65a026f18de307",
+"descricao":"Approved the Global Substitute Sub-amendment to Bill No. 2.374, of 2023, adopted by the rapporteur of the Education Committee."
 },
 "2360457-45":{
 "h":"cb8d87aa35cb1cd3",
@@ -18695,6 +18837,10 @@
 "h":"cce768e2c1fc7e72",
 "descricao":"Approved: the substitute text to Legislative Decree Bill No. 214 of 2025, as adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship. Yes: 383; No: 98; Total: 481."
 },
+"2515664-46":{
+"h":"29a45854f5e9393d",
+"descricao":"Approved the Global Substitute Sub-amendment to Bill No. 2.500, of 2025, adopted by the rapporteur of the Committee on Constitution and Justice and Citizenship."
+},
 "2516578-33":{
 "h":"d4cff401c5e41984",
 "descricao":"Approved Legislative Decree Bill No. 235, of 2025."
@@ -19007,6 +19153,10 @@
 "2576234-34":{
 "h":"2bccb0cb2a49519e",
 "descricao":"Approved: Complementary Bill No. 204 of 2025, except for the separate vote. Yes: 360; No: 23; Abstention: 2; Total: 385."
+},
+"2577143-67":{
+"h":"161f7f0f9522f40b",
+"descricao":"Approved the Global Substitute Sub-amendment to Bill No. 5.430, of 2025, adopted by the rapporteur of the Health Committee."
 },
 "2578161-17":{
 "h":"528a377ea343fbb3",
@@ -19330,6 +19480,10 @@
 "h":"446cae2eff5b1dfb",
 "descricao":"Approved the Substitute Text to Bill No. 2.486 of 2026, adopted by the rapporteur of the Committee on Environment and Sustainable Development, except for the separate vote."
 },
+"2626137-52":{
+"h":"288812d38cc2eec5",
+"descricao":"Approved the Substitute Text to Bill No. 2.493, of 2026, adopted by the rapporteur of the Committee on Constitution and Justice and Citizenship."
+},
 "2626766-34":{
 "h":"8e078708ddb9c28c",
 "descricao":"Approved Provisional Measure No. 1.361 of 2026."
@@ -19470,9 +19624,17 @@
 "h":"ced32e649e3f01f7",
 "descricao":"Approved Provisional Measure No. 1.389, of 2026."
 },
+"2647154-30":{
+"h":"b6f2c116a924469e",
+"descricao":"Approved Provisional Measure No. 1.393 of 2026, in the form of the Conversion Bill, except for the separate votes. Yes: 365; No: 105; Abstention: 1; Total: 471."
+},
 "264726-144":{
 "h":"9d9b609854aefc28",
 "descricao":"Approved the Global Substitute Sub-amendment to Bill No. 4.149 of 2004, adopted by the rapporteur of the Committee on Constitution, Justice and Citizenship, except for the separate votes. Yes: 273; No: 153; Abstention: 1; Total: 427."
+},
+"2647400-34":{
+"h":"a09d56a3078fb77b",
+"descricao":"Approved the Substitute Text to Bill No. 5.538, of 2026, adopted by the rapporteur of the Committee on the Defense of the Rights of Persons with Disabilities."
 },
 "2647427-43":{
 "h":"6587d49667905ba2",
@@ -19505,6 +19667,10 @@
 "2655695-23":{
 "h":"4761bd4a7b5d4f46",
 "descricao":"Approved Bill No. 5.756, of 2026."
+},
+"2660024-26":{
+"h":"cf53e30661e3cd06",
+"descricao":"Approved the Substitute Text to Complementary Bill No. 321, of 2026, adopted by the rapporteur of the Finance and Taxation Committee. Yes: 361; No: 105; Total: 466."
 },
 "2662639-45":{
 "h":"22992ee13657d9c7",
