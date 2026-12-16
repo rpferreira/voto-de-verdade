@@ -2088,6 +2088,34 @@
    "política nacional"
   ]
  },
+ "2224115": {
+  "assunto": "Administração Pública e Congresso",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "470a9859d3e6fa1b",
+  "gerado_em": "2026-12-16",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 9.933, de 1999",
+   "Transfere a execução de atividades da lei para Estados e Distrito Federal",
+   "Revoga um dispositivo da Lei nº 5.966, de 1973",
+   "A ementa não especifica quais atividades são transferidas"
+  ],
+  "resumo": "Muda a Lei nº 9.933/1999 para passar aos Estados e ao Distrito Federal a execução de atividades que essa lei menciona. A ementa não detalha quais são essas atividades. Também revoga um dispositivo da Lei nº 5.966/1973.",
+  "tags": [
+   "Estados",
+   "Distrito Federal",
+   "transferência de atividades",
+   "Lei 9.933",
+   "Lei 5.966"
+  ]
+ },
  "2224999": {
   "assunto": "Cultura, Esporte e Turismo",
   "assunto_secundario": null,
@@ -9078,6 +9106,33 @@
    "motorista de ambulância",
    "profissão",
    "regulamentação"
+  ]
+ },
+ "2360367": {
+  "assunto": "Educação",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "380c492ca0cc8c22",
+  "gerado_em": "2026-12-16",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera as Leis 11.947/2009 e 14.113/2020",
+   "Inclui as escolas comunitárias no PNAE e no PDDE",
+   "Prevê repasse direto dos recursos às escolas comunitárias"
+  ],
+  "resumo": "Muda a lei do Programa Nacional de Alimentação Escolar (Lei 11.947/2009) e a lei 14.113/2020 para incluir as escolas comunitárias. Prevê o repasse direto a elas dos recursos do PNAE e do Programa Dinheiro Direto na Escola (PDDE).",
+  "tags": [
+   "escolas comunitárias",
+   "merenda escolar",
+   "PNAE",
+   "PDDE",
+   "repasse de recursos"
   ]
  },
  "2360457": {
@@ -19894,6 +19949,34 @@
    "Decreto 12.466"
   ]
  },
+ "2515664": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "58a9565d6e3b84e6",
+  "gerado_em": "2026-12-16",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código Penal e a Lei de Execução Penal",
+   "Endurece requisitos de progressão de regime",
+   "Endurece requisitos do livramento condicional",
+   "Atinge reincidentes em crimes patrimoniais com violência ou grave ameaça"
+  ],
+  "resumo": "Muda o Código Penal e a Lei de Execução Penal para tornar mais rígidas as regras de progressão de regime (passagem para um regime de pena mais brando) e de livramento condicional. As regras valem para reincidentes em crimes contra o patrimônio com violência ou grave ameaça.",
+  "tags": [
+   "reincidência",
+   "progressão de regime",
+   "livramento condicional",
+   "roubo",
+   "execução penal"
+  ]
+ },
  "2516578": {
   "assunto": "Relações Internacionais e Defesa",
   "assunto_secundario": null,
@@ -21991,6 +22074,33 @@
    "projetos estratégicos",
    "Forças Armadas",
    "lei complementar"
+  ]
+ },
+ "2577143": {
+  "assunto": "Saúde",
+  "assunto_secundario": "Cultura, Esporte e Turismo",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "1cd1a5abcad4cc87",
+  "gerado_em": "2026-12-16",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Institui a campanha \"Setembro Dourado\"",
+   "Tema da campanha: câncer infantojuvenil",
+   "Objetivo: conscientizar a população"
+  ],
+  "resumo": "Cria a campanha \"Setembro Dourado\", voltada a informar e conscientizar a população sobre o câncer infantojuvenil, ou seja, o câncer que atinge crianças e adolescentes. A ementa não detalha como a campanha será realizada.",
+  "tags": [
+   "setembro dourado",
+   "câncer infantil",
+   "conscientização",
+   "campanha",
+   "oncologia pediátrica"
   ]
  },
  "2578161": {
@@ -24134,6 +24244,34 @@
    "unidade de conservação"
   ]
  },
+ "2626137": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "9fc2569d12ea552f",
+  "gerado_em": "2026-12-16",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Define como crime a indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+   "Altera o Decreto-Lei 2.848/1940 (Código Penal)",
+   "Altera o Decreto-Lei 3.689/1941 (Código de Processo Penal)",
+   "A ementa não informa a pena prevista"
+  ],
+  "resumo": "Cria o crime de induzir, instigar ou auxiliar ao suicídio quando isso ocorre em situação de violência doméstica. Para isso, muda o Código Penal (Decreto-Lei 2.848/1940) e o Código de Processo Penal (Decreto-Lei 3.689/1941). A ementa não detalha a pena nem as regras do processo.",
+  "tags": [
+   "suicídio",
+   "violência doméstica",
+   "crime",
+   "Código Penal",
+   "instigação ao suicídio"
+  ]
+ },
  "2626766": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": null,
@@ -25110,6 +25248,34 @@
    "orçamento"
   ]
  },
+ "2647154": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "c5c3247c2458ccfe",
+  "gerado_em": "2026-12-16",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria o Desenrola Brasil 3.0, para renegociar dívidas de pessoas físicas inadimplentes",
+   "Prevê medidas de promoção do crédito responsável",
+   "Estabelece novo prazo para o Desenrola Adimplentes (MPV 1.373/2026)",
+   "Altera a Lei nº 14.690, de 2023"
+  ],
+  "resumo": "Muda a Lei nº 14.690/2023 para criar o Desenrola Brasil 3.0, uma modalidade emergencial de renegociação de dívidas de pessoas físicas inadimplentes. Prevê medidas de crédito responsável e define novo prazo para o Desenrola Adimplentes, criado por outra medida provisória.",
+  "tags": [
+   "Desenrola",
+   "dívidas",
+   "renegociação",
+   "inadimplência",
+   "crédito"
+  ]
+ },
  "264726": {
   "assunto": "Segurança Pública",
   "assunto_secundario": null,
@@ -25135,6 +25301,34 @@
    "arma de uso restrito",
    "aumento de pena",
    "armas"
+  ]
+ },
+ "2647400": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Saúde",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "b595210f39d46974",
+  "gerado_em": "2026-12-16",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 12.764/2012, sobre pessoas com transtorno do espectro autista",
+   "Aborda inclusão no trabalho de autistas na adolescência e na vida adulta",
+   "Aborda atenção à saúde mental e prevenção do suicídio",
+   "Recebe o nome de Lei Fernanda Fialho"
+  ],
+  "resumo": "Muda a lei que trata dos direitos das pessoas com transtorno do espectro autista (Lei nº 12.764/2012). A ementa indica que o texto trata de inclusão no trabalho, atenção à saúde mental e prevenção do suicídio de autistas na adolescência e na vida adulta. A ementa não detalha as medidas.",
+  "tags": [
+   "autismo",
+   "TEA",
+   "autista adulto",
+   "saúde mental",
+   "prevenção do suicídio"
   ]
  },
  "2647427": {
@@ -25356,6 +25550,34 @@
    "covid-19",
    "repasse da União",
    "ensino público"
+  ]
+ },
+ "2660024": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Meio Ambiente",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "73f28d906879cb64",
+  "gerado_em": "2026-12-16",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei Complementar 214/2025, sobre IBS, CBS e Imposto Seletivo",
+   "Eleva o crédito presumido de IBS e CBS na compra de resíduos sólidos de coletores incentivados",
+   "Cria diferimento (adiamento da cobrança) de IBS e CBS no fornecimento de resíduos e serviços dos coletores",
+   "O diferimento vale para vendas a contribuintes do regime regular"
+  ],
+  "resumo": "Muda a lei que criou o IBS, a CBS e o Imposto Seletivo. Aumenta o crédito presumido (desconto no imposto) para quem compra resíduos sólidos de coletores incentivados. Também adia a cobrança de IBS e CBS sobre resíduos e serviços fornecidos por esses coletores a contribuintes do regime regular.",
+  "tags": [
+   "reforma tributária",
+   "reciclagem",
+   "catadores",
+   "resíduos sólidos",
+   "crédito presumido"
   ]
  },
  "2662639": {
