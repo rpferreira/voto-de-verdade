@@ -756,6 +756,33 @@
    "Lei 11.445"
   ]
  },
+ "2138680": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Segurança Pública",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "fbaa9c7036867712",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata de discriminação contra profissionais de limpeza pública",
+   "Estabelece sanções para esse tipo de discriminação",
+   "A ementa não especifica o tipo nem o valor das sanções"
+  ],
+  "resumo": "Prevê punições para quem discriminar profissionais de limpeza pública. A ementa não detalha quais são as sanções, quais condutas contam como discriminação nem quem pode ser punido.",
+  "tags": [
+   "garis",
+   "limpeza urbana",
+   "discriminação",
+   "coletores de lixo",
+   "sanções"
+  ]
+ },
  "2139046": {
   "assunto": "Saúde",
   "assunto_secundario": "Trabalho e Direitos",
@@ -6190,6 +6217,34 @@
    "prevenção de câncer"
   ]
  },
+ "2331573": {
+  "assunto": "Infraestrutura e Transporte",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "72be517fb2b8064b",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei de Saneamento Básico, de 2007",
+   "Trata água potável como direito humano",
+   "Trata esgotamento sanitário como direito humano",
+   "A ementa indica outras providências sem detalhá-las"
+  ],
+  "resumo": "Muda a Lei de Saneamento Básico (Lei 11.445/2007) para tratar o acesso à água potável e ao esgotamento sanitário (coleta e tratamento de esgoto) como direitos humanos. A ementa não detalha quais regras concretas serão alteradas.",
+  "tags": [
+   "saneamento básico",
+   "água potável",
+   "esgoto",
+   "direitos humanos",
+   "Lei 11.445"
+  ]
+ },
  "2332174": {
   "assunto": "Trabalho e Direitos",
   "assunto_secundario": "Segurança Pública",
@@ -9362,8 +9417,8 @@
   "conferencia_obs": [],
   "confianca_assunto": "alta",
   "confianca_resumo": "alta",
-  "entrada": "652ab6c5421e2fb0",
-  "gerado_em": "2026-10-07",
+  "entrada": "bda7e46623e5ae31",
+  "gerado_em": "2026-12-17",
   "modelo": "claude-sonnet-5-5",
   "motivo_assunto": null,
   "motivo_resumo": null,
@@ -9371,15 +9426,16 @@
   "pontos_chave": [
    "Cria crimes de discriminação contra pessoas expostas politicamente",
    "Inclui pessoas investigadas ou rés em processo judicial em curso",
-   "Altera a Lei nº 13.506/2017 sobre negativa de conta ou crédito por instituições financeiras"
+   "Muda a Lei nº 13.506/2017 sobre negativa de conta ou de crédito",
+   "Define procedimentos para instituições financeiras"
   ],
-  "resumo": "O projeto define como crime a discriminação contra pessoas politicamente expostas, pessoas investigadas e pessoas rés em processo judicial. Também muda a Lei nº 13.506/2017 para fixar os procedimentos dos bancos quando negam abrir ou manter conta, ou recusam crédito.",
+  "resumo": "Cria crimes de discriminação contra pessoas politicamente expostas, pessoas investigadas e pessoas que são rés em processo judicial em andamento. Também define os procedimentos que bancos e outras instituições financeiras devem seguir ao negar abrir ou manter conta ou ao recusar crédito.",
   "tags": [
+   "discriminação",
    "pessoa politicamente exposta",
-   "PEP",
    "conta bancária",
-   "discriminação bancária",
-   "negativa de crédito"
+   "bancos",
+   "crédito"
   ]
  },
  "2364466": {
@@ -15214,6 +15270,35 @@
    "guarda"
   ]
  },
+ "2443767": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [
+   "que trata do cumprimento de penas - o texto original não especifica qual era o conteúdo anterior do art. 127, apenas indica que será alterado"
+  ],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "media",
+  "entrada": "85e1e9bd5040f271",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": "A explicação de \"remição\" como desconto de dias da pena vem de conhecimento geral, não do texto recebido; uma conferência automática achou partes do resumo sem apoio no texto original",
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o art. 127 da Lei de Execução Penal (Lei nº 7.210/1984)",
+   "Trata da perda dos dias remidos",
+   "A ementa não explica as regras da perda"
+  ],
+  "resumo": "Muda um artigo da Lei de Execução Penal, que trata do cumprimento de penas, para tratar da perda dos dias remidos. \"Remição\" é o desconto de dias da pena. A ementa não detalha em quais casos os dias são perdidos.",
+  "tags": [
+   "remição de pena",
+   "execução penal",
+   "presos",
+   "dias remidos",
+   "pena"
+  ]
+ },
  "2446438": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": null,
@@ -16569,6 +16654,32 @@
    "código de aeronáutica",
    "combate a incêndio",
    "aeronaves"
+  ]
+ },
+ "2457270": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Meio Ambiente",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "261cb57a03189cde",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria a profissão de Brigadista Florestal",
+   "Regulamenta o exercício dessa profissão",
+   "A ementa não detalha as regras da profissão"
+  ],
+  "resumo": "Cria a profissão de Brigadista Florestal e estabelece regras para o seu exercício. A ementa não detalha quais são essas regras, como as funções, os requisitos ou os direitos da categoria.",
+  "tags": [
+   "brigadista",
+   "brigada florestal",
+   "incêndio florestal",
+   "regulamentação de profissão"
   ]
  },
  "2458405": {
@@ -18754,6 +18865,33 @@
    "defesa civil",
    "calamidade pública",
    "desastres"
+  ]
+ },
+ "2485273": {
+  "assunto": "Educação",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "5ffd5885480de7e5",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 9.394/1996, a LDB",
+   "Dispensa diagnóstico clínico para a educação especial",
+   "Dispensa apresentação de laudo médico para a educação especial"
+  ],
+  "resumo": "Muda a Lei de Diretrizes e Bases da Educação Nacional (LDB) para que a educação especial não dependa de diagnóstico clínico nem de laudo médico. A ementa não detalha como o atendimento passa a ser definido nas escolas.",
+  "tags": [
+   "educação especial",
+   "laudo médico",
+   "diagnóstico",
+   "LDB",
+   "escola"
   ]
  },
  "2485355": {
@@ -21637,6 +21775,33 @@
    "resolução"
   ]
  },
+ "2561480": {
+  "assunto": "Administração Pública e Congresso",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "0198ed42a64242f5",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria a Bancada Cristã dentro da Câmara dos Deputados",
+   "É um projeto de resolução, norma interna da Câmara",
+   "A ementa não detalha composição nem funcionamento da bancada"
+  ],
+  "resumo": "Cria a Bancada Cristã da Câmara dos Deputados. A ementa não detalha como ela será formada, quais são suas regras de funcionamento nem o que mais o projeto estabelece, pois diz apenas \"dá outras providências\".",
+  "tags": [
+   "Bancada Cristã",
+   "bancada",
+   "Câmara dos Deputados",
+   "resolução",
+   "grupo parlamentar"
+  ]
+ },
  "2562173": {
   "assunto": "Administração Pública e Congresso",
   "assunto_secundario": "Tecnologia e Comunicação",
@@ -21995,6 +22160,34 @@
    "bagagem gratuita"
   ]
  },
+ "2572690": {
+  "assunto": "Saúde",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "468d7c709aadc330",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata de suplementos alimentares",
+   "Abrange produção, regularização e rotulagem",
+   "Abrange publicidade e comercialização",
+   "Abrange fiscalização e recolhimento de produtos"
+  ],
+  "resumo": "Cria regras para suplementos alimentares, cobrindo produção, regularização, rotulagem, publicidade, venda, fiscalização e recolhimento do produto. A ementa não detalha quais são essas regras nem quem fica responsável por cada etapa.",
+  "tags": [
+   "suplementos alimentares",
+   "rotulagem",
+   "vitaminas",
+   "publicidade",
+   "fiscalização"
+  ]
+ },
  "2572799": {
   "assunto": "Saúde",
   "assunto_secundario": null,
@@ -22021,6 +22214,34 @@
    "SUS",
    "saúde da mulher",
    "adolescentes"
+  ]
+ },
+ "2573623": {
+  "assunto": "Tecnologia e Comunicação",
+  "assunto_secundario": "Administração Pública e Congresso",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "784b499280dca6cb",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria a Política Nacional de Tecnologia e Inovação Social",
+   "Define atribuições para instituições de ciência e tecnologia",
+   "Cria o Comitê Técnico de Avaliação de Conformidade",
+   "Regula compras públicas e o regime de propriedade intelectual"
+  ],
+  "resumo": "Cria a Política Nacional de Tecnologia e Inovação Social, com diretrizes e objetivos. Define tarefas para instituições de ciência e tecnologia e cria o Comitê Técnico de Avaliação de Conformidade. Também trata de compras públicas e de propriedade intelectual.",
+  "tags": [
+   "inovação social",
+   "ciência e tecnologia",
+   "compras públicas",
+   "propriedade intelectual",
+   "política nacional"
   ]
  },
  "2575942": {
@@ -23652,6 +23873,33 @@
    "comércio exterior"
   ]
  },
+ "2611658": {
+  "assunto": "Cultura, Esporte e Turismo",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "ce2e29b76be533a3",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Institui o Dia Nacional do Ceará e do Cearense e da Cearense",
+   "A data tem alcance nacional",
+   "A ementa não informa a data de celebração"
+  ],
+  "resumo": "Cria o Dia Nacional do Ceará e do Cearense e da Cearense, data comemorativa em âmbito nacional. A ementa não informa em que dia do ano a data será celebrada nem detalha outras medidas.",
+  "tags": [
+   "Ceará",
+   "cearense",
+   "dia nacional",
+   "data comemorativa",
+   "homenagem"
+  ]
+ },
  "2611717": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": null,
@@ -23921,6 +24169,33 @@
    "profissão"
   ]
  },
+ "2617268": {
+  "assunto": "Administração Pública e Congresso",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "5aa9b08c9b01fdf2",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata da negociação das relações de trabalho no setor público",
+   "Trata da representação sindical de servidores e empregados públicos",
+   "Altera a Lei nº 8.112, de 11 de dezembro de 1990"
+  ],
+  "resumo": "Estabelece regras para a negociação das relações de trabalho no setor público e para a representação sindical de servidores e empregados públicos. Também muda a Lei nº 8.112/1990. A ementa não detalha quais pontos dessa lei são alterados.",
+  "tags": [
+   "negociação coletiva",
+   "sindicato",
+   "servidor público",
+   "Lei 8.112",
+   "empregado público"
+  ]
+ },
  "2617269": {
   "assunto": "Tecnologia e Comunicação",
   "assunto_secundario": "Infraestrutura e Transporte",
@@ -24133,6 +24408,34 @@
    "compras internacionais",
    "taxação",
    "medida provisória"
+  ]
+ },
+ "2624348": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": "Tecnologia e Comunicação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "c2baa829bc84fea6",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata de procedimentos de investigação digital",
+   "Regula a interação entre órgãos públicos e empresas privadas na repressão a crimes",
+   "Altera a Lei nº 8.069, de 1990",
+   "Altera o Decreto-Lei nº 2.848, de 1940"
+  ],
+  "resumo": "Define procedimentos de investigação digital e a forma de interação entre órgãos públicos e empresas privadas no combate a crimes. Muda a Lei nº 8.069/1990 e o Código Penal (Decreto-Lei nº 2.848/1940). A ementa não detalha quais procedimentos ou crimes são tratados.",
+  "tags": [
+   "investigação digital",
+   "crimes",
+   "empresas privadas",
+   "órgãos públicos",
+   "internet"
   ]
  },
  "2624727": {
@@ -24457,6 +24760,34 @@
    "acordo comercial",
    "livre comércio",
    "tratado internacional"
+  ]
+ },
+ "2631311": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Tecnologia e Comunicação",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "baixa",
+  "confianca_resumo": "alta",
+  "entrada": "f8f4634bb35b8d91",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": "O foco é o registro de imóveis (direitos e bens), mas também envolve sistema eletrônico e representação digital; a ementa não permite escolher com firmeza; duas leituras automáticas escolheram assuntos diferentes (Impostos e Economia e Infraestrutura e Transporte)",
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei nº 6.015, de 1973",
+   "Trata do registro da representação digital de direitos sobre imóveis",
+   "O registro ocorre no Sistema de Registro Eletrônico de Imóveis (SREI)",
+   "A ementa não detalha as regras do registro"
+  ],
+  "resumo": "Muda a lei dos registros públicos (Lei nº 6.015/1973) para tratar do registro da representação digital de direitos ligados a imóveis no Sistema de Registro Eletrônico de Imóveis (SREI). A ementa não detalha como esse registro funcionará.",
+  "tags": [
+   "registro de imóveis",
+   "SREI",
+   "cartório",
+   "imóvel digital",
+   "Lei de Registros Públicos"
   ]
  },
  "2632245": {
@@ -24865,6 +25196,30 @@
    "Cidade Ocidental",
    "Goiás",
    "Jardim da Imaculada"
+  ]
+ },
+ "2639692": {
+  "assunto": "Outros",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "baixa",
+  "confianca_resumo": "alta",
+  "entrada": "7fef0fc64bdfc8b0",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": "A ementa só diz que revoga um dispositivo de uma lei, sem informar o tema do dispositivo; duas leituras automáticas escolheram assuntos diferentes (Outros e Infraestrutura e Transporte); o projeto não coube bem em nenhum dos assuntos",
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Revoga um dispositivo da Lei nº 10.848, de 15 de março de 2004",
+   "A ementa não informa qual dispositivo é revogado nem seu tema"
+  ],
+  "resumo": "Revoga, ou seja, retira de vigor, um dispositivo da Lei nº 10.848, de 15 de março de 2004. A ementa não detalha qual dispositivo é revogado nem o assunto que ele trata.",
+  "tags": [
+   "revogação",
+   "Lei 10.848",
+   "Lei 10.848/2004"
   ]
  },
  "2639957": {
@@ -25470,6 +25825,33 @@
    "isenção de impostos"
   ]
  },
+ "2652176": {
+  "assunto": "Administração Pública e Congresso",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "1e041a536c9a6ae8",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Altera o Anexo III da Lei nº 10.356, de 2001",
+   "A lei trata do quadro de pessoal e do plano de carreira do Tribunal de Contas da União",
+   "A ementa não explica o conteúdo da mudança no anexo"
+  ],
+  "resumo": "Muda o Anexo III da Lei nº 10.356/2001, que trata do quadro de pessoal e do plano de carreira do Tribunal de Contas da União. A ementa não detalha o que muda nesse anexo.",
+  "tags": [
+   "TCU",
+   "Tribunal de Contas da União",
+   "plano de carreira",
+   "servidores",
+   "quadro de pessoal"
+  ]
+ },
  "2652524": {
   "assunto": "Cultura, Esporte e Turismo",
   "assunto_secundario": "Educação",
@@ -25580,6 +25962,33 @@
    "crédito presumido"
   ]
  },
+ "2662557": {
+  "assunto": "Segurança Pública",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "2ee123b490dab58f",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código Penal (Decreto-Lei 2.848/1940)",
+   "Atinge o crime de roubo",
+   "Cria aumento de pena para quem usa capacete que dificulte a identificação"
+  ],
+  "resumo": "Muda o Código Penal para aumentar a pena do crime de roubo quando o autor usar capacete de motociclista que dificulte sua identificação. O uso desse tipo de capacete passa a ser uma causa especial de aumento de pena.",
+  "tags": [
+   "roubo",
+   "capacete",
+   "motociclista",
+   "Código Penal",
+   "aumento de pena"
+  ]
+ },
  "2662639": {
   "assunto": "Impostos e Economia",
   "assunto_secundario": "Tecnologia e Comunicação",
@@ -25663,6 +26072,60 @@
    "conhecimentos tradicionais",
    "recursos genéticos",
    "patentes"
+  ]
+ },
+ "2665227": {
+  "assunto": "Administração Pública e Congresso",
+  "assunto_secundario": "Trabalho e Direitos",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "13872f6d7a5e90c3",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Reajusta a remuneração dos servidores do plano de carreiras da Defensoria Pública da União (PCCDPU)",
+   "Reajusta também cargos em comissão e funções de confiança da Defensoria",
+   "Cria cargos em comissão no quadro permanente de pessoal do órgão",
+   "Tem como base a Lei nº 14.377, de 2022"
+  ],
+  "resumo": "Reajusta a remuneração dos servidores de carreira da Defensoria Pública da União, além dos cargos em comissão e das funções de confiança do órgão. Também cria novos cargos em comissão no quadro permanente de pessoal da Defensoria.",
+  "tags": [
+   "reajuste servidores",
+   "Defensoria Pública da União",
+   "salário servidores",
+   "cargos em comissão",
+   "PCCDPU"
+  ]
+ },
+ "2666639": {
+  "assunto": "Administração Pública e Congresso",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "7fc7dfdd67b41e27",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Altera a Lei 15.349, de 17 de fevereiro de 2026",
+   "A lei alterada trata da Carreira Legislativa da Câmara dos Deputados",
+   "A ementa não informa quais mudanças são feitas"
+  ],
+  "resumo": "Muda a Lei 15.349, de 17 de fevereiro de 2026, que trata da modernização da Carreira Legislativa da Câmara dos Deputados. A ementa não detalha quais pontos da lei são alterados.",
+  "tags": [
+   "carreira legislativa",
+   "servidores da Câmara",
+   "Lei 15.349",
+   "modernização da carreira"
   ]
  },
  "285284": {
@@ -26669,6 +27132,33 @@
    "profissionais"
   ]
  },
+ "749470": {
+  "assunto": "Infraestrutura e Transporte",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "fcb3bd1a1b59204e",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera o Código de Trânsito Brasileiro, Lei nº 9.503, de 1997",
+   "Torna obrigatória a prática de direção em vias públicas",
+   "A regra vale para a formação de condutores"
+  ],
+  "resumo": "Muda o Código de Trânsito Brasileiro (Lei nº 9.503/1997) para tornar obrigatória a prática de direção em vias públicas na formação de condutores. A ementa não detalha como essa prática seria feita, como a carga de horas ou outras regras.",
+  "tags": [
+   "autoescola",
+   "CNH",
+   "habilitação",
+   "carteira de motorista",
+   "aulas de direção"
+  ]
+ },
  "843310": {
   "assunto": "Trabalho e Direitos",
   "assunto_secundario": "Relações Internacionais e Defesa",
@@ -26722,6 +27212,33 @@
    "cargos",
    "Justiça do Trabalho",
    "servidores"
+  ]
+ },
+ "946429": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "312fd6c6df23f3a3",
+  "gerado_em": "2026-12-17",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera as Leis 8.212 e 8.213, de 24 de julho de 1991",
+   "Inclui ministro de confissão religiosa de matriz africana como segurado individual",
+   "As leis tratam do custeio e dos benefícios da Previdência Social"
+  ],
+  "resumo": "Muda as leis do custeio e dos benefícios da Previdência Social (Leis 8.212 e 8.213, de 1991) para incluir o ministro de confissão religiosa de matriz africana entre os segurados individuais, ou seja, quem contribui por conta própria.",
+  "tags": [
+   "previdência",
+   "religião de matriz africana",
+   "segurado individual",
+   "INSS",
+   "aposentadoria"
   ]
  },
  "946735": {
