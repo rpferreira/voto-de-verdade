@@ -1301,21 +1301,18 @@
   {
    "data": "2026-12-17",
    "contagens": {
-    "votacoes": 1030,
-    "projetos": 986,
+    "votacoes": 1050,
+    "projetos": 1005,
     "deputados": 645,
-    "nominais": 230,
-    "votos": 96571
+    "nominais": 231,
+    "votos": 97024
    },
    "pendentes": 1,
    "pendentes_en": 0,
    "pct_incertos": 11.8,
-   "gerado_em": "2026-12-16",
-   "custo_mes_usd": 0.94,
-   "erros": [
-    "A atualização diária terminou com resultado 'failure'. Veja o log: https://github.com/rpferreira/voto-de-verdade/actions/runs/50083191636",
-    "A última coleta registrou problemas: 1 janela(s) de datas incompletas; lista de deputados não atualizada; o número de votações de mérito caiu de 1030 para 947."
-   ],
+   "gerado_em": "2026-12-17",
+   "custo_mes_usd": 1.4,
+   "erros": [],
    "avisos": [
     "Coleta: 1 projetos sem busca única (veja o relatório)."
    ]
