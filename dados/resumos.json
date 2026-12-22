@@ -22406,6 +22406,33 @@
    "funções comissionadas"
   ]
  },
+ "2579088": {
+  "assunto": "Impostos e Economia",
+  "assunto_secundario": "Administração Pública e Congresso",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "389f1019fdeb8976",
+  "gerado_em": "2026-12-22",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Altera a Lei Complementar 210, de 25 de novembro de 2024",
+   "A lei trata da proposição e da execução de emendas parlamentares",
+   "As emendas se referem à lei orçamentária anual",
+   "A ementa não explica quais mudanças serão feitas"
+  ],
+  "resumo": "Muda a Lei Complementar 210, de 2024, que define como deputados e senadores propõem e executam emendas parlamentares na lei orçamentária anual. A ementa não detalha quais regras serão alteradas e indica que há outras providências.",
+  "tags": [
+   "emendas parlamentares",
+   "orçamento",
+   "lei orçamentária anual",
+   "Lei Complementar 210"
+  ]
+ },
  "2579832": {
   "assunto": "Segurança Pública",
   "assunto_secundario": null,
@@ -25468,6 +25495,33 @@
    "vestibular"
   ]
  },
+ "2643842": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Administração Pública e Congresso",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "ca96075625953545",
+  "gerado_em": "2026-12-22",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Trata de associações civis sem fins lucrativos de utilidade pública",
+   "Atinge entidades que criam sistemas de beneficência e assistência mútua",
+   "Cria um regime jurídico específico para essas associações"
+  ],
+  "resumo": "Define regras próprias para associações civis sem fins lucrativos de utilidade pública que criam sistemas de beneficência e assistência mútua de interesse social. A ementa não detalha quais são essas regras.",
+  "tags": [
+   "associações civis",
+   "assistência mútua",
+   "beneficência",
+   "entidades sem fins lucrativos",
+   "utilidade pública"
+  ]
+ },
  "2644208": {
   "assunto": "Cultura, Esporte e Turismo",
   "assunto_secundario": null,
@@ -25906,6 +25960,33 @@
    "gestão federal"
   ]
  },
+ "2655687": {
+  "assunto": "Trabalho e Direitos",
+  "assunto_secundario": "Impostos e Economia",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "137b42be91939d47",
+  "gerado_em": "2026-12-22",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Altera o Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+   "Busca coibir a obsolescência programada",
+   "Regula o direito ao reparo de produtos"
+  ],
+  "resumo": "Muda o Código de Defesa do Consumidor (Lei nº 8.078/1990) para combater a obsolescência programada, que é quando um produto é feito para durar menos tempo. Também cria regras sobre o direito do consumidor ao reparo dos produtos. A ementa não detalha quais são essas regras.",
+  "tags": [
+   "obsolescência programada",
+   "direito ao reparo",
+   "consumidor",
+   "conserto",
+   "Código de Defesa do Consumidor"
+  ]
+ },
  "2655695": {
   "assunto": "Educação",
   "assunto_secundario": "Tecnologia e Comunicação",
@@ -25960,6 +26041,34 @@
    "catadores",
    "resíduos sólidos",
    "crédito presumido"
+  ]
+ },
+ "2661182": {
+  "assunto": "Saúde",
+  "assunto_secundario": "Cultura, Esporte e Turismo",
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "2df74da2a5106e82",
+  "gerado_em": "2026-12-22",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Atinge academias de ginástica e centros de treinamento físico",
+   "Também alcança estabelecimentos similares",
+   "Foco em prevenção e segurança na prática de atividades físicas",
+   "A ementa não explica quais medidas serão exigidas"
+  ],
+  "resumo": "Trata de medidas de prevenção e segurança para quem pratica atividades físicas em academias de ginástica, centros de treinamento físico e locais parecidos. A ementa não detalha quais medidas são previstas.",
+  "tags": [
+   "academia",
+   "atividade física",
+   "segurança",
+   "ginástica",
+   "treinamento físico"
   ]
  },
  "2662557": {
@@ -26126,6 +26235,34 @@
    "servidores da Câmara",
    "Lei 15.349",
    "modernização da carreira"
+  ]
+ },
+ "2667396": {
+  "assunto": "Administração Pública e Congresso",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "5ea0039b5bf74cbb",
+  "gerado_em": "2026-12-22",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": false,
+  "pontos_chave": [
+   "Altera o Regimento Interno da Câmara dos Deputados",
+   "Trata do procedimento de elaboração da redação final das proposições",
+   "Trata também da redação do vencido e de sua apreciação",
+   "A ementa não detalha o conteúdo das mudanças"
+  ],
+  "resumo": "Muda o Regimento Interno da Câmara dos Deputados, que reúne as regras de funcionamento da Casa. A alteração trata de como a redação final e a redação do vencido das proposições são elaboradas e votadas. A ementa não detalha quais são as novas regras.",
+  "tags": [
+   "regimento interno",
+   "redação final",
+   "redação do vencido",
+   "projeto de resolução",
+   "Câmara dos Deputados"
   ]
  },
  "285284": {
@@ -27157,6 +27294,34 @@
    "habilitação",
    "carteira de motorista",
    "aulas de direção"
+  ]
+ },
+ "796251": {
+  "assunto": "Administração Pública e Congresso",
+  "assunto_secundario": null,
+  "conferencia": "claude-haiku-4-5-20251001",
+  "conferencia_obs": [],
+  "confianca_assunto": "alta",
+  "confianca_resumo": "alta",
+  "entrada": "d0f9a13406d91c85",
+  "gerado_em": "2026-12-22",
+  "modelo": "claude-sonnet-5-5",
+  "motivo_assunto": null,
+  "motivo_resumo": null,
+  "pode_diferir": true,
+  "pontos_chave": [
+   "Cria 82 cargos de juiz de Tribunal Regional Federal",
+   "Altera o número de membros dos TRFs da 1ª, 2ª, 3ª, 4ª e 5ª Regiões",
+   "Cria cargos efetivos, cargos em comissão e funções comissionadas nos quadros de pessoal",
+   "Estabelece normas de funcionamento"
+  ],
+  "resumo": "Cria 82 cargos de juiz nos Tribunais Regionais Federais e muda o número de membros dos tribunais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões. Também cria cargos efetivos (de concurso), cargos em comissão e funções comissionadas nos quadros de pessoal desses tribunais, além de definir normas de funcionamento.",
+  "tags": [
+   "TRF",
+   "juiz federal",
+   "Justiça Federal",
+   "cargos",
+   "tribunais regionais"
   ]
  },
  "843310": {
