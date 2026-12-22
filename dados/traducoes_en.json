@@ -734,6 +734,23 @@
 "driving lessons"
 ]
 },
+"796251":{
+"h":"8c326687fb87ae45",
+"resumo":"Creates 82 judge positions in the Regional Federal Courts and changes the number of members of the courts of the 1st, 2nd, 3rd, 4th and 5th Regions. It also creates permanent positions (filled by public exam), positions in commission and commissioned functions in the staff of these courts, and sets rules for how they work.",
+"pontos":[
+"Creates 82 Regional Federal Court judge positions",
+"Changes the number of members of the TRFs of the 1st, 2nd, 3rd, 4th and 5th Regions",
+"Creates permanent positions, positions in commission and commissioned functions in the staff",
+"Sets rules for how they work"
+],
+"tags":[
+"TRF",
+"federal judge",
+"Federal Courts",
+"positions",
+"regional courts"
+]
+},
 "843310":{
 "h":"61a21bcb3560bd1e",
 "resumo":"The bill grants a special pension to former members of the \"Batalhão Suez\" (Suez Battalion). The official summary (ementa) does not detail who is entitled, the amount of the pension or the conditions for receiving it.",
@@ -14066,6 +14083,22 @@
 "commissioned functions"
 ]
 },
+"2579088":{
+"h":"4ce4f5ff3d9c953b",
+"resumo":"Changes Complementary Law 210 of 2024, which sets how deputies and senators propose and carry out parliamentary amendments in the annual budget law. The official summary (ementa) does not detail which rules will be changed and states that there are other provisions.",
+"pontos":[
+"Amends Complementary Law 210 of November 25, 2024",
+"The law deals with the proposal and execution of parliamentary amendments",
+"The amendments refer to the annual budget law",
+"The official summary (ementa) does not explain what changes will be made"
+],
+"tags":[
+"parliamentary amendments",
+"budget",
+"annual budget law",
+"Complementary Law 210"
+]
+},
 "2579832":{
 "h":"5902169286487661",
 "resumo":"The bill changes several laws, among them the Criminal Organizations Law, the Penal Code, the Code of Criminal Procedure, the Heinous Crimes Law and the Penal Execution Law. The stated goal is to fight criminal organizations in the country, in the so-called Legal Framework for Combating Organized Crime. The official summary (ementa) does not say which rules change.",
@@ -15867,6 +15900,22 @@
 "university entrance exam"
 ]
 },
+"2643842":{
+"h":"2d5fddb52deeb7bf",
+"resumo":"Sets specific rules for nonprofit civil associations of public utility that create charity and mutual assistance systems of social interest. The official summary (ementa) does not detail what these rules are.",
+"pontos":[
+"Deals with nonprofit civil associations of public utility",
+"Covers entities that create charity and mutual assistance systems",
+"Creates a specific legal regime for these associations"
+],
+"tags":[
+"civil associations",
+"mutual assistance",
+"charity",
+"nonprofit entities",
+"public utility"
+]
+},
 "2644208":{
 "h":"4bfef5326ca7645b",
 "resumo":"Recognizes the Romaria do Divino Pai Eterno as an expression of national culture. The pilgrimage is held in the municipality of Trindade, in the state of Goiás. The official summary (ementa) does not detail other measures.",
@@ -16113,6 +16162,22 @@
 "federal management"
 ]
 },
+"2655687":{
+"h":"939736f09c35631a",
+"resumo":"Changes the Consumer Protection Code (Law No. 8.078/1990) to combat planned obsolescence, which is when a product is made to last for a shorter time. It also creates rules on the consumer's right to have products repaired. The official summary (ementa) does not detail what these rules are.",
+"pontos":[
+"Amends the Consumer Protection Code (Law No. 8.078/1990)",
+"Seeks to curb planned obsolescence",
+"Regulates the right to repair products"
+],
+"tags":[
+"planned obsolescence",
+"right to repair",
+"consumer",
+"repair",
+"Consumer Protection Code"
+]
+},
 "2655695":{
 "h":"4b3a996b22247353",
 "resumo":"Changes Law No. 14.172/2021 to extend the deadline for using, and for any return of, the money that the federal government transferred to the states and the Federal District. The funds are meant to guarantee internet access, for educational purposes, to public schools, students and teachers. The official summary (ementa) does not state the new deadline.",
@@ -16145,6 +16210,23 @@
 "waste pickers",
 "solid waste",
 "presumed credit"
+]
+},
+"2661182":{
+"h":"6171a629782a5c57",
+"resumo":"Deals with prevention and safety measures for people who do physical activities in gyms, physical training centers and similar places. The official summary (ementa) does not detail which measures are provided for.",
+"pontos":[
+"Covers gyms and physical training centers",
+"Also covers similar establishments",
+"Focus on prevention and safety when doing physical activities",
+"The official summary (ementa) does not explain which measures will be required"
+],
+"tags":[
+"gym",
+"physical activity",
+"safety",
+"fitness",
+"physical training"
 ]
 },
 "2662557":{
@@ -16244,6 +16326,23 @@
 "Chamber staff",
 "Law 15.349",
 "career modernization"
+]
+},
+"2667396":{
+"h":"2f7cdb76fc8c6223",
+"resumo":"Changes the Standing Orders of the Chamber of Deputies, which set out the rules for how the House works. The change deals with how the final wording and the wording of the defeated position of bills and other proposals are drafted and voted on. The official summary (ementa) does not detail what the new rules are.",
+"pontos":[
+"Amends the Standing Orders of the Chamber of Deputies",
+"Deals with the procedure for drafting the final wording of proposals",
+"Also deals with the wording of the defeated position and how it is considered",
+"The official summary (ementa) does not detail the content of the changes"
+],
+"tags":[
+"standing orders",
+"final wording",
+"wording of the defeated position",
+"resolution bill",
+"Chamber of Deputies"
 ]
 }
 },
@@ -19507,6 +19606,10 @@
 "h":"d7d23e3f69de9b85",
 "descricao":"Approved: Bill No. 5.490 of 2025. Yes: 248; No: 164; Abstention: 2; Total: 414."
 },
+"2579088-28":{
+"h":"248bb5cb32e1813a",
+"descricao":"Approved the Substitute Text to Complementary Bill No. 226, of 2025, adopted by the rapporteur of the Health Committee, except for the separate vote. Yes: 385; No: 6; Abstention: 1; Total: 392."
+},
 "2579832-62":{
 "h":"ebd7a23179456da0",
 "descricao":"Approved: the substitute text to Bill No. 5.582 of 2025, as adopted by the rapporteur of the Committee on Public Safety and the Fight Against Organized Crime, except for the separate votes. Yes: 370; No: 110; Abstention: 3; Total: 483."
@@ -19969,6 +20072,10 @@
 "h":"e2ea17d06f11693f",
 "descricao":"Approved the Substitute Text to Bill No. 5.072, of 2026, adopted by the rapporteur of the Committee on Roads and Transport."
 },
+"2643842-33":{
+"h":"0b337e3a2253b5ee",
+"descricao":"Approved the Substitute Text to Bill No. 5.086, of 2026, adopted by the rapporteur of the Committee on Social Security, Social Assistance, Childhood, Adolescence and Family."
+},
 "2644208-16":{
 "h":"6ea87a4ac54773dd",
 "descricao":"Approved Bill No. 5.127, of 2026."
@@ -20025,6 +20132,10 @@
 "h":"5739615e546849ae",
 "descricao":"Approved Complementary Bill No. 299, of 2026, except for the separate votes. Yes: 353; No: 128; Abstention: 5; Total: 486."
 },
+"2655687-28":{
+"h":"92aeb6ec47c15d6a",
+"descricao":"Approved Bill No. 805, of 2024."
+},
 "2655695-23":{
 "h":"4761bd4a7b5d4f46",
 "descricao":"Approved Bill No. 5.756, of 2026."
@@ -20032,6 +20143,10 @@
 "2660024-26":{
 "h":"cf53e30661e3cd06",
 "descricao":"Approved the Substitute Text to Complementary Bill No. 321, of 2026, adopted by the rapporteur of the Finance and Taxation Committee. Yes: 361; No: 105; Total: 466."
+},
+"2661182-18":{
+"h":"0f9f40a5729f3e00",
+"descricao":"Approved the Substitute Text to Bill No. 6.059, of 2026, adopted by the rapporteur of the Health Committee."
 },
 "2662557-16":{
 "h":"fd9c25f5b370e072",
@@ -20052,6 +20167,10 @@
 "2666639-17":{
 "h":"167809cf6d0a2f2a",
 "descricao":"Approved Bill No. 6.339, of 2026."
+},
+"2667396-14":{
+"h":"13220769cf9e79a3",
+"descricao":"Approved Resolution Bill No. 63, of 2026."
 },
 "345311-270":{
 "h":"8e1aad80c07fa2f9",
@@ -20136,6 +20255,10 @@
 "749470-461":{
 "h":"99f42908ce749ccf",
 "descricao":"Approved the Substitute Sub-amendment to Bill No. 8.085, of 2014, adopted by the rapporteur of the Special Committee, except for the separate votes."
+},
+"796251-124":{
+"h":"496673f6246e3f69",
+"descricao":"Approved the Substitute Sub-amendment to Bill No. 8.132, of 2014, adopted by the rapporteur of the Committee on Constitution and Justice and Citizenship."
 },
 "946429-109":{
 "h":"7936eae2c23f96b9",
